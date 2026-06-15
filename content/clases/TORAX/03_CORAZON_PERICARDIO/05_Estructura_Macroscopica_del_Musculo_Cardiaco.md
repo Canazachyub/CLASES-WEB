@@ -172,3 +172,9 @@ La **aurícula izquierda** es menos musculosa que la derecha. Keith y Koch descr
 ---
 
 > **Nota de límite temático**: el sistema muscular específico del corazón (nudo sinusal de Keith y Flack, fascículo de His) corresponde al Artículo VII y se documenta en una nota separada.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=IO0LFwB8X3E)
+> *CORAZON 9.avi*

@@ -278,3 +278,15 @@ Terminan en los ganglios bronquiales.
 ## 6. Líquido Pericardiaco
 
 El pericardio contiene normalmente escasos gramos de un líquido **cetrino, viscoso, salado y ligeramente alcalino**. Composición media (Group-Bézanez, en promedio de dos análisis por cada 1.000 partes): agua 958,98 · albúmina 23,15 · fibrina 0,40 · materias extractivas 10,45 · sales minerales 7,02.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=4eq29Odg7zU)
+> *ANATOMÍA DEL CORAZÓN EN 3D - CONFIGURACIÓN EXTERNA Y PERICARDIO*
+
+![](https://www.youtube.com/watch?v=2aEE-udW1VA)
+> *Anatomy - Fibrous and Serorous Pericardium (Relationships, Irrigation, Innervation, Sac Fundus)*
+
+![](https://www.youtube.com/watch?v=RRmbSoF3KMY)
+> *CORAZON 1.avi*

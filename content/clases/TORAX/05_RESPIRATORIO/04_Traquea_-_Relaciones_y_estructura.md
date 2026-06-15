@@ -205,3 +205,9 @@ Discurren de delante atrás entre los anillos, perforan la membrana fibrosa y te
 Nacen del **[[NervioNeumoGastrico|nervio neumogástrico]]** (por el plexo pulmonar, el laríngeo superior y los recurrentes) y del **[[GranSimpatico|gran simpático]]** (ganglios cervicales y primeros torácicos, directamente o por los plexos pulmonares).
 
 Son a la vez **sensitivos** (mucosa), **motores** (capa muscular) y **secretorios** (glándulas). Benedicenti describió tres plexos superpuestos en la mucosa: profundo, medio (relacionados con vasos y glándulas) y superficial (terminaciones interepiteliales). Ploschko confirmó estas terminaciones y añadió células ganglionares aisladas o agrupadas (**células neurovegetativas**) que reciben aferentes sensitivos (plexo pericelular) y emiten cilindroejes que se arborizan en el músculo traqueal.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=W9AmDeFF-4k)
+> *Anatomy - Trachea and Bronchi (Bronchial Tree, Vessels and Nerves, Relationships)*

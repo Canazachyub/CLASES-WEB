@@ -127,3 +127,9 @@ La mayoría de los autores acepta que ambos grupos son **antagonistas entre sí*
 - Mayow y Magendie consideraron que tanto internos como externos son a la vez inspiradores y espiradores según las circunstancias.
 
 No obstante, la postura más extendida en la anatomía clásica (Testut & Latarjet) es que los **intercostales externos son inspiradores** (elevan las costillas ampliando el tórax) y los **intercostales internos son espiradores** (deprimen las costillas reduciendo el volumen torácico), siendo sus fibras cruzadas anatómicamente la base de esta función antagonista.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=CQEN0ny_bzg)
+> *Anatomy - Muscles of the Thorax (Pectoral and Costal Girdle, Origin, Insertion)*

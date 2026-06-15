@@ -114,3 +114,12 @@ La ácigos mayor centraliza, directa o indirectamente, toda la circulación veno
 - **Ácigos menor** — válvulas presentes en más de dos tercios de los casos.
 - **Hemiácigos superior** — válvulas bastante frecuentes (15 de 25 casos, Sylwanowicz).
 - **Venas intercostales posteriores** — válvulas ostiales, especialmente constantes a la derecha.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=TWVyEX2tvoU)
+> *Anatomy - Azygos Vein System (Hemiazygos and Accessory, Tributaries)*
+
+![](https://www.youtube.com/watch?v=ogIQ6os_t0w)
+> *vena ácigos pptx*

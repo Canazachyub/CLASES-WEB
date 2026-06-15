@@ -245,3 +245,9 @@ El **esquema de división del mediastino anterior** (subestratos):
 
 ![FIG.665_Fig._627](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/TORAX/07_TOPOGRAFIA_MEDIASTINO/FIG.665_Fig._627.png)
 > *Esquema (Fig. 627) que representa la división del mediastino anterior en compartimiento inferior (rojo, A) y superior (azul-violeta, B), subdividido a su vez en subestrato superior (B') y subestrato inferior (B'').*
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=yiYSoqFQUQY)
+> *CORAZON 17.avi*

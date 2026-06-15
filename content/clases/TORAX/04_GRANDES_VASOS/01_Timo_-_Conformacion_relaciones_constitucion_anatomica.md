@@ -186,3 +186,9 @@ Los ganglios supratímicos forman parte de los ganglios cervicales profundos; lo
 ### Nervios
 
 El timo está inervado por ramas de los **ganglios superior e inferior del simpático cervical**. Transcurren independientemente de las arterias, generalmente por delante de los troncos venosos braquiocefálicos; pueden anastomosarse con el nervio frénico (nervio de Cruchet). Los filetes terminales han podido seguirse hasta la sustancia medular (Bovéro).
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=9NGIKz1-qGI)
+> *The Thymus: A More Important Organ Than You Think (Structure, Immunology, and Function)*

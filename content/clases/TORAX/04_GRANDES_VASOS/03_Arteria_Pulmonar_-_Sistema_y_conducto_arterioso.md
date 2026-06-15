@@ -180,3 +180,9 @@ Las anomalías de la arteria pulmonar son relativamente raras:
 - **Tronco pulmonar** — puede nacer del ventrículo en posición anómala. Se ha descrito el suministro de una **arteria coronaria supernumeraria** (anastomosada con las coronarias aórticas [W. Krause] o con la subclavia derecha y el cayado [Brooks]).
 - **Ramas terminales** — pueden ser dobles en ambos lados. La rama izquierda puede enviar una colateral a la subclavia homolateral; la derecha, en el caso de Breschel, emitía una rama hacia el tronco arterial braquiocefálico.
 - **Conducto arterioso** — puede ser doble o estar ausente; se ha visto abrirse en el tronco braquiocefálico o en la arteria subclavia izquierda. Su **persistencia en el adulto** (con o sin reducción de calibre) coexiste habitualmente con la persistencia del **agujero de Botal** y produce la [[Cianosis-Cardiaca]] o *enfermedad azul*.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=hB3c3dNDyek)
+> *CORAZON 15.avi*

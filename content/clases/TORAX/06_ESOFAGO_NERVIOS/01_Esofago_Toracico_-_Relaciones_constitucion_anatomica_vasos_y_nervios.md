@@ -302,3 +302,12 @@ Los filetes nerviosos proceden del **[[Nervio-Neumogastrico|nervio neumogástric
 
 ![FIG.493_Fig._189](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/TORAX/06_ESOFAGO_NERVIOS/FIG.493_Fig._189.png)
 > *Terminaciones nerviosas sensitivas en el ganglio del esófago de la rana (método de Golgi, Smirnow); ilustra las fibras que alcanzan la capa epitelial con arborizaciones varicosas muy finas.*
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=ut65lYh8BBE)
+> *Anatomy - Esophagus Part II Mucosa, Irrigation, Veins, Nerves*
+
+![](https://www.youtube.com/watch?v=0utS7ViNCNw)
+> *Anatomy - Esophagus Part. I (Cervical, Thoracic and Lumbar Portions)*

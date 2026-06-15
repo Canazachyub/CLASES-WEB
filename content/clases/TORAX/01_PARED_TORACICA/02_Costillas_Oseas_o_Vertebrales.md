@@ -138,3 +138,9 @@ La diferencia habitual es de una costilla (11 o 13); puede ser simétrica o unil
 Cabe destacar que la **[[Costilla-Cervical|costilla cervical]]** (de la 7.ª cervical) varía desde una simple laminilla ósea de extremo libre hasta una costilla completa que se inserta en el esternón por ligamento o cartílago (caso de Albrecht). En una variedad rara está representada solo por sus dos extremos (fragmento vertebral y esternal) libres o unidos por ligamento. Cruveilhier describió costillas supernumerarias en lumbares 2.ª-4.ª.
 
 - **Costillas bifurcadas** — se bifurcan por delante en dos ramas que van a uno o dos cartílagos independientes. La bifurcación puede afectar solo al cartílago. Si las ramas se fusionan ulteriormente queda un orificio oval: **costilla perforada**, que puede cerrarse por ligamento fibroso o manojos musculares intercostales.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=gxIYRAoF5Ac)
+> *ANATOMY - Ribs (Typical and Atypical, Faces, Edges and Ends)*

@@ -62,3 +62,9 @@ Los siete primeros cartílagos costales prolongan las costillas hasta el estern�
 #### Ligamento capsular
 - El **[[Ligamento-Capsular-Condroesternal|ligamento capsular]]** se extiende del perímetro de una superficie articular a la otra; es la membrana fibrosa que cierra la cavidad articular.
 - Reforzado por dos **ligamentos radiados**: uno anterior y uno posterior.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=GaMxX94ilGE)
+> *ANATOMY - Thoracic Joints (Costovertebral, Costotransverse, Costocontral, Sternocostal)*

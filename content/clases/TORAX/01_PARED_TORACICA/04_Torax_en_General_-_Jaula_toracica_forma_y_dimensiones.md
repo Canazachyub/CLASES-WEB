@@ -162,3 +162,15 @@ El uso de corsé muy apretado empuja hacia dentro las cinco o seis últimas cost
 
 ### Tórax en embudo (Trichterbrust)
 Depresión infundibuliforme en la parte media y anterior del tórax, por encima del apéndice xifoides, producida por una incurvación de la porción inferior del esternón (convexidad posterior), que arrastra hacia atrás los cartílagos costales adyacentes. Descrito en Alemania por Eggel, Flesch, Ebstein y Klemperer; en Francia por Ramadier y Serieux. No se limita a alienados: Capitan, Variot y los propios autores del texto lo hallaron en individuos de mente sana; también en reclutas (Servier y Aubert).
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=hPYU_kArGrY)
+> *BONY THORAX 3*
+
+![](https://www.youtube.com/watch?v=NRqMRFee_dA)
+> *TÓRAX ÓSEO 2*
+
+![](https://www.youtube.com/watch?v=2k707Go08JU)
+> *BONY THORAX 1*

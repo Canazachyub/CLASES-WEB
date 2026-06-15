@@ -173,3 +173,12 @@ A veces se halla en el ángulo superior del manubrio una pequeña prolongación 
 #### Huesos supraesternales
 
 Son dos pequeñas masas óseas más o menos redondeadas, descritas primero por Breschet, situadas en el borde superior del esternón a cada lado de la horquilla; se unen al esternón por lámina cartilaginosa o por el ligamento interarticular. Luschka los interpreta como indicios del **episternón** de los vertebrados inferiores; Gegenbaur los homologa específicamente con la parte media o interna del episternón (no con su porción lateral, representada en el hombre por el fibrocartílago de la [[Articulacion-Esternoclavicular|articulación esternoclavicular]]).
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=SJxhIz-POeU)
+> *3D ANATOMY - STERNUM (Faces, Borders, Muscle Insertions, Manubrium, Body and Xiphoid)*
+
+![](https://www.youtube.com/watch?v=aZBWqul-FY4)
+> *ANATOMY - STERNUM (Manubrium, Body, Xiphoid Process, Muscle Insertions, Faces and Borders)*

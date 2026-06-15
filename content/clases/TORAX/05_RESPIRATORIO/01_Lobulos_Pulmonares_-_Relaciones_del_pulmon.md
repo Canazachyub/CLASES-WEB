@@ -91,3 +91,9 @@ En el vértice, las relaciones del pulmón normal coinciden con las de su envolt
 La base pulmonar es cóncava en ambos sentidos y se amolda con exactitud sobre las partes laterales del **[[Diafragma|diafragma]]**. La pendiente anterior es suave hacia las inserciones esternocondrales del músculo, mientras que la posterior se acentúa bruscamente hacia la región de los pilares. El pulmón nunca desciende hasta el fondo del seno costodiafragmático posterior —queda separado de él al menos una altura de espacio intercostal.
 
 El diafragma interpone su espesor entre la base pulmonar y la cavidad abdominal: a la derecha, la **convexidad del [[Higado|hígado]]**; a la izquierda, la **tuberosidad mayor del [[Estomago|estómago]]** y el **[[Bazo|bazo]]**. Desde el punto de vista clínico, entre la base pulmonar y las vísceras intraabdominales pueden establecerse comunicaciones operatorias, traumáticas o inflamatorias. En las **hernias diafragmáticas congénitas**, el pulmón puede entrar en contacto directo con el estómago, el colon o el bazo.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=cC6lsNi7bic)
+> *Anatomy - Lung (Segmentation, Faces, Vertex, Vessels and Nerves)*

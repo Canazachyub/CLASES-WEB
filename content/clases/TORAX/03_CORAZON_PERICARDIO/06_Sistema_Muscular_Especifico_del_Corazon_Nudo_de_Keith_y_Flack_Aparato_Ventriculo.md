@@ -197,3 +197,9 @@ Desde el punto de vista fisiológico, la musculatura específica ha conservado l
 Desde el punto de vista morfológico, los nudos de excitación se desarrollan en los límites de las diferentes cámaras: el nudo de Keith y Flack en la unión del seno venoso con la aurícula; el nudo de Aschoff-Tawara y el tronco del fascículo de His en la región interauriculoventricular. Esto permite concebirlos como agentes de enlace entre segmentos musculares con cierta autonomía que deben colaborar en un ritmo cíclico continuo.
 
 Además, Koch observó que el desarrollo del aparato específico guarda relación íntima con las regiones de apertura y cierre de los segmentos cardíacos: el nudo sinoauricular se desarrolla a nivel de la crista terminalis (vestigio de la válvula sinusal derecha, de la que persisten las [[Válvula-de-Eustaquio|válvula de Eustaquio]] y de Tebesio); el nudo auriculoventricular y el fascículo de His están en relación con las válvulas auriculoventriculares. Asimismo, en la serie animal y en el desarrollo fetal, el fascículo de His está tanto más desarrollado cuanto más muscular es el aparato valvular. Cuando el tejido conjuntivo invade los velos membranosos (como en los mamíferos), el fascículo parece disminuir en importancia relativa. Por el contrario, en aves con hasta 900 pulsaciones por minuto, el sistema muscular específico es extraordinariamente abundante, con fibras de Purkinje no solo subendocárdicas sino también intramiocárdicas y subpericárdicas.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=qxI8DIB5bRg)
+> *CORAZON 7.avi*

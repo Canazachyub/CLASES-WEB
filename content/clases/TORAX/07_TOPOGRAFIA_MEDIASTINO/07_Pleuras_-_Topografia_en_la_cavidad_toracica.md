@@ -247,3 +247,12 @@ Cabe destacar que esta división es en parte convencional: por encima y por deba
 ![FIG.642_Fig._609](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/TORAX/07_TOPOGRAFIA_MEDIASTINO/FIG.642_Fig._609.png)
 
 > *Corte sagital del mediastino (esquemático) con las paredes anterior, posterior, superior, inferior y laterales del mediastino anterior y posterior; identifica el esternón, columna, diafragma, esófago, aorta, tráquea y bronquios.*
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=37orC0jq0vc)
+> *MEDIASTINUM*
+
+![](https://www.youtube.com/watch?v=ExXceA9fkQc)
+> *Anatomy - Mediastinum (Superior, Anterior, Middle and Posterior, Division, Contents)*

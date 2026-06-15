@@ -89,3 +89,12 @@ Las venas cardíacas no constituyen un sistema vascular cerrado. Se anastomosan 
 Bérand describió dos venas originadas en el infundíbulo y en la proximidad del surco interventricular anterior que desembocan, respectivamente, en el plexo venoso preaórtico y en el plexo que acompaña a la arteria pulmonar. En condiciones normales alcanzan hasta **2 mm de diámetro**; en condiciones patológicas pueden dilatarse y constituir una vía derivativa de importancia para la sangre venosa de las paredes cardíacas.
 
 > *Nota embriológica:* La corriente venosa de la cara anterior del corazón es tributaria primitivamente de la vena cava superior derecha, mientras que la cara posterior drena a la vena cava superior izquierda. Esta última queda representada en el adulto por el seno coronario, incorporado definitivamente a la aurícula derecha. Ciertas anomalías reproducen este patrón primitivo.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=9KGjbulRpSA)
+> *ANATOMÍA - SENO CORONARIO y VENAS del CORAZÓN (Tributarias, Válvulas, Origen, Importancia)*
+
+![](https://www.youtube.com/watch?v=lMwnXevm14k)
+> *CORAZON 8.avi*

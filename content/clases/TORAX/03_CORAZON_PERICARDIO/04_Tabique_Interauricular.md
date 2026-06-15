@@ -30,3 +30,9 @@ La cara derecha del tabique es muy delgada en su porción media, zona que corres
 ### Orificio interauricular
 
 Cuando existe, el **[[Orificio-Interauricular]]** pone en comunicación las dos aurículas; se localiza a nivel de la zona delgada central (fosa oval). Cabe destacar que el tabique llega un poco más abajo en la aurícula derecha que en la izquierda: una aguja hundida en la parte más declive de la aurícula derecha penetra en el **ventrículo izquierdo**, no en la aurícula opuesta — dato de relevancia en procedimientos de punción transeptal.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=MvU8MTFBHic)
+> *CORAZON 13.avi*

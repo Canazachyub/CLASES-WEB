@@ -176,3 +176,9 @@ Cinco ramas en total, una anastomótica y cuatro musculares:
 ## Relevancia clínica
 
 Desde el punto de vista clínico, la lesión del recurrente izquierdo en el mediastino (por tumores, adenopatías o maniobras quirúrgicas sobre el cayado aórtico) produce **disfonía** por parálisis de la cuerda vocal izquierda. Por su parte, la variabilidad del cruce recurrente–tiroidea inferior obliga a identificar siempre el nervio antes de ligar el pedículo durante la tiroidectomía. Asimismo, el signo de Ortner (compresión del recurrente por aneurisma aórtico o cardiomegalia auricular) es una manifestación directa de estas relaciones torácicas.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=m6-0YnCToWM)
+> *Anatomy - Vagus Nerve (Apparent Real Origin, Course, Collateral Branches)*

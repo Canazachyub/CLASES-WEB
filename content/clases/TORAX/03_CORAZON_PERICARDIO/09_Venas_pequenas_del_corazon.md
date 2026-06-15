@@ -72,3 +72,9 @@ Basándose en inyecciones experimentales, Langer distinguió dos tipos de venas 
 
 - **Tipo 1 — verdaderas venas de Tebesio**: proceden de las redes capilares del [[Miocardio]] o del endocardio y desembocan directamente en las cavidades.
 - **Tipo 2 — venas perforantes**: nacen en la superficie exterior del corazón (de ramas de la [[Gran-Vena-Coronaria]] o de las cardiacas accesorias), atraviesan el miocardio y el endocardio de fuera a dentro, y desembocan en las cavidades. Constituirían una **vía colateral derivativa** — o "conducto de seguridad" — para la red venosa subpericardiaca.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=ZQ183dlXDoc)
+> *CORAZON 12.avi*

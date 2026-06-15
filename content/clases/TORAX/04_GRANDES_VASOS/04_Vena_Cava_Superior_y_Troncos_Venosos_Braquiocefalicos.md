@@ -176,3 +176,12 @@ Muy delgadas y numericamente variables. Una parte desemboca en los troncos braqu
 #### 9. Venas Mediastínicas
 
 Igualmente delgadas; desembocan en los troncos venosos más próximos.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=Zt4p4IT7WDs)
+> *Anatomía - VENA CAVA y TRONCOS BRAQUIOCEFÁLICOS (Origen, Trayecto, Relaciones y Afluentes)*
+
+![](https://www.youtube.com/watch?v=5QNEttP6b3A)
+> *CORAZON 16.avi*

@@ -234,3 +234,9 @@ Se han descrito:
 ![FIG.177_Fig._916](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/TORAX/02_MUSCULOS_TORACICOS/FIG.177_Fig._916.png)
 
 > *Corte frontal del tórax a nivel del seno costodiafragmático que ilustra las relaciones del diafragma con la pared costal y la extensión variable del pulmón según la fase respiratoria.*
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=sZt4O8pEUuE)
+> *ANATOMY - DIAPHRAGM UPDATED! (Origin, Insertion, Relations, Vessels and Nerves, Action)*

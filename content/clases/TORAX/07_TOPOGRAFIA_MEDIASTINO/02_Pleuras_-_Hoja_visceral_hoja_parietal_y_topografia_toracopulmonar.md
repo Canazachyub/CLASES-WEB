@@ -278,3 +278,9 @@ La **pleura visceral** tiene terminaciones nerviosas muy escasas, sobre todo baj
 #### Vasos linfáticos
 - **Pleura parietal**: red de capilares linfáticos en la capa subpleural, conectada con los sistemas linfáticos regionales. No se admite hoy la existencia de una red en la capa submesotelial.
 - **Pleura visceral** (descripción de Wywodkorf, 1856): red de capilares linfáticos en la capa subpleural, continúa la red de los tabiques interlobulillares. Ningún capilar linfático procede directamente de los alvéolos pulmonares.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=t0eYdIezb7Y)
+> *Anatomy - PLEURA (Parietal, Visceral, Pleural Recesses, Vessels and Nerves)*

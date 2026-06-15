@@ -175,3 +175,18 @@ Cabe destacar que la anatomía por sí sola no permite establecer el valor funci
 ### Circulación coronaria en el recién nacido
 
 En el neonato las redes vasculares son más limpias y regulares, las anastomosis anatómicas más evidentes y los vasos relativamente más superficiales por la delgada musculatura. El desarrollo ulterior rompe esta regularidad: algunas anastomosis se desarrollan mientras otras permanecen estacionarias o regresan, reflejo de la ley de adaptación vascular al crecimiento orgánico.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=CFd69HH4MNY)
+> *3D ANATOMY - CORONARY ARTERIES (Origin, Course, Branches, Anatomical Variants)*
+
+![](https://www.youtube.com/watch?v=31_mN3zyqfk)
+> *Anatomía - Irrigación del Corazón (Dominancia, Codominancia, Anastomosis Coronaria)*
+
+![](https://www.youtube.com/watch?v=a7vX6yjRRhY)
+> *CORAZON 10.avi*
+
+![](https://www.youtube.com/watch?v=8R5OvJqrzYw)
+> *CORAZON 11.avi*

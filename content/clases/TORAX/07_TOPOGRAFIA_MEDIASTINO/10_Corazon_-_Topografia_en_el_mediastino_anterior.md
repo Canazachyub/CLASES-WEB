@@ -131,3 +131,9 @@ Desde el punto de vista clínico, la aortitis aguda y crónica ([[Ateroma-Aortic
 ### Arteria pulmonar
 
 La **[[Arteria-Pulmonar]]** nace del [[Ventriculo-Derecho]] y se dirige oblicuamente de abajo arriba, de derecha a izquierda y de delante atrás, describiendo una curva de concavidad vuelta hacia atrás y a la derecha. Tras un trayecto de 45-55 mm se bifurca en rama derecha y rama izquierda hacia los pulmones correspondientes. Su longitud es de 45-55 mm y su diámetro medio de 30 mm.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=-L0roCzGUJE)
+> *Compartimento traqueo timo vascular pptx*

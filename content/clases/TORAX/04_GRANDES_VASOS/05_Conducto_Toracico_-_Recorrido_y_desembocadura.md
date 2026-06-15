@@ -150,3 +150,9 @@ Series documentadas (Verneuil: 19/24 únicos, 3 dobles, 2 triples; Wendel: 9/17 
 ## Interpretación embriológica y filogenética
 
 Las variaciones descritas se comprenden a la luz de la ontogenia y la filogénesis. En los estadios embrionarios precoces existen dos conductos torácicos. Posteriormente se establecen anastomosis entre ambos en el tramo subacigoaórtico y sobrevienen fenómenos de reducción variables —paralelos al desarrollo del sistema cava superior y las venas ácigos— que en el humano afectan sobre todo a la porción supracigoaórtica derecha. Esto explica la desembocadura casi constante a la izquierda y la frecuencia del desdoblamiento inferior. Pensa señala que el aspecto plexiforme es más frecuente en individuos de edad avanzada, atribuyéndolo a un crecimiento linfático tardío postembrionario.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=OoT3fE_duFM)
+> *Anatomy - Thoracic Duct, Great Lymphatic Vein and Cistern Chyle*

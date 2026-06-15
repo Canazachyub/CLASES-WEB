@@ -130,3 +130,36 @@ Las relaciones descritas corresponden a valores medios del adulto normal. Si bie
 - **Configuración torácica** (tórax largo vs. ancho)
 - **Sexo**: el área cardiaca es ordinariamente menos extensa en la mujer y el adolescente
 - **Edad**: el corazón está algo más alto en el niño que en el anciano
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=F18fTi3EUHY)
+> *3D ANATOMY - Internal Configuration of the Heart (Atria, Ventricles, Valves, Pillars)*
+
+![](https://www.youtube.com/watch?v=0tlqHzx8v7Y)
+> *INTRODUCCIÓN al APARATO CARDIOVASCULAR (Estructuras, Función, Corazón y Vasos Sanguíneos)*
+
+![](https://www.youtube.com/watch?v=tjoaOFr-QVU)
+> *Anatomía - Práctica de Corazón (Configuración Externa Interna e Irrigació)n*
+
+![](https://www.youtube.com/watch?v=Ew_z9SCYGVA)
+> *Anatomy - Internal Configuration of the Heart (Atria, Ventricles, Valves, Papillary Muscles)*
+
+![](https://www.youtube.com/watch?v=sVd7JG7cid4)
+> *Anatomy - External Configuration of the Heart (Faces, Borders, Relationships, Precordial Area)*
+
+![](https://www.youtube.com/watch?v=7aWDqITOQNE)
+> *Cortando corazones pptx*
+
+![](https://www.youtube.com/watch?v=vIqq9al_UaM)
+> *CORAZON 2.avi*
+
+![](https://www.youtube.com/watch?v=rtexfKYCbcE)
+> *CORAZON 6*
+
+![](https://www.youtube.com/watch?v=IFAwkcKeRGg)
+> *CORAZON 5*
+
+![](https://www.youtube.com/watch?v=9kTQQzIdnjk)
+> *CORAZON 3.avi*

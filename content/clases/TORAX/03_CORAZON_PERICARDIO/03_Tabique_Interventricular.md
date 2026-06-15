@@ -100,3 +100,9 @@ Inmediatamente antes de la soldadura de ambos tabiques existe el **[[Foramen-de-
 ## Variaciones
 
 En ciertos mamíferos (buey) la musculatura llega hasta el origen de la aorta y no existe tabique membranoso. Asimismo, pueden hallarse variaciones en la constitución de la zona membranosa: presencia de cartílago (perro) e incluso de hueso (buey) en la región de la *pars membranacea*, que en esas especies actúa como punto de apoyo del origen aórtico derecho.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=I7AAR2PIOOk)
+> *CORAZON 4.avi*

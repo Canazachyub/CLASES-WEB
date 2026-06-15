@@ -132,3 +132,9 @@ La aorta atraviesa el **[[Orificio-Aortico-Diafragmatico|orificio posterior del 
 - **[[Arterias-Esofagicas|Arterias esofágicas]]**: ramas directas para el esófago torácico
 - **[[Arterias-Pericardicas|Arterias pericárdicas]]**: ramas para la cara posterior del pericardio
 - **[[Arterias-Mediastinicas|Arterias mediastínicas posteriores]]**: para el tejido celular y ganglios del mediastino posterior
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=cSGyZpq_U9k)
+> *CORAZON 14.avi*

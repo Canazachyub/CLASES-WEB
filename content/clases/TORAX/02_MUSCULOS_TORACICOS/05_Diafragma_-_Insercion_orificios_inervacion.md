@@ -116,3 +116,12 @@ Los vasos diafragmáticos inferiores están envueltos por el **plexo diafragmát
 ## Variaciones
 
 Se han descrito fascículos supernumerarios entre el diafragma y el psoas/cuadrado lumbar, o entre el diafragma y el transverso del abdomen. No obstante, la variante más significativa es la ausencia de fibras en la parte media del arco del cuadrado de los lomos, que genera el **hiato costodiafragmático**, con comunicación directa entre el espacio perirrenal y la pleura.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=Gj9sg4LzApo)
+> *Anatomy - Diaphragm (Origin, Insertions, Action, Irrigation, Hiatuses)*
+
+![](https://www.youtube.com/watch?v=wadIeO9BeQo)
+> *DIAFRAGMA.avi*
