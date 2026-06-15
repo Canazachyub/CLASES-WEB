@@ -1,149 +1,84 @@
 ---
-subtema: "Musculos Dorsales del Pie - Pedio"
-seccion: "03_MIOLOGIA"
-fuente: "Testut & Latarjet - Tratado de Anatomia Humana"
+tags: [anatomia, miembro-inferior, miologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
-# Musculos Dorsales del Pie - Pedio
+# Músculos Dorsales del Pie — Pedio
 
-<!-- meta: tipo=texto | seccion=MIOLOGIA | figura=no -->
+## Generalidades: Músculos del Pie
 
-# Musculos del pie
+Los **[[Musculos-del-Pie|músculos del pie]]** son veinte en total, distribuidos en cuatro regiones:
 
-Los **[[Musculos del Pie]]** son veinte.
+- **[[Region-Dorsal-del-Pie|Región dorsal]]** — cara superior del pie
+- **[[Region-Plantar-Interna|Región plantar interna]]** — borde interno; músculos del dedo gordo
+- **[[Region-Plantar-Externa|Región plantar externa]]** — borde externo; músculos del dedo pequeño
+- **[[Region-Plantar-Media|Región plantar media]]** — porción central entre las dos anteriores
 
-Se distribuyen en cuatro regiones:
+Estas regiones son homólogas a las de la mano, salvo la región dorsal, que no tiene representación en ella.
 
-- [[Region Dorsal del Pie]];
-- [[Region Plantar Interna]];
-- [[Region Plantar Externa]];
-- [[Region Plantar Media]].
+---
 
-La region dorsal ocupa la cara superior del pie.
+## Región Dorsal: Pedio
 
-Las tres regiones plantares ocupan la cara inferior:
+La [[Region-Dorsal-del-Pie|región dorsal]] comprende un único músculo: el **[[Pedio|pedio]]** o **extensor corto de los dedos del pie**.
 
-- la region plantar interna corresponde al borde interno y contiene los musculos destinados al dedo gordo;
-- la region plantar externa corresponde al borde externo y contiene los musculos destinados al dedo pequeno;
-- la region plantar media ocupa el espacio intermedio.
+El [[Pedio|pedio]] es un músculo aplanado y delgado, situado en la cara dorsal del pie, que se extiende desde la primera fila del [[Tarso|tarso]] hasta los cuatro primeros dedos.
 
-Estas regiones reproducen, en general, la disposicion de la mano.
+![FIG.1039](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1039_Pie_visto_por_su_cara_dorsal.png)
+> *Vista dorsal del pie mostrando la situación del pedio en relación con los tendones extensores y los elementos osteoarticulares subyacentes.*
 
-La excepcion es la region dorsal, que no tiene equivalente muscular directo en la mano.
+### Inserciones
 
-# Region dorsal del pie
+#### Origen (posterior)
+- **[[Calcaneo|Calcáneo]]** — parte anterior y superior
+- **Fascículos fibrosos** del hueco [[Calcaneo-Astragalino|calcáneo-astragalino]]
 
-La **[[Region Dorsal del Pie]]** contiene un solo musculo:
+#### Terminación (anterior)
+El músculo se dirige oblicuamente hacia delante y adentro, dividiéndose en **cuatro fascículos carnosos**, cada uno con su tendón aplanado:
 
-- [[Pedio]];
-- tambien llamado [[Extensor Corto de los Dedos del Pie]].
+- **1.er fascículo** → extremo posterior de la [[Primera-Falange|primera falange]] del **[[Dedo-Gordo|dedo gordo]]**
+- **2.°, 3.° y 4.° fascículos** → divergen hacia los dedos 2.°, 3.° y 4.°; terminan a nivel de la [[Articulacion-Metatarsofalangica|articulación metatarsofalángica]], en la cara peronea de los tendones del **[[Extensor-Largo-Comun-de-los-Dedos|extensor largo común de los dedos]]**
 
-# Pedio o extensor corto de los dedos del pie
+![FIG.1064](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1064_Pie_visto_por_su_cara_dorsal_previa_ablacion_de_los_tendones_superficiales.png)
+> *Pie dorsal con tendones superficiales extirpados, exponiendo los fascículos del pedio y su disposición hacia los cuatro primeros dedos.*
 
-El **[[Pedio]]** es un musculo aplanado y delgado.
+### Relaciones
 
-Esta situado en el dorso del pie.
+El pedio es aplanado de arriba abajo y presenta dos caras y dos bordes.
 
-Se extiende desde la primera fila del tarso hasta los cuatro primeros dedos.
+#### Cara superficial (de profundo a superficial)
+- **[[Aponeurosis-del-Pedio|Aponeurosis del pedio]]** — propia del músculo
+- Tendones del **[[Extensor-Comun|extensor común]]** y del **[[Peroneo-Anterior|peroneo anterior]]**
+- [[Aponeurosis-del-Pie|Aponeurosis del pie]]
+- Piel
 
-## Inserciones
+#### Cara profunda
+- Cubre los huesos y articulaciones del [[Tarso|tarso]], los [[Metatarsianos|metatarsianos]] y los espacios [[Interoseos|interóseos]]
 
-El pedio nace por atras mediante fasciculos carnosos y aponeuroticos.
+#### Bordes
+- **Borde interno** — paralelo al tendón del [[Extensor-Propio-del-Dedo-Gordo|extensor propio del dedo gordo]] (a pocos mm medialmente); la **[[Arteria-Pedia|arteria pedia]]** sigue primero su borde interno y después queda cubierta por él
+- **Borde externo** — en relación con el **[[Cuboides|cuboides]]** y el quinto [[Metatarsiano|metatarsiano]]
 
-Sus inserciones de origen se realizan:
+![FIG.1063](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1063_Corte_de_la_garganta_del_pie_izquierdo_que_pasa_a_traves_de_los_maleolos_por_enc.png)
+> *Corte transversal a la altura de los maléolos del pie izquierdo: muestra la disposición de los tendones extensores, la arteria pedia y sus relaciones vasculonerviosas en la garganta del pie.*
 
-- en la parte anterior y superior del calcaneo;
-- en los fasciculos fibrosos del hueco calcaneoastragalino.
+### Inervación
 
-Desde este origen se dirige hacia delante y adentro.
+El [[Pedio|pedio]] está inervado por la **rama externa del [[Tibial-Anterior|tibial anterior]]**. Dicha rama pasa por debajo del músculo y, en la inmensa mayoría de los casos, envía un ramo especial al fascículo interno.
 
-Luego se divide en cuatro fasciculos carnosos.
+### Acción
 
-Cada fasciculo termina en un tendon aplanado y delgado.
+El pedio actúa como auxiliar del [[Extensor-Largo-Comun-de-los-Dedos|extensor largo]], extendiendo los cuatro primeros dedos sobre el [[Metatarso|metatarso]]. Además, por su oblicuidad, corrige la oblicuidad contraria del extensor largo, de modo que la extensión digital se produce directamente en el plano anteroposterior.
 
-## Tendones terminales
+### Variaciones
 
-El primer tendon se dirige al dedo gordo.
-
-Se inserta en el extremo posterior de la primera falange del dedo gordo.
-
-Los otros tres tendones se dirigen a los dedos segundo, tercero y cuarto.
-
-Terminan a nivel de las articulaciones metatarsofalangicas, en el lado externo o peroneo de los tendones correspondientes del extensor largo comun de los dedos.
-
-## Relaciones
-
-El pedio, aplanado de arriba abajo, presenta:
-
-- dos caras;
-- dos bordes.
-
-### Cara superficial
-
-La cara superficial esta cubierta, de profundo a superficial, por:
-
-- la aponeurosis propia del pedio;
-- los tendones del extensor comun de los dedos y del peroneo anterior;
-- la aponeurosis dorsal del pie;
-- la piel.
-
-### Cara profunda
-
-La cara profunda cubre:
-
-- los huesos del tarso;
-- las articulaciones del tarso;
-- los metatarsianos;
-- los espacios interoseos.
-
-### Borde interno
-
-El borde interno es casi paralelo al tendon del extensor propio del dedo gordo.
-
-La **[[Arteria Pedia]]** sigue primero este borde y luego queda cubierta por el pedio.
-
-### Borde externo
-
-El borde externo se relaciona sucesivamente con:
-
-- el cuboides;
-- el quinto metatarsiano.
-
-## Inervacion
-
-El pedio esta inervado por la rama externa del **[[Nervio Tibial Anterior]]**.
-
-Esta rama pasa por debajo del musculo.
-
-Con frecuencia envia un ramo especial al fasciculo interno del pedio.
-
-## Accion
-
-El pedio es auxiliar del extensor largo comun de los dedos.
-
-Extiende los cuatro primeros dedos sobre el metatarso.
-
-Por su direccion oblicua, corrige la oblicuidad contraria del extensor largo comun.
-
-Asi permite que la extension de los dedos se efectue siguiendo el plano anteroposterior.
-
-## Variedades
-
-El pedio puede presentar:
-
-- desdoblamiento de uno o varios tendones;
-- fasciculos supernumerarios, especialmente entre el primero y el segundo;
-- fasciculo accesorio para el dedo gordo;
-- ausencia de uno o dos fasciculos;
-- aislamiento del fasciculo interno como **[[Extensor Corto del Dedo Gordo]]**;
-- conexiones variables con el extensor largo comun.
-
-Sus tendones pueden terminar en falanges, sesamoideos o espacios interoseos.
-
-Algunos fasciculos cortos pueden insertarse en:
-
-- cuboides;
-- cuneiformes;
-- extremidades posteriores de los metatarsianos.
-
-Tambien se han descrito fasciculos llamados **[[Lumbricoides del Pedio]]**, extendidos desde la segunda fila del tarso hacia los metatarsianos o espacios interoseos.
+- **Desdoblamiento tendinoso** — frecuente en uno o varios tendones
+- **Fascículo supernumerario** — habitualmente entre el 1.° y 2.°; puede existir uno específico para el dedo gordo
+- **Reducción fascicular** — pérdida de uno o dos fascículos
+- **[[Extensor-Corto-del-Dedo-Gordo|Extensor corto del dedo gordo]]** — aislamiento del fascículo interno como músculo independiente; disposición característica de diversas especies de monos
+- **Conexiones con el extensor largo** — uniones más o menos íntimas de longitud variable
+- **Inserciones atípicas distales** — terminación en falanges, [[Sesamoideos|sesamoideos]] o espacios interóseos
+- **Fascículos cortos** — inserción en el [[Cuboides|cuboides]], [[Cuneiformes|cuneiformes]] o extremo posterior de los metatarsianos
+- **Fascículos "lumbricoides"** (denominación del autor original) — de la segunda fila del tarso a los metatarsianos o a los espacios interóseos

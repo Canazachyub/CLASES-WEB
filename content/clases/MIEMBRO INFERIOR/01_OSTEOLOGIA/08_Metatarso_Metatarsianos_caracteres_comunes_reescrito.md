@@ -1,334 +1,190 @@
 ---
-subtema: "Metatarso - Metatarsianos: caracteres comunes"
-seccion: "01_OSTEOLOGIA"
-fuente: "Testut & Latarjet - Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, osteologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
-# Metatarso - Metatarsianos: caracteres comunes
+# Metatarso — Metatarsianos: Caracteres Comunes y Diferenciales
 
-### B. Metatarso
+## Generalidades
 
-- El **[[Metatarso]]** está formado por cinco huesos llamados **[[Metatarsianos]]**.
-- Los metatarsianos parten de la segunda fila del tarso.
-- Se dirigen de atrás adelante.
-- Sirven de base a cada uno de los cinco dedos del pie.
-- Se nombran primero, segundo, tercero, cuarto y quinto, contados de dentro afuera.
-- Están unidos y articulados entre sí por su extremidad posterior.
-- En el resto de su extensión están separados por un espacio oval.
-- Este espacio se denomina **[[Espacio interóseo del pie]]**.
-- Como los metacarpianos, los metatarsianos presentan:
-  - caracteres generales;
-  - caracteres diferenciales.
+El **[[Metatarso]]** está formado por cinco huesos, los **[[Metatarsianos]]**, que parten de la segunda fila del [[Tarso]] y se dirigen de atrás a delante sirviendo de base a cada uno de los cinco dedos del pie. Se numeran del 1.° al 5.° de dentro a fuera. Son homólogos de los [[Metacarpianos]] de la mano y presentan, al igual que ellos, caracteres generales comunes a todos y caracteres diferenciales propios de cada uno. En su extremidad posterior los metatarsianos están unidos y articulados entre sí; en el resto de su extensión quedan separados por un espacio oval denominado **[[Espacio-Interóseo-Del-Pie]]**.
 
-#### 1. Caracteres generales de los metatarsianos
+Cabe destacar que el uso continuo de calzados estrechos inmoviliza estas articulaciones, favoreciendo su anquilosis progresiva por desuso.
 
-- Los **[[Metatarsianos]]** pertenecen a la clase de los huesos largos.
-- Cada metatarsiano presenta:
-  - cuerpo;
-  - extremo posterior o tarsiano;
-  - extremo anterior o digital.
+---
 
-#### A. Cuerpo
+## Caracteres Generales de los Metatarsianos
 
-- El **[[Cuerpo del metatarsiano]]** describe una curva de concavidad inferior.
-- Está ligeramente torcido sobre su eje.
-- Por esta torsión, la cara superior tiende a hacerse interna al aproximarse al extremo digital.
-- El cuerpo es prismático triangular.
-- Presenta:
-  - tres caras;
-  - tres bordes.
-- De las tres caras:
-  - una es superior y forma parte del dorso del pie;
-  - dos son laterales, interna y externa.
-- Las caras laterales circunscriben los espacios interóseos.
-- De los tres bordes:
-  - uno es inferior y corresponde a la planta;
-  - dos son laterales, interno y externo.
+Los metatarsianos son **huesos largos** y presentan un cuerpo y dos extremos (posterior y anterior).
 
-#### B. Extremo posterior
+### Cuerpo
 
-- El **[[Extremo posterior del metatarsiano]]**, o extremo tarsiano, tiene forma de cuña.
-- Su base cuadrangular forma parte de la cara dorsal del pie.
-- Su vértice, más estrecho, se dirige hacia la región plantar.
-- De modo general presenta cinco carillas:
-  - tres articulares;
-  - dos no articulares.
-- Las **[[Carillas no articulares del metatarsiano]]** son:
-  - superior, dorsal;
-  - inferior, plantar y menos ancha.
-- Ambas prestan inserción a ligamentos.
-- Las **[[Carillas articulares del metatarsiano]]** son:
-  - una posterior;
-  - dos laterales.
-- La carilla posterior:
-  - tiene forma más o menos triangular;
-  - es articular en toda su extensión;
-  - se relaciona con el borde anterior del tarso.
-- Las carillas laterales:
-  - se articulan con los metatarsianos inmediatos;
-  - pueden articularse también con algunos huesos del tarso;
-  - presentan rugosidades inferiores para ligamentos.
+El **[[Cuerpo-Del-Metatarsiano]]** describe una curva de concavidad inferior y aparece ligeramente torcido sobre su eje, de modo que su cara superior tiende a hacerse interna hacia la extremidad digital. Es de sección prismático-triangular.
 
-#### C. Extremo anterior
+#### Caras del cuerpo
+- **Cara superior** — forma parte de la región dorsal del pie.
+- **Cara lateral interna** — circunscribe el espacio interóseo interno.
+- **Cara lateral externa** — circunscribe el espacio interóseo externo.
 
-- El **[[Extremo anterior del metatarsiano]]**, o extremo digital, tiene forma de cabeza articular.
-- Está aplanado transversalmente.
-- Es un verdadero cóndilo.
-- Se prolonga más hacia la región plantar que hacia la región dorsal.
-- Por arriba, la superficie articular está limitada por una ranura transversal.
-- Por abajo, se prolonga en un tubérculo grueso.
-- Este tubérculo está escotado en su parte media para el paso de los tendones flexores.
-- A los lados, el cóndilo presenta:
-  - fosita rugosa;
-  - tubérculo posterior para los ligamentos laterales de la articulación metatarsofalángica.
+#### Bordes del cuerpo
+- **Borde inferior** — corresponde a la planta del pie.
+- **Borde lateral interno**
+- **Borde lateral externo**
 
-#### 2. Caracteres diferenciales de los metatarsianos
+### Extremo Posterior (Tarsiano / Proximal)
 
-- Los metatarsianos difieren entre sí por volumen, longitud y morfología del extremo posterior.
-- El **[[Primer metatarsiano]]**:
-  - es el más corto;
-  - es el más voluminoso.
-- El **[[Quinto metatarsiano]]**:
-  - es más corto que los metatarsianos centrales;
-  - es menos voluminoso que los metatarsianos centrales.
-- Entre los metatarsianos centrales:
-  - el segundo es el más largo;
-  - el tercero sobresale por delante del cuarto;
-  - el cuarto sobresale por detrás del tercero.
-- La longitud permite reconocerlos solo cuando pertenecen al mismo pie.
-- En piezas aisladas de sujetos distintos, el criterio más seguro es la morfología del extremo proximal.
+El **[[Extremo-Posterior-Del-Metatarsiano]]** adopta forma de cuña con base cuadrangular dorsal y vértice plantar. Presenta cinco carillas: tres articulares y dos no articulares.
 
-#### A. Primer metatarsiano
+#### Carillas no articulares
+- **Superior (dorsal)** — presta inserción a ligamentos.
+- **Inferior (plantar)** — más estrecha; también ligamentosa.
 
-- El **[[Primer metatarsiano]]** se reconoce por sus dos extremos.
-- Su extremo posterior presenta una carilla para la primera cuña.
-- Esta carilla:
-  - tiene forma de media luna;
-  - dirige su concavidad hacia fuera.
-- Por delante y arriba de esta carilla, en la parte externa del extremo posterior, puede existir una pequeña carilla para el segundo metatarsiano.
-- Por abajo y afuera, el extremo tarsiano se prolonga en la **[[Apófisis del primer metatarsiano]]**.
-- Esta apófisis recibe el tendón del peroneo lateral largo.
-- En algunos casos la apófisis se reduce a una impresión rugosa.
-- El extremo anterior del primer metatarsiano:
-  - es cuadrilátero;
-  - es más voluminoso que el de los demás metatarsianos;
-  - presenta en la región plantar dos ranuras anteroposteriores.
-- Las ranuras plantares:
-  - son lisas;
-  - están separadas por una cresta obtusa;
-  - se relacionan con los dos sesamoideos de la articulación metatarsofalángica del dedo gordo.
+#### Carillas articulares
+- **Carilla posterior** — triangular, articular en toda su extensión; se relaciona con el borde anterior del tarso.
+- **Carillas laterales (×2)** — articulan con los metatarsianos adyacentes y a veces con huesos del tarso; presentan facetas articulares en la parte superior y rugosidades ligamentosas por debajo.
+
+### Extremo Anterior (Digital / Distal)
+
+![FIG.486](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.486_.png)
+> *Vista dorsal del pie completo: muestra la disposición de los cinco metatarsianos respecto al tarso y las falanges; permite orientar la descripción del extremo anterior de cada hueso.*
+
+![FIG.488](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.488_.png)
+> *Vista plantar del pie: evidencia la relación del extremo anterior del 1.° metatarsiano con los sesamoideos (n.° 14 y 15) y el canal del cuboides para el peroneo lateral largo.*
+
+El **[[Extremo-Anterior-Del-Metatarsiano]]** tiene forma de cabeza articular aplanada transversalmente: es un verdadero cóndilo que se extiende algo más hacia la región plantar que hacia la dorsal.
+
+- **Por arriba** — la superficie articular está limitada por una ranura transversal.
+- **Por abajo** — se prolonga en un grueso tubérculo escotado en su parte media para el paso de los tendones flexores.
+- **A los lados** — el cóndilo presenta una fosita rugosa y, por detrás, un tubérculo para la inserción de los ligamentos laterales de la articulación [[Metatarsofalángica]].
+
+---
+
+## Conformación Interior y Conductos Nutricios
+
+Los metatarsianos tienen la textura característica de los huesos largos: cuerpo de tejido compacto con conducto medular, y extremos de tejido esponjoso.
+
+Los **[[Agujeros-Nutricios-De-Los-Metatarsianos]]** se ubican en el tercio medio del hueso; en el 96% de los casos se abren en una cara plantar. La dirección del conducto varía:
+
+- **1.° metatarsiano** — se dirige oblicuamente hacia la extremidad **distal**; siempre cerca del borde peroneo.
+- **2.° y 3.° metatarsianos** — hacia la extremidad **proximal**; pueden estar en borde tibial o peroneo.
+- **4.° metatarsiano** — predominantemente cerca del borde **tibial**.
+- **5.° metatarsiano** — predominantemente cerca del borde **tibial** (9 de 10 casos, según Testut & Latarjet con Siraud).
+
+---
+
+## Caracteres Diferenciales de los Metatarsianos
+
+Los metatarsianos difieren entre sí en volumen y longitud. El **1.°** es el más corto pero el más voluminoso. El **2.°** es el más largo de todos. El **3.°** y el **4.°** son aproximadamente iguales en longitud total (el 3.° sobresale por delante, el 4.° por detrás). El **5.°** es más corto y menos voluminoso que los centrales.
+
+Los caracteres diferenciales decisivos residen en la morfología del **extremo posterior** y, en particular, en el número y disposición de sus carillas articulares laterales.
+
+### A. Primer Metatarsiano
+
+![FIG.487](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.487_.png)
+> *Vista dorsal con inserciones musculares: detalla el tibial anterior y los interóseos dorsales sobre el 1.° y 2.° metatarsiano, así como el peroneo anterior sobre el 4.°*
+
+#### Extremo posterior
+- Carilla para la [[Primera-Cuña]] en forma de **media luna** con concavidad hacia fuera.
+- Carilla lateral externa **no constante** para el 2.° metatarsiano.
+- **[[Apófisis-Del-Primer-Metatarsiano]]** (inferointerna): tubérculo donde se inserta el [[Peroneo-Lateral-Largo]]; a veces reducida a una impresión rugosa.
+
+#### Extremo anterior
+- Forma **cuadrilátera** y mayores dimensiones que los demás.
+- Dos **ranuras anteroposteriores** plantares (fondo liso) separadas por una cresta obtusa, en relación con los dos **[[Sesamoideos]]** de la articulación metatarsofalángica del dedo gordo.
 
 #### Conexiones
-
-- El primer metatarsiano se articula con:
-  - primera cuña;
-  - segundo metatarsiano, de modo no constante;
-  - primera falange del dedo gordo.
+- **Por atrás:** [[Primera-Cuña]]
+- **Por atrás y afuera:** 2.° metatarsiano *(no constante)*
+- **Por delante:** primera falange del [[Dedo-Gordo]]
 
 #### Inserciones musculares
+- [[Tibial-Anterior]]
+- [[Peroneo-Lateral-Largo]]
+- [[Primer-Interóseo-Dorsal]]
 
-- El primer metatarsiano recibe:
-  - tibial anterior;
-  - peroneo lateral largo;
-  - primer interóseo dorsal.
+---
 
-#### B. Segundo metatarsiano
+### B. Segundo Metatarsiano
 
-- En el **[[Segundo metatarsiano]]** interesa sobre todo el extremo posterior.
-- Su cara posterior presenta una carilla triangular, ligeramente cóncava, para la segunda cuña.
-- En su parte interna presenta:
-  - una carilla para la primera cuña;
-  - por delante de ella, una carilla no constante para el primer metatarsiano.
-- En su parte externa presenta un canal rugoso dirigido de atrás adelante.
-- Este canal separa dos carillas articulares:
-  - superior;
-  - inferior.
-- Cada una de estas carillas se subdivide por una cresta vertical.
-- Por ello, el lado externo del segundo metatarsiano tiene cuatro carillas pequeñas.
-- Las dos carillas posteriores se relacionan con la tercera cuña.
-- Las dos carillas anteriores se relacionan con el tercer metatarsiano.
+#### Extremo posterior
+- **Parte posterior:** carilla triangular ligeramente cóncava para la [[Segunda-Cuña]].
+- **Parte interna:**
+    - Carilla para la [[Primera-Cuña]]
+    - Carilla para el 1.° metatarsiano *(no constante)*
+- **Parte externa:** canal rugoso anteroposterior que separa dos carillas articulares (superior e inferior), cada una subdividida en dos por cresta vertical → **cuatro carillas secundarias externas** en total:
+    - Dos posteriores: [[Tercera-Cuña]]
+    - Dos anteriores: 3.° metatarsiano
 
 #### Conexiones
-
-- El segundo metatarsiano se articula con seis huesos:
-  - primera cuña;
-  - segunda cuña;
-  - tercera cuña;
-  - primer metatarsiano;
-  - tercer metatarsiano;
-  - primera falange del segundo dedo.
+- 6 huesos: tres cuñas + 1.° y 3.° metatarsianos (extremo posterior) + primera falange del 2.° dedo (extremo anterior).
 
 #### Inserciones musculares
+- *Extremo posterior:* [[Tibial-Anterior]], [[Abductor-Oblicuo-Del-Dedo-Gordo]]
+- *Cuerpo:* [[Primer-Interóseo-Dorsal]], [[Segundo-Interóseo-Dorsal]]
 
-- El segundo metatarsiano recibe:
-  - en el extremo posterior, tibial anterior;
-  - en el extremo posterior, abductor oblicuo del dedo gordo;
-  - en el cuerpo, primer interóseo dorsal;
-  - en el cuerpo, segundo interóseo dorsal.
+---
 
-#### C. Tercer metatarsiano
+### C. Tercer Metatarsiano
 
-- En el **[[Tercer metatarsiano]]** se examina principalmente el extremo tarsiano.
-- En su parte posterior presenta una carilla triangular de base superior.
-- Esta carilla es articular en toda su extensión y corresponde a la tercera cuña.
-- Por dentro presenta dos pequeñas carillas:
-  - superior;
-  - inferior.
-- Estas carillas se relacionan con las carillas correspondientes del segundo metatarsiano.
-- Por fuera presenta una sola carilla, plana y oval, para el cuarto metatarsiano.
+#### Extremo posterior
+- **Parte posterior:** carilla triangular de base superior para la [[Tercera-Cuña]].
+- **Parte interna:** dos carillas articulares (superior e inferior) para el 2.° metatarsiano.
+- **Parte externa:** una sola carilla oval y plana para el 4.° metatarsiano.
 
 #### Conexiones
-
-- El tercer metatarsiano se articula con:
-  - tercera cuña;
-  - segundo metatarsiano;
-  - cuarto metatarsiano;
-  - primera falange del tercer dedo.
+- 4 huesos: [[Tercera-Cuña]] + 2.° y 4.° metatarsianos + primera falange del 3.° dedo.
 
 #### Inserciones musculares
+- *Extremo posterior:* [[Tibial-Posterior]], [[Abductor-Oblicuo-Del-Dedo-Gordo]]
+- *Cuerpo:* [[Segundo-Interóseo-Dorsal]], [[Tercer-Interóseo-Dorsal]], [[Primer-Interóseo-Plantar]]
 
-- El tercer metatarsiano recibe:
-  - en el extremo posterior, tibial posterior;
-  - en el extremo posterior, abductor oblicuo del dedo gordo;
-  - en el cuerpo, segundo interóseo dorsal;
-  - en el cuerpo, tercer interóseo dorsal;
-  - en el cuerpo, primer interóseo plantar.
+---
 
-#### D. Cuarto metatarsiano
+### D. Cuarto Metatarsiano
 
-- El **[[Cuarto metatarsiano]]** se articula por detrás con el cuboides.
-- En su parte posterior presenta una superficie articular para el cuboides.
-- Esta superficie:
-  - es plana o ligeramente cóncava;
-  - suele ser oval o cuadrilátera más que triangular.
-- En el lado interno del extremo posterior, junto a la cara dorsal, hay dos carillas pequeñas.
-- Estas carillas están separadas por una cresta vertical.
-- La carilla anterior se articula con el tercer metatarsiano.
-- La carilla posterior se relaciona con la tercera cuña.
-- En el lado externo hay una sola carilla para el quinto metatarsiano.
+#### Extremo posterior
+- **Parte posterior:** superficie articular plana o ligeramente cóncava (oval o cuadrilátera) para el [[Cuboides]].
+- **Lado interno (cara dorsal):** dos carillas separadas por cresta vertical:
+    - Anterior: 3.° metatarsiano
+    - Posterior: [[Tercera-Cuña]]
+- **Lado externo:** una carilla para el 5.° metatarsiano.
 
 #### Conexiones
-
-- El cuarto metatarsiano se articula con:
-  - cuboides;
-  - tercer metatarsiano;
-  - quinto metatarsiano;
-  - a veces, tercera cuña;
-  - primera falange del cuarto dedo.
+- 5 huesos: cuboides + 3.° metatarsiano + 5.° metatarsiano + [[Tercera-Cuña]] *(a veces)* + primera falange del 4.° dedo.
 
 #### Inserciones musculares
+- *Extremo posterior:* [[Tibial-Posterior]], [[Abductor-Oblicuo-Del-Dedo-Gordo]]
+- *Cuerpo:* [[Tercer-Interóseo-Dorsal]], [[Cuarto-Interóseo-Dorsal]], [[Segundo-Interóseo-Plantar]]
 
-- El cuarto metatarsiano recibe:
-  - en el extremo posterior, tibial posterior;
-  - en el extremo posterior, abductor oblicuo del dedo gordo;
-  - en el cuerpo, tercer interóseo dorsal;
-  - en el cuerpo, cuarto interóseo dorsal;
-  - en el cuerpo, segundo interóseo plantar.
+---
 
-#### E. Quinto metatarsiano
+### E. Quinto Metatarsiano
 
-- El **[[Quinto metatarsiano]]** presenta, por la parte del tarso, dos carillas articulares.
-- La carilla posterior:
-  - tiene forma triangular;
-  - tiene base interna y vértice externo;
-  - se articula con el cuboides.
-- La carilla interna se articula con el cuarto metatarsiano.
-- El extremo posterior se prolonga hacia atrás y afuera en una apófisis robusta.
-- Esta apófisis se denomina:
-  - **[[Apófisis del quinto metatarsiano]]**;
-  - **[[Tubérculo del quinto metatarsiano]]**.
-- En ella se inserta el tendón del peroneo lateral corto.
-- La apófisis puede quedar separada del resto del hueso, aunque esta disposición es muy rara.
+![FIG.489](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.489_.png)
+> *Vista plantar con inserciones musculares: muestra el aductor del dedo gordo, los interóseos plantares y el oponente del dedo pequeño, todos relevantes para las inserciones del 5.° metatarsiano.*
+
+#### Extremo posterior
+- **Carilla posterior:** triangular (base interna, vértice externo) para el [[Cuboides]].
+- **Carilla interna:** para el 4.° metatarsiano.
+- **[[Apófisis-Del-Quinto-Metatarsiano]]** (también llamada *tubérculo del quinto metatarsiano*): prominencia posterolateral robusta donde se inserta el [[Peroneo-Lateral-Corto]]. Puede estar completamente separada del hueso en casos excepcionales (Gruber: solo 3 casos).
 
 #### Conexiones
-
-- El quinto metatarsiano se articula con:
-  - cuboides;
-  - cuarto metatarsiano;
-  - primera falange del quinto dedo.
+- 3 huesos: [[Cuboides]] + 4.° metatarsiano + primera falange del 5.° dedo.
 
 #### Inserciones musculares
+- *Base:* [[Peroneo-Lateral-Corto]], [[Peroneo-Anterior]], [[Aductor-Del-Quinto-Dedo]], [[Flexor-Corto-Del-Quinto-Dedo]]
+- *Cuerpo:* [[Cuarto-Interóseo-Dorsal]], [[Tercer-Interóseo-Plantar]], [[Oponente-Del-Dedo-Pequeño]]
 
-- El quinto metatarsiano recibe siete inserciones musculares.
-- En la base se insertan:
-  - peroneo lateral corto;
-  - peroneo anterior;
-  - aductor del quinto dedo;
-  - flexor corto del quinto dedo.
-- En el cuerpo se insertan:
-  - cuarto interóseo dorsal;
-  - tercer interóseo plantar;
-  - oponente del dedo pequeño.
+---
 
-#### F. Resumen diferencial
+## Resumen: Cuadro Diferencial por Carillas Laterales del Extremo Posterior
 
-- Los caracteres diferenciales más útiles pertenecen al extremo posterior.
-- En especial dependen del número y disposición de las carillas articulares.
-- El primer metatarsiano tiene una sola carilla lateral:
-  - situada por fuera;
-  - no constante.
-- El quinto metatarsiano tiene una sola carilla lateral:
-  - situada por dentro;
-  - constante.
-- El tercer metatarsiano tiene tres carillas laterales:
-  - dos internas, superpuestas verticalmente;
-  - una externa.
-- El cuarto metatarsiano tiene tres carillas laterales:
-  - dos internas, superpuestas de delante atrás;
-  - una externa.
-- El segundo metatarsiano tiene seis carillas laterales:
-  - cuatro por fuera;
-  - dos por dentro.
-
-#### 3. Conformación interior de los metatarsianos
-
-- Los metatarsianos tienen la textura característica de los huesos largos.
-- El cuerpo está formado por tejido compacto.
-- En el cuerpo existe un conducto medular de dimensiones variables.
-- Los extremos están formados por tejido esponjoso.
-
-#### Agujeros nutricios de los metatarsianos
-
-- Los **[[Agujeros nutricios de los metatarsianos]]** tienen disposición análoga a la de los metacarpianos.
-- Se sitúan en el tercio medio del hueso.
-- En la mayoría de los casos se abren en una de las dos caras plantares.
-- En el primer metatarsiano, el conducto nutricio se dirige oblicuamente hacia la extremidad distal.
-- En los otros cuatro, se dirige hacia la extremidad proximal.
-- En la serie examinada por Testut y Siraud:
-  - el agujero nutricio faltó una vez en un tercer metatarsiano derecho;
-  - se abrió dos veces en la cara dorsal de dos cuartos metatarsianos de un mismo sujeto;
-  - en los demás casos se encontró en una cara plantar.
-- En el primer metatarsiano se sitúa cerca del borde externo o peroneo.
-- En el segundo metatarsiano puede situarse cerca del borde peroneo, cerca del borde tibial o equidistante.
-- En el cuarto y quinto metatarsianos predomina la situación cerca del borde tibial.
-- Como regla práctica:
-  - en el primer metatarsiano se aproxima al borde peroneo;
-  - en los dos últimos se aproxima al borde tibial;
-  - en el segundo y tercero puede situarse en el borde tibial o en el borde peroneo.
-
-#### Desarrollo
-
-- El desarrollo de los metatarsianos es análogo al de los metacarpianos.
-- Cada metatarsiano se desarrolla por dos puntos de osificación:
-  - punto primitivo;
-  - punto secundario.
-- El **[[Punto primitivo del metatarsiano]]** aparece en el tercer mes de vida intrauterina.
-- Forma:
-  - cuerpo;
-  - extremo tarsiano.
-- El **[[Punto secundario del metatarsiano]]** corresponde al extremo anterior.
-- Aparece después del nacimiento, entre los dos y cuatro años.
-- Se suelda al punto primitivo entre los dieciséis y dieciocho años.
-- De modo excepcional, el punto epifisario del primer metatarsiano se sitúa en el extremo tarsiano o proximal.
-- Esta disposición llevó a algunos anatomistas a considerar el primer metatarsiano como una falange.
-- El punto se relaciona con la teoría de la trifalangia del primer dedo del pie.
-
-#### Longitud comparada del dedo gordo
-
-- En numerosos monos, el dedo gordo es muy corto en relación con los demás dedos.
-- En el hombre adulto, el dedo gordo mide aproximadamente la mitad de la longitud total del pie.
-- En el orangután no alcanza la cuarta parte.
-- Las diferencias entre el pie humano y el de los monos se atenúan al estudiar fases embrionarias tempranas.
-- La relación entre segundo y primer metatarsianos es mayor en los embriones humanos que en el adulto.
-- Esta proporción se aproxima más a la de algunos monos adultos.
-- Este dato apoya la interpretación morfológica del primer metatarsiano dentro de la evolución del primer dedo.
+| Patrón de carillas laterales | Metatarsiano |
+|---|---|
+| 1 carilla lateral externa, no constante | **1.°** |
+| 1 carilla lateral interna, constante | **5.°** |
+| 3 carillas laterales: 2 internas superpuestas en vertical (superior + inferior, separadas por canal) + 1 externa | **3.°** |
+| 3 carillas laterales: 2 internas superpuestas en anteroposterior (anterior + posterior, contiguas) + 1 externa | **4.°** |
+| 6 carillas laterales: 4 externas + 2 internas | **2.°** |

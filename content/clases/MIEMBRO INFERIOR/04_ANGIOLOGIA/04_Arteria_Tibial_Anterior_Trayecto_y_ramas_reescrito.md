@@ -1,344 +1,137 @@
 ---
-subtema: "Arteria Tibial Anterior - Trayecto y ramas"
-seccion: "04_ANGIOLOGIA"
-fuente: "Testut & Latarjet - Tratado de Anatomia Humana"
+tags: [anatomia, miembro-inferior, angiologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
+---
+# Arteria Tibial Anterior — Trayecto y ramas
+
+## Contexto: Arteria Poplítea y su terminación
+
+La **[[Arteria-Poplitea|arteria poplítea]]** se bifurca al traspasar el anillo del sóleo en dos ramas terminales: la **[[Arteria-Tibial-Anterior|arteria tibial anterior]]** (rama anterior) y el **[[Tronco-Tibioperoneo|tronco tibioperoneo]]** (rama posterior).
+
+### Ramas colaterales de la poplítea
+
+#### Arterias gemelares
+
+Son dos, interna y externa, y nacen de la cara posterior de la poplítea a nivel de la interlínea articular, aisladamente o por tronco común. Descienden en dirección divergente y terminan en numerosos ramos en el gemelo correspondiente. Un ramo acompaña al nervio safeno externo con el nombre de **arteria safena externa** (*arteria saphena parva*), llegando hasta la región dorsal del pie.
+
+#### Arterias articulares (5 en total)
+
+![FIG.285](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/04_ANGIOLOGIA/FIG.285_Arteria_poplitea_y_sus_ramas_esquematica.png)
+> *Esquema de la arteria poplítea y sus siete ramas colaterales (dos gemelares y cinco articulares), con la bifurcación terminal en tibial anterior y tronco tibioperoneo.*
+
+- **Articulares superiores** (2) — nacen de la cara anterior de la poplítea, por encima de los cóndilos del fémur:
+    - *Articular superior interna*: rodea el cóndilo interno de atrás adelante, atraviesa las inserciones del tercer aductor; emite **ramo profundo** (anastomosa con la anastomótica mayor, irriga vasto interno) y **ramo superficial** (cara anterointerna de la rodilla, anastomosa con la articular inferior interna).
+    - *Articular superior externa*: rodea el cóndilo externo por debajo del bíceps; **ramo profundo** al vasto externo; **ramo superficial** al lado anteroexterno de la rodilla.
+- **Articular media** (1) — nace de la cara anterior de la poplítea, algo por encima de la línea articular; perfora el ligamento posterior de la rodilla y alcanza el espacio intercondíleo irrigando ligamentos cruzados, sinovial, tejido adiposo intercondíleo y extremidad inferior del fémur.
+- **Articulares inferiores** (2) — nacen a nivel o ligeramente por debajo de la interlínea articular:
+    - *Articular inferior interna*: rodea la tuberosidad interna de la tibia por debajo del ligamento lateral interno; suministra filetes a perióndicos y rótula; termina en el lado anteroexterno de la rótula anastomosándose con las demás articulares y la recurrente tibial anterior.
+    - *Articular inferior externa*: análoga a la precedente, rodea la tuberosidad externa de la tibia sobre el ligamento lateral externo; se ramifica en el lado anteroexterno de la rodilla.
+
+#### Círculo arterial prerrotuliano
+
+![FIG.286](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/04_ANGIOLOGIA/FIG.286_Circulo_arterial_prerrotuliano_cara_anterior.png)
+> *Las cinco arterias articulares de la poplítea convergen en la cara anterior de la rodilla formando la red rotuliana o círculo prerrotuliano. Esta red es la principal vía de circulación colateral tras ligadura de la arteria poplítea.*
+
+Las cuatro arterias articulares periféricas más la anastomótica mayor se anastomosan en la cara anterior de la rodilla constituyendo la **[[Red-Rotuliana|red rotuliana]]** o **círculo prerrotuliano**, reforzada además por la recurrente tibial anterior. De esta red parten ramúsculos terminales que irrigan la rótula, sus ligamentos y los tegumentos anteriores de la rodilla. Por esta red se restablece la circulación tras la ligadura de la poplítea.
+
+#### Variaciones de la poplítea
+
+Varias ramas colaterales pueden ser dobles o estar ausentes, suplidas por ramas vecinas. La articular media puede nacer de las articulares superiores o de la inferior interna. **WEBER** describió la *arteria articular de la cabeza del peroné*, rama accesoria a veces voluminosa, que emana de la parte inferior de la poplítea o del tronco tibioperoneo hacia la cabeza del peroné.
+
 ---
 
-# Arteria Tibial Anterior - Trayecto y ramas
+## Arteria Tibial Anterior
 
-<!-- meta: tipo=texto | seccion=ANGIOLOGIA | figura=no -->
+### Límites
 
-# Arteria tibial anterior
+La [[Arteria-Tibial-Anterior|arteria tibial anterior]] comienza en el **anillo del sóleo** y termina a la altura de la **interlínea articular tibiotarsiana**, bajo el [[Ligamento-Anular-Anterior-Del-Tarso|ligamento anular anterior del tarso]], donde continúa como **[[Arteria-Pedia|arteria pedia]]**.
 
-La **[[Arteria Tibial Anterior]]** es la rama anterior de bifurcacion de la arteria poplitea.
+### Trayecto y dirección
 
-Pasa del compartimiento posterior al compartimiento anterior de la pierna.
+La arteria presenta primero un corto segmento inicial en el compartimiento posterior de la pierna. A continuación atraviesa la parte superior del espacio interóseo a través de un orificio osteofibroso limitado por tibia, peroné, articulación peroneotibial superior y reborde superior del ligamento interóseo; el punto de entrada al compartimiento anterior se sitúa a aproximadamente **3 cm por debajo de la cabeza del peroné**.
 
-En la garganta del pie continua como **[[Arteria Pedia]]**.
+En el compartimiento anterior desciende profunda, adosada a la [[Membrana-Interosea|membrana interósea]], cubierta por los extensores. Su dirección global es **oblicua hacia abajo y adentro**: muy próxima al peroné en la parte superior, se va alejando de él y se aproxima a la tibia, sobre la que descansa en el cuarto inferior de la pierna. La **línea de Marcelino DUVAL** señala superficialmente este trayecto, uniendo la depresión anterior del tobillo con el punto medio del espacio intermaleolar (borde externo del tibial anterior, por abajo).
 
-# Limites
+### Variaciones
 
-La arteria tibial anterior comienza en el **[[Anillo del Soleo]]**.
+#### Ausencia
+Puede faltar completamente; la reemplazan colaterales del compartimiento posterior.
 
-Termina a nivel de la interlinea articular tibiotarsiana, bajo el ligamento anular anterior del tarso.
+#### Variaciones de origen
+- *Bifurcación prematura* de la poplítea: la tibial anterior nace en el hueco poplíteo (borde superior del músculo poplíteo, interlínea de rodilla o cóndilos femorales), con largo segmento poplíteo.
+- *Bifurcación baja*: nace en la pierna, a distancia variable del anillo del sóleo.
+- ***Tronco tibioperoneo anterior*** (DUBREUIL-CHAMBARDEL): bifurcación anormal en que la tibial anterior y la arteria peronea comparten un tronco de origen.
 
-Desde ese punto se denomina arteria pedia.
+#### Variaciones de trayecto
+A veces es superficial y subcutánea en lugar de profunda bajo los extensores.
 
-# Trayecto
+#### Variaciones de volumen
+- Aumentada de volumen → calibre de arterias posteriores disminuido.
+- Adelgazada y terminada en el cuarto o tercio superior → la **arteria peronea anterior** la suple distalmente y da la arteria pedia.
+- Existe un verdadero equilibrio entre arterias anteriores y posteriores (DUBREUIL-CHAMBARDEL).
 
-Presenta primero un corto segmento de origen en el compartimiento posterior de la pierna.
+### Relaciones
 
-Luego atraviesa la parte superior del espacio interoseo.
+#### En su origen (compartimiento posterior)
 
-Asi alcanza el compartimiento anterior.
+El segmento inicial mide apenas **4-5 cm**. La arteria es profunda, cubierta por el sóleo, adosada al tronco tibioperoneo (posterior a ella). Atraviesa el orificio osteofibroso del espacio interóseo para acceder al compartimiento anterior.
 
-En el compartimiento anterior desciende profundamente, aplicada a la membrana interosea y cubierta por los musculos extensores.
+#### En los tres cuartos superiores del compartimiento anterior
 
-# Direccion
+![FIG.287](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/04_ANGIOLOGIA/FIG.287_Corte_de_la_pierna_derecha_en_el_tercio_superior_segmento_superior_del_corte.png)
+> *Corte transversal de la pierna derecha en el tercio superior: la arteria tibial anterior (14) con sus venas descansa en la membrana interósea, flanqueada medialmente por el tibial anterior y lateralmente por los extensores; el nervio tibial anterior (15) se ubica adyacente.*
 
-Su direccion general es oblicua hacia abajo y adentro.
+- **Por detrás**: descansa en la membrana interósea, adhiriéndose a ella por tejido fibroso — forma el **conducto fibroso de HYRTL** (conducto aponeurótico de los vasos tibiales anteriores).
+- **Por dentro**: contigua a las inserciones del [[Tibial-Anterior|tibial anterior]] en el ligamento interóseo.
+- **Por fuera**: corresponde al [[Extensor-Comun-De-Los-Dedos|extensor común de los dedos]] (en la parte superior) y al [[Extensor-Propio-Del-Dedo-Gordo|extensor propio del dedo gordo]] (en la parte inferior).
+- **Por delante**: cubierta por los cuerpos carnosos del tibial anterior y los extensores, que se reúnen ocultándola. El intersticio de acceso quirúrgico separa el tibial anterior del extensor común; está alejado de la cresta tibial y próximo al tabique entre compartimiento anterior y compartimiento de los peroneos (posición anteroperonea, oblicua arriba-adentro). Con frecuencia una línea adiposa o una arteriola de la tibial anterior lo señala en superficie.
 
-El trayecto superficial se representa por la linea de Marcelino Duval.
+#### En el cuarto inferior del compartimiento anterior
 
-Esta linea une:
+![FIG.288](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/04_ANGIOLOGIA/FIG.288_Corte_de_la_pierna_derecha_en_la_parte_inferior_del_tercio_medio_segmento_superi.png)
+> *Corte en el tercio medio-inferior: la arteria tibial anterior (14) se aproxima a una posición más superficial, los músculos están en estado tendinoso y el nervio tibial anterior (15) se sitúa en el borde interno del vaso.*
 
-- la depresion anterior del tobillo;
-- el punto medio del espacio intermaleolar.
+La arteria abandona el contacto con la membrana interósea y los músculos pasan a estado tendinoso; se vuelve considerablemente más superficial.
 
-Por su oblicuidad, la arteria:
+- **Por detrás**: descansa sobre la cara anterior de la tibia; más abajo, bajo el ligamento anular anterior del tarso, sobre la cara anterior de la cápsula de la articulación tibiotarsiana (rodeada de tejido celuloadiposo).
+- **Por delante**: cubierta por los tendones del compartimiento anterior — tibial anterior (interno), extensor propio del dedo gordo (centro), extensor común de los dedos y peroneo anterior (externos). La arteria corre en el **primer espacio intertendíneo** entre tibial anterior y extensor propio; luego cruza oblicuamente la cara profunda del tendón del extensor propio, pasando de posición interna (pierna) a posición externa (garganta del pie), que mantiene la arteria pedia en el dorso.
 
-- esta cerca del perone en la parte superior;
-- se aproxima progresivamente a la tibia;
-- descansa sobre la tibia en el cuarto inferior de la pierna.
+![FIG.289](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/04_ANGIOLOGIA/FIG.289_Region_de_la_garganta_del_pie_vista_por_la_parte_anterior_Gamma_-J.png)
+> *Región de la garganta del pie, cara anterior: la arteria tibial anterior (14) emerge del primer espacio intertendíneo bajo el ligamento anular anterior del tarso, acompañada del nervio tibial anterior (15), antes de continuarse como arteria pedia.*
 
-En su descenso cruza diagonalmente el espacio interoseo y la membrana interosea.
+#### Relaciones vasculonerviosas
 
-# Variedades generales
+La arteria va acompañada en todo su trayecto de **dos venas satélites** en la misma vaina, unidas entre sí por anastomosis transversales en escalera que dificultan la disección. Los troncos linfáticos profundos anteriores de la pierna acompañan a las venas. Al entrar al compartimiento anterior suele encontrarse el **ganglio tibial anterior**.
 
-La arteria tibial anterior puede apartarse del tipo comun por:
+La relación con el **[[Nervio-Tibial-Anterior|nervio tibial anterior]]** es esencial. El nervio — rama del ciático poplíteo externo que nace en el espesor del peroneo lateral largo — no llega con la arteria al compartimiento anterior: la alcanza algo después. En los tres cuartos superiores de la pierna el nervio cruza por delante de la arteria y se coloca en su **borde interno**, posición que conserva en la parte inferior y en la garganta tibiotarsiana. En algunos casos el cruzamiento no ocurre y el nervio permanece en la cara externa de los vasos durante toda la pierna.
 
-- ausencia;
-- origen alto o bajo;
-- trayecto superficial;
-- variaciones de volumen.
+### Distribución y ramas
 
-## Ausencia
+![FIG.290](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/04_ANGIOLOGIA/FIG.290_Arterias_de_la_cara_anterior_de_la_pierna.png)
+> *Vista anterior de la pierna mostrando la arteria tibial anterior y sus ramas: recurrente tibial anterior, ramos musculares, maleolares interna y externa, y continuación como arteria pedia.*
 
-Puede faltar.
+#### Recurrente tibial anterior
 
-En ese caso es reemplazada por colaterales de las arterias del compartimiento posterior.
+La **[[Recurrente-Tibial-Anterior|recurrente tibial anterior]]** se desprende inmediatamente después de que la tibial anterior atraviesa el espacio interóseo. Asciende de abajo arriba y de afuera adentro, pasa entre el peroné, la tibia y el tibial anterior, y se ramifica en la cara anterior de la rodilla anastomosándose con las arterias articulares de la poplítea para completar el **[[Circulo-Arterial-De-La-Rodilla|círculo arterial de la rodilla]]**. En su trayecto suministra además ramos periósteos y óseos para la parte superior de la tibia.
 
-## Variaciones de origen
+#### Ramos musculares
 
-Cuando la poplitea se bifurca precozmente, la tibial anterior puede nacer alta en el hueco popliteo.
+Serie de ramos de número, origen y tamaño variables que se distribuyen en los músculos vecinos:
+- **Por dentro**: al [[Tibial-Anterior|tibial anterior]].
+- **Por fuera**: al [[Extensor-Comun-De-Los-Dedos|extensor común de los dedos]] y al [[Extensor-Propio-Del-Dedo-Gordo|extensor propio del dedo gordo]].
+- Algunos ramos posteriores perforan el ligamento interóseo de delante atrás y terminan en el **[[Tibial-Posterior|tibial posterior]]**.
 
-Puede originarse:
+#### Maleolar interna
 
-- en el borde superior del popliteo;
-- en la interlinea articular de la rodilla;
-- a nivel de los condilos femorales.
+La **[[Maleolar-Interna|maleolar interna]]** nace del lado interno de la tibial anterior, a **2-3 cm** por encima de la articulación del empeine. Oblicua abajo-adentro, se desliza entre la tibia y el tendón del tibial anterior hasta el maléolo interno, donde emite:
+- *Ramos articulares*: cápsula de la articulación tibiotarsiana.
+- *Ramos superficiales (maleolares)*: maléolo interno y tegumentos adyacentes.
 
-Cuando la poplitea se divide bajo el anillo del soleo, la tibial anterior nace mas baja, ya dentro de la pierna.
+#### Maleolar externa
 
-En algunas bifurcaciones anormales, nace de un tronco comun con la peronea.
+La **[[Maleolar-Externa|maleolar externa]]** nace del lado externo de la tibial anterior, en posición opuesta a la interna. Se dirige al maléolo externo, anastomosándose con ramas de la arteria peronea anterior.
 
-Ese tronco corresponde al **[[Tronco Tibioperoneo Anterior]]**.
-
-## Variaciones de trayecto
-
-En vez de atravesar el ligamento interoseo, puede seguir el trayecto del nervio ciatico popliteo externo.
-
-En ese caso rodea la cabeza del perone para alcanzar la cara anterior de la pierna.
-
-Tambien puede seguir el cuerpo del perone y tomar su posicion normal solo en el tercio inferior de la pierna o en el dorso del pie.
-
-Puede hacerse superficial desde la parte media de la pierna.
-
-## Variaciones de volumen
-
-Puede aumentar de calibre.
-
-Entonces las arterias del compartimiento posterior suelen estar disminuidas.
-
-Tambien puede adelgazarse y terminar en el tercio o cuarto superior de la pierna.
-
-En tal caso, la peronea anterior puede suplirla y dar origen a la pedia.
-
-Estas variaciones expresan un equilibrio entre las arterias anteriores y posteriores de la pierna.
-
-# Relaciones
-
-Las relaciones se estudian:
-
-- en el origen;
-- en el compartimiento anterior;
-- con los elementos vasculonerviosos.
-
-## Relaciones en el origen
-
-El segmento inicial pertenece al compartimiento posterior.
-
-Es corto, generalmente de 4 a 5 cm.
-
-La arteria es profunda y esta cubierta por el soleo.
-
-Se encuentra adosada al tronco tibioperoneo, que queda por detras de ella.
-
-Luego atraviesa la parte superior del espacio interoseo por un orificio osteofibroso.
-
-Este orificio esta limitado:
-
-- por fuera, por el perone;
-- por dentro, por la tibia;
-- por arriba, por la articulacion peroneotibial superior;
-- por abajo, por el borde superior concavo de la membrana interosea.
-
-El punto de entrada al compartimiento anterior se situa unos 3 cm por debajo de la cabeza del perone.
-
-## Relaciones en los tres cuartos superiores
-
-En los tres cuartos superiores de la pierna, la arteria es profunda.
-
-Descansa sobre la membrana interosea y queda cubierta por los musculos extensores.
-
-### Por detras
-
-Por detras, se aplica a la membrana interosea.
-
-La vaina vascular se adhiere a ella por tractos fibrosos.
-
-Se forma asi el **[[Conducto Fibroso de los Vasos Tibiales Anteriores]]** de Hyrtl.
-
-### Por dentro
-
-Por dentro, se relaciona con las inserciones del tibial anterior en la membrana interosea.
-
-### Por fuera
-
-Por fuera, se relaciona con:
-
-- extensor comun de los dedos, por arriba;
-- extensor propio del dedo gordo, por abajo.
-
-### Por delante
-
-Por delante, esta cubierta por los cuerpos carnosos del tibial anterior y de los extensores.
-
-En la parte alta es muy profunda.
-
-Para descubrirla se busca el intersticio entre:
-
-- tibial anterior;
-- extensor comun de los dedos.
-
-Este intersticio queda muy lateral, cerca del perone y del tabique que separa el compartimiento anterior del compartimiento externo.
-
-Suele estar indicado por una linea adiposa y por la emergencia de una pequena rama arterial.
-
-## Relaciones en el cuarto inferior
-
-En el cuarto inferior, la arteria se aproxima a la tibia y a la garganta del pie.
-
-Se relaciona con la capsula tibiotarsiana y queda incluida en tejido celuloadiposo.
-
-Por delante esta cubierta por los tendones del compartimiento anterior:
-
-- tendon del tibial anterior, por dentro;
-- tendon del extensor propio del dedo gordo, en el centro;
-- tendones del extensor comun y del peroneo anterior, por fuera.
-
-Primero ocupa el espacio entre el tibial anterior y el extensor propio del dedo gordo.
-
-Luego, bajo el ligamento anular anterior, cruza oblicuamente la cara profunda del tendon del extensor propio del dedo gordo.
-
-Por eso:
-
-- en la parte inferior de la pierna queda medial al tendon;
-- en la garganta del pie queda lateral al tendon.
-
-Esta ultima relacion se conserva en la arteria pedia.
-
-# Relaciones vasculonerviosas
-
-La arteria va acompanada por dos venas satelites.
-
-Estas venas estan adosadas a la arteria dentro de la misma vaina.
-
-Presentan anastomosis transversales numerosas, dispuestas como escalera.
-
-Junto a ellas corren los linfaticos profundos anteriores de la pierna.
-
-En el punto donde la arteria entra al compartimiento anterior puede encontrarse el **[[Ganglio Tibial Anterior]]**.
-
-## Nervio tibial anterior
-
-La relacion con el **[[Nervio Tibial Anterior]]** es importante.
-
-El nervio nace del ciatico popliteo externo en el espesor del peroneo lateral largo.
-
-No entra al compartimiento anterior junto con la arteria.
-
-Primero atraviesa el tabique entre compartimiento externo y anterior.
-
-Luego se aproxima a la membrana interosea y se une a la arteria por debajo de su entrada al compartimiento anterior.
-
-En la mayor parte del trayecto se hace satelite de la arteria.
-
-La disposicion comun es:
-
-- en los tres cuartos superiores, cruza la arteria, generalmente por delante;
-- luego se coloca en el borde interno del vaso;
-- mantiene esa posicion en el cuarto inferior y en la garganta tibiotarsiana.
-
-En algunos casos no cruza el vaso y permanece por fuera de los vasos tibiales anteriores.
-
-# Distribucion
-
-La tibial anterior emite:
-
-- [[Arteria Recurrente Tibial Anterior]];
-- ramos musculares;
-- [[Arteria Maleolar Interna]];
-- [[Arteria Maleolar Externa]].
-
-## Arteria recurrente tibial anterior
-
-La **[[Arteria Recurrente Tibial Anterior]]** nace inmediatamente despues del paso de la tibial anterior por el espacio interoseo.
-
-Se dirige hacia arriba y adentro.
-
-Pasa entre perone, tibia y tibial anterior.
-
-Luego emerge por la cara profunda del tibial anterior.
-
-Da ramos periosticos y oseos para la parte superior de la tibia.
-
-Termina en la cara anterior de la rodilla.
-
-Alli se anastomosa con las arterias articulares y participa en el **[[Circulo Arterial de la Rodilla]]**.
-
-La recurrente tibial anterior puede ser doble.
-
-Puede emitir un ramo descendente que se dirige hacia la peronea a lo largo del perone.
-
-## Ramos musculares
-
-Los ramos musculares son numerosos, pequenos y variables.
-
-Nacen de la tibial anterior a diferentes alturas.
-
-Se distribuyen:
-
-- por dentro, en el tibial anterior;
-- por fuera, en el extensor comun de los dedos y el extensor propio del dedo gordo.
-
-Algunos ramos posteriores perforan la membrana interosea y terminan en el tibial posterior.
-
-## Arteria maleolar interna
-
-La **[[Arteria Maleolar Interna]]** nace del lado interno de la tibial anterior, 2 o 3 cm por encima de la articulacion tibiotarsiana.
-
-Se dirige oblicuamente hacia abajo y adentro.
-
-Pasa entre la tibia y el tendon del tibial anterior.
-
-Llega al maleolo interno y se divide en:
-
-- ramos articulares, para la capsula tibiotarsiana;
-- ramos maleolares, para el maleolo interno y sus tegumentos.
-
-Sus ramas terminales se anastomosan con:
-
-- peronea anterior;
-- peronea posterior;
-- plantar interna.
-
-## Arteria maleolar externa
-
-La **[[Arteria Maleolar Externa]]** nace de la tibial anterior al mismo nivel que la interna, o algo mas arriba o mas abajo.
-
-Se dirige oblicuamente hacia abajo y afuera.
-
-Marcha entre el perone y el extensor comun de los dedos.
-
-Al llegar al maleolo externo da:
-
-- ramos maleolares, para el maleolo externo y la piel;
-- ramos articulares, para la articulacion tibiotarsiana;
-- ramos calcaneos, para la parte externa del talon.
-
-Los ramos calcaneos pasan bajo los tendones de los peroneos laterales.
-
-La maleolar externa se anastomosa con:
-
-- arterias peroneas;
-- dorsal del tarso.
-
-Las maleolares pueden variar por origen, calibre y numero.
-
-Pueden faltar.
-
-En tal caso:
-
-- la interna puede ser reemplazada por una rama de la tibial posterior;
-- la externa puede ser reemplazada por una rama de la peronea.
-
-# Resumen
-
-La tibial anterior da:
-
-- recurrente tibial anterior;
-- ramos musculares internos, externos y posteriores;
-- maleolar interna;
-- maleolar externa.
-
-La maleolar interna da:
-
-- ramos maleolares;
-- ramos articulares.
-
-La maleolar externa da:
-
-- ramos maleolares;
-- ramos articulares;
-- ramos calcaneos.
+![FIG.291](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/04_ANGIOLOGIA/FIG.291_Region_dorsal_del_pie_plano_profundo_T._J._._Las_linea_punteads_x_x_indica_el_li.png)
+> *Plano profundo del dorso del pie: la arteria pedia (10) continúa la arteria tibial anterior, con la primera interósea dorsal (11), las maleolares (13, 14) y la rama de la peronea anterior (15), ilustrando la continuidad con la distribución de la tibial anterior.*

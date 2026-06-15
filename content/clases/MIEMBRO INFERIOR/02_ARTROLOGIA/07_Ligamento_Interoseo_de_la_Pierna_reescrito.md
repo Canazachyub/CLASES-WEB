@@ -1,55 +1,37 @@
 ---
-subtema: "Ligamento interóseo de la pierna"
-seccion: "02_ARTROLOGIA"
-fuente: "Testut & Latarjet - Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, artrologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
-# Ligamento interóseo de la pierna
+# Ligamento Interóseo de la Pierna
 
-<!-- meta: tipo=texto | pag_impresa=706 | titulillo=ARTROLOGÍA | figura=si -->
+Al igual que los huesos del antebrazo, **[[Tibia]]** y **[[Peroné]]** están separados en su parte media por un intervalo oval denominado **[[Espacio-Interóseo-de-la-Pierna]]**. En fresco, este espacio es ocupado por una membrana fibrosa conocida como **[[Membrana-Interósea-de-la-Pierna]]** o **ligamento interóseo de la pierna**.
 
-## C. Ligamento interóseo de la pierna
+El ligamento se inserta por dentro en el **borde externo de la tibia** y por fuera en la **[[Cresta-Interósea-del-Peroné]]** — cresta longitudinal de la cara interna del peroné.
 
-- La **[[Tibia]]** y el **[[Peroné]]**, articulados por sus extremos, quedan separados en su parte media por el **[[Espacio Interóseo de la Pierna]]**.
-- En estado fresco, este espacio está ocupado por una membrana fibrosa.
-- Esta membrana recibe el nombre de **[[Membrana Interósea de la Pierna]]** o **[[Ligamento Interóseo de la Pierna]]**.
+![FIG.698](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.698_Ligamento_interoseo_de_la_pierna_vista_por_su_cara_anterior.png)
+> *Vista anterior del ligamento interóseo de la pierna; muestra el orificio superior que da paso a la arteria tibial anterior, el fascículo ascendente hacia la cabeza del peroné, y el orificio inferior para la arteria peronea anterior.*
 
-## Inserciones
+### Caras
 
-- Medialmente se inserta en el borde externo de la tibia.
-- Lateralmente se inserta en la **[[Cresta Interósea del Peroné]]**, situada en la cara interna del peroné.
+- **Cara posterior** — inserciones musculares:
+    - [[Tibial-Posterior]]
+    - [[Flexor-Largo-de-los-Dedos-del-Pie]] (flexor peroneo de los dedos)
+- **Cara anterior** — inserciones musculares:
+    - [[Tibial-Anterior]]
+    - [[Extensor-Común-de-los-Dedos-del-Pie]]
+    - [[Extensor-Propio-del-Dedo-Gordo]]
 
-## Caras
+### Extremidades
 
-- La membrana presenta dos caras.
-- En la cara posterior se insertan:
-  - [[Tibial Posterior]].
-  - [[Flexor Largo de los Dedos del Pie]].
-- En la cara anterior se insertan:
-  - [[Tibial Anterior]].
-  - [[Extensor Común de los Dedos del Pie]].
-  - [[Extensor Propio del Dedo Gordo]].
+- **Extremidad superior** — orificio ancho que da paso a la **[[Arteria-Tibial-Anterior]]**; limitado:
+    - Por fuera: el peroné
+    - Por abajo: borde superior del cuerpo del ligamento interóseo
+    - Por arriba: **fascículo ascendente** del propio ligamento, que bordea el borde externo de la tibia, se inclina hacia fuera e inserta en la **cabeza del peroné**
+- **Extremidad inferior** — orificio de menor tamaño que da paso a la **[[Arteria-Peronea-Anterior]]**
 
-## Extremidad superior
+### Constitución
 
-- La extremidad superior presenta un orificio amplio.
-- Por este orificio pasa la [[Arteria Tibial Anterior]].
-- Sus límites son:
-  - Lateralmente, el peroné.
-  - Inferiormente, el borde superior del cuerpo de la membrana interósea.
-  - Superiormente, el fascículo ascendente del ligamento interóseo.
-- El fascículo ascendente costea primero el borde externo de la tibia.
-- Luego se inclina hacia fuera y se inserta en la cabeza del peroné.
-
-## Extremidad inferior
-
-- La extremidad inferior presenta un orificio menor.
-- Por este orificio pasa la [[Arteria Peronea Anterior]].
-
-## Estructura
-
-- La membrana interósea está formada principalmente por fascículos fibrosos.
-- La mayoría de estos fascículos se dirige de arriba abajo y de dentro afuera.
-- Su dirección general va de la tibia al peroné.
-- En la cara posterior existen fascículos de dirección inversa.
-- Estos fascículos posteriores cruzan a los principales en ángulos variables.
+La membrana está formada principalmente por fascículos fibrosos oblicuos **de arriba abajo y de dentro a fuera** (tibia → peroné). En la cara posterior se añaden algunos fascículos en sentido inverso que cruzan a los anteriores formando ángulos de diversa abertura.

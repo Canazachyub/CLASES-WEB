@@ -1,226 +1,125 @@
 ---
-subtema: "Músculos Externos de la Pierna — Peroneos lateral largo y corto"
-seccion: "03_MIOLOGIA"
-fuente: "Testut & Latarjet — Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, miologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
-# Músculos Externos de la Pierna — Peroneos lateral largo y corto
+# Músculos Externos de la Pierna: Peroneo Lateral Largo y Corto
 
-<!-- meta: tipo=texto | seccion=MIOLOGIA | figura=no -->
+La **[[Región-Externa-de-la-Pierna]]** comprende únicamente dos músculos, ambos insertados en el [[Peroné|peroné]]: el **[[Peroneo-Lateral-Largo]]** y el **[[Peroneo-Lateral-Corto]]**.
 
-# Región externa de la pierna
+---
 
-La **[[Región Externa de la Pierna]]** contiene dos músculos, ambos insertos en el peroné:
+## Peroneo Lateral Largo
 
-- [[Peroneo Lateral Largo]];
-- [[Peroneo Lateral Corto]].
+El más superficial y más largo de los dos, el [[Peroneo-Lateral-Largo]] se extiende desde la parte superior y externa de la pierna hasta el **[[Primer-Metatarsiano]]**.
 
-# 1. Peroneo lateral largo
+### Inserciones
 
-El **[[Peroneo Lateral Largo]]** es el más superficial y más largo de los músculos peroneos.
+#### Inserción proximal — tres cabezas
 
-Se extiende desde la parte superior y externa de la pierna hasta el primer metatarsiano.
+- **Cabeza superior**: cara anterior y externa del [[Peroné]]; sus fascículos alcanzan la [[Tuberosidad-Externa-de-la-Tibia]], pasando por delante de la [[Articulación-Peroneotibial-Superior]].
+- **Cabeza inferoposterior**: fijada en el borde externo del peroné, desciende más que la anterior.
+- **Relación nerviosa entre cabezas**: el [[Nervio-Ciático-Poplíteo-Externo]] y el [[Nervio-Tibial-Anterior]] pasan por un canal transversal entre la cabeza superior y las inferiores; las dos cabezas inferiores están separadas por un espacio vertical ocupado por el **[[Nervio-Musculocutáneo]]**.
 
-## Inserciones
+![FIG.1043A](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1043_A_Corte_transversal_del_peroneo_lateral_largo_y_del_perone._1_cabeza_posterior._-_.png)
+> *Corte transversal del peroneo lateral largo y del peroné mostrando la cabeza posterior (1), cabeza anterior (2), nervio musculocutáneo (3) y nervio del peroneo lateral largo (4); el trazo indica el plano de disección para separar ambas cabezas.*
 
-Se inserta por arriba mediante tres grupos de fascículos.
+#### Trayecto distal del tendón
 
-### Cabeza superior
+Las fibras descienden verticalmente formando un tendón largo y voluminoso —primero aplanado, luego cilíndrico— que recorre el siguiente trayecto:
 
-La cabeza superior se inserta:
+1. Desciende por detrás del **[[Maléolo-Externo]]** y lo rodea.
+2. Se desliza oblicuamente sobre la cara externa del [[Calcáneo]].
+3. Penetra en el **[[Canal-del-Cuboides]]**.
+4. Atraviesa en diagonal la cara inferior del pie.
+5. Se fija en la **cara inferior y externa de la extremidad posterior del [[Primer-Metatarsiano]]**, enviando habitualmente una expansión resistente al [[Primer-Cuneiforme]].
 
-- en la cara anterior y externa del peroné;
-- en la tuberosidad externa de la tibia, pasando por delante de la articulación peroneotibial superior.
+Al penetrar en el canal cuboideo, el tendón presenta frecuentemente un abultamiento fibrocartilaginoso ovoideo susceptible de osificarse: el **[[Sesamoideo-del-Peroneo-Lateral-Largo]]**. Este se une a las estructuras vecinas mediante dos frenillos: uno posterior al [[Ligamento-Calcaneocuboideo-Inferior]] y otro anterior a la base del [[Quinto-Metatarsiano]].
 
-### Cabezas inferiores
+### Relaciones
 
-Las cabezas inferiores se insertan en el peroné.
+El músculo recorre sucesivamente la pierna, la garganta del pie y la región plantar.
 
-La posterior se fija en el borde externo del peroné y desciende más que la cabeza superior.
+#### En la pierna
 
-Entre estas cabezas pasan estructuras nerviosas:
+- **Cara superficial**: cubierta superiormente por la [[Aponeurosis-Profunda-de-la-Pierna]] e inferiormente por la piel.
+- **Cara profunda**: cubre el peroné y las ramas de bifurcación del ciático poplíteo externo (musculocutáneo externo y tibial anterior).
 
-- el nervio ciático poplíteo externo y el nervio tibial anterior pasan entre la cabeza superior y las inferiores;
-- el nervio musculocutáneo ocupa el espacio vertical entre las cabezas inferiores.
+#### En la garganta del pie
 
-## Tendón terminal
+En relación con el tendón del [[Peroneo-Lateral-Corto]]. Ambos tendones comparten una **vaina osteofibrosa** detrás del maléolo y sobre el calcáneo, facilitada por una **hoja serosa**.
 
-Las fibras musculares descienden verticalmente y terminan en un tendón largo y voluminoso.
+#### En la planta del pie
 
-Este tendón:
+El tendón cubre las partes blandas de la región; el [[Ligamento-Calcaneocuboideo]] transforma el canal del cuboides en un conducto osteofibrosico por el que se desliza.
 
-- desciende detrás del maléolo externo;
-- rodea el maléolo de atrás adelante;
-- se desliza por la cara externa del calcáneo;
-- penetra en el canal del cuboides;
-- cruza diagonalmente la planta del pie;
-- termina en la cara inferior y externa de la extremidad posterior del primer metatarsiano.
+### Vascularización
 
-Con frecuencia envía una expansión al primer cuneiforme.
+El compartimiento peroneal se nutre de dos fuentes principales. Por su parte, la **[[Arteria-Tibial-Anterior]]** emite dos ramos: el ramo superior (**arteria del peroneo lateral largo**) desciende verticalmente sobre el músculo pasando por delante del borde anterior del peroné; en el 15% de los casos (SALMON) los peroneos están irrigados predominantemente por esta arteria. Asimismo, la **[[Arteria-Peronea]]** contribuye al compartimiento. Cabe destacar que los ramos de ambos peroneos están abundantemente anastomosados entre sí, a diferencia de las arterias del compartimiento anterior.
 
-Al entrar en el canal cuboideo puede presentar un engrosamiento fibrocartilaginoso.
+### Inervación
 
-Este engrosamiento puede osificarse y formar el **[[Sesamoideo del Peroneo Lateral Largo]]**.
+El peroneo lateral largo recibe dos ramos del **[[Nervio-Musculocutáneo]]** (rama de bifurcación del [[Nervio-Ciático-Poplíteo-Externo]]): un **ramo superior** que nace cerca del origen del musculocutáneo y penetra en la parte superior del músculo, y un **ramo inferior** que entra individualmente o en continuidad con el nervio musculocutáneo corto y penetra en la parte inferior del cuerpo muscular.
 
-El sesamoideo suele estar unido por dos frenillos:
+### Acción
 
-- posterior, al ligamento calcaneocuboideo inferior;
-- anterior, a la base del quinto metatarsiano.
+El peroneo lateral largo produce tres acciones simultáneas sobre el pie: **extensión**, **abducción** y **rotación externa** (la cara plantar se orienta hacia fuera). Es esencialmente antagonista del [[Tibial-Anterior]] en cuanto a los movimientos rotativos.
 
-## Relaciones
+### Variedades
 
-El peroneo lateral largo ocupa sucesivamente:
+El tendón puede presentar expansiones accesorias hacia el 2.°, 3.° o 4.° metatarsiano, hacia una falange del 5.° dedo, o hacia el tendón del extensor común de los dedos. Se han descrito además fascículos accesorios insertados en el calcáneo o en el maléolo externo.
 
-- la pierna;
-- la garganta del pie;
-- la región plantar.
+---
 
-### En la pierna
+## Peroneo Lateral Corto
 
-Por fuera se relaciona con la aponeurosis y, más abajo, con la piel.
+Situado por debajo del anterior en un plano más profundo, el [[Peroneo-Lateral-Corto]] es considerablemente más corto y se extiende desde la parte media de la pierna hasta el borde externo del pie.
 
-Su cara profunda cubre:
+### Inserciones
 
-- el peroné;
-- la cara externa de la articulación tibiotarsiana;
-- la cara externa del calcáneo.
+#### Inserción proximal
 
-En su región superior se relaciona con el ciático poplíteo externo y sus ramas de bifurcación:
+- **[[Peroné]]**: tercio medio e inferior de su cara externa (a veces los dos tercios inferiores) y bordes anterior y externo.
+- **Tabiques aponeuróticos** anterior y posterior que lo separan de los músculos vecinos.
+- Sus inserciones superiores se insinúan entre las dos cabezas inferiores del peroneo lateral largo.
 
-- nervio musculocutáneo;
-- nervio tibial anterior.
+#### Trayecto distal del tendón
 
-### En la garganta del pie
+Las fibras descienden y se condensan en un **tendón aplanado** que:
 
-El tendón pasa detrás del maléolo externo y sobre el calcáneo.
+1. Desciende por la cara posterior del maléolo peroneo.
+2. Cruza la cara externa del calcáneo.
+3. Termina en el **extremo posterior del [[Quinto-Metatarsiano]]**.
 
-Se desliza dentro de una vaina osteofibrosa común con el tendón del peroneo lateral corto.
+### Relaciones
 
-Una hoja serosa favorece ese deslizamiento.
+- **Cara superficial**: cubierta superiormente por el [[Peroneo-Lateral-Largo]] e inferiormente por la aponeurosis de la pierna y la piel.
+- **Cara profunda**: cubre el peroné, la cara externa de la [[Articulación-Tibiotarsiana]] y la cara externa del calcáneo.
 
-### En la planta del pie
+Asimismo, el tendón del peroneo lateral corto comparte con el peroneo lateral largo la **vaina osteofibrosa** detrás del maléolo y sobre el calcáneo, con una hoja serosa que facilita el deslizamiento.
 
-El tendón cruza la región plantar.
+### Vascularización
 
-El ligamento calcaneocuboideo inferior transforma el canal del cuboides en conducto osteofibroso para su paso.
+Idéntica a la del peroneo lateral largo (compartimiento peroneal irrigado por la arteria tibial anterior y la arteria peronea, con anastomosis abundantes entre los ramos de ambos músculos).
 
-## Vascularización
+### Inervación
 
-El compartimiento de los peroneos recibe principalmente ramos de:
+Inervado por un ramo del **[[Nervio-Musculocutáneo]]** denominado *nervio del peroneo lateral corto*. Las ramas de división penetran por la cara profunda en la parte media de la pierna.
 
-- la [[Arteria Tibial Anterior]];
-- la [[Arteria Peronea]].
+### Acción
 
-La tibial anterior envía un ramo superior y otro inferior.
+El peroneo lateral corto es fundamentalmente **abductor del pie**, al que imprime simultáneamente **rotación externa**. Su acción extensora solo se manifiesta cuando el pie ha sido previamente flexionado sobre la pierna.
 
-El ramo superior puede descender sobre el peroneo lateral largo como arteria propia del músculo.
+### Variedades
 
-Los ramos de ambos peroneos se anastomosan abundantemente entre sí.
+El peroneo lateral corto presenta con frecuencia un **tendón supernumerario** de origen variable (en el tendón principal o en el cuerpo muscular), que puede terminar en:
 
-## Inervación
+- El **5.° dedo** (*prolongación falángica del peroneo lateral corto*).
+- El **cuboides**.
+- El **abductor del dedo pequeño**.
+- El **5.° metatarsiano**.
+- El **4.° metatarsiano** o el 4.° espacio interóseo.
 
-Está inervado por el [[Nervio Musculocutáneo]], rama del ciático poplíteo externo.
-
-Recibe ordinariamente dos ramos:
-
-- uno superior, rico en filetes, para la parte superior del músculo;
-- uno inferior, para la parte inferior del cuerpo muscular.
-
-## Acción
-
-El peroneo lateral largo:
-
-- extiende el pie sobre la pierna;
-- lo abduce;
-- lo rota hacia fuera, llevando la planta hacia fuera.
-
-Es antagonista del tibial anterior en los movimientos de rotación del pie.
-
-## Variedades
-
-Puede presentar expansiones tendinosas hacia:
-
-- el segundo metatarsiano;
-- el tercer metatarsiano;
-- el cuarto metatarsiano;
-- una falange del quinto dedo;
-- el tendón extensor común destinado al quinto dedo.
-
-Se han descrito fascículos accesorios hacia el calcáneo o el maléolo externo.
-
-# 2. Peroneo lateral corto
-
-El **[[Peroneo Lateral Corto]]** está situado por debajo del peroneo lateral largo.
-
-Es más corto que este.
-
-Se extiende desde la parte media de la pierna hasta el borde externo del pie.
-
-## Inserciones
-
-Se inserta por arriba:
-
-- en el tercio medio e inferior de la cara externa del peroné;
-- a veces en los dos tercios inferiores de esa cara;
-- en los bordes anterior y externo del peroné;
-- en los tabiques aponeuróticos anterior y posterior.
-
-Sus inserciones superiores se insinúan entre las cabezas inferiores del peroneo lateral largo.
-
-Sus fibras descienden y terminan alrededor de un tendón aplanado.
-
-El tendón pasa detrás del maléolo peroneo.
-
-Luego cruza la cara externa del calcáneo y termina en la extremidad posterior del quinto metatarsiano.
-
-## Relaciones
-
-La cara superficial se relaciona:
-
-- por arriba, con el peroneo lateral largo;
-- más abajo, con la aponeurosis de la pierna y la piel.
-
-La cara profunda cubre:
-
-- el peroné;
-- la cara externa de la articulación tibiotarsiana;
-- la cara externa del calcáneo.
-
-El tendón se desliza detrás del maléolo y sobre el calcáneo dentro de la vaina osteofibrosa común con el peroneo lateral largo.
-
-## Vascularización
-
-Recibe la misma vascularización general del compartimiento peroneo:
-
-- ramos de la tibial anterior;
-- ramos de la arteria peronea.
-
-## Inervación
-
-Está inervado por un ramo del [[Nervio Musculocutáneo]].
-
-Sus divisiones penetran por la cara profunda, en la parte media de la pierna.
-
-## Acción
-
-El peroneo lateral corto:
-
-- abduce el pie;
-- lo rota hacia fuera.
-
-Solo actúa como extensor cuando el pie está previamente flexionado sobre la pierna.
-
-## Variedades
-
-Puede presentar un tendón supernumerario originado en el tendón principal o en el cuerpo muscular.
-
-Este tendón puede terminar:
-
-- en el quinto dedo;
-- en el cuboides;
-- en el abductor del dedo pequeño;
-- en el quinto metatarsiano;
-- en el cuarto metatarsiano;
-- en el cuarto espacio interóseo.
-
-Estas variedades representan formas incompletas del **[[Peroneo del Quinto Dedo]]**, músculo supernumerario que puede extenderse desde el peroné hasta el quinto dedo.
+Todos estos fascículos parecen ser formas atrofiadas del **[[Peroneo-del-Quinto-Dedo]]**, músculo supernumerario que en algunos individuos asciende por detrás de los peroneos laterales desde la parte medioinferior del peroné hasta el quinto dedo.

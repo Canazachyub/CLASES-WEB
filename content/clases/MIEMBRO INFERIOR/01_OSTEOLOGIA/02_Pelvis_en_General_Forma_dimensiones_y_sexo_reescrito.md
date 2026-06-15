@@ -1,628 +1,420 @@
 ---
-subtema: "Pelvis en General - Forma, dimensiones y sexo"
-seccion: "01_OSTEOLOGIA"
-fuente: "Testut & Latarjet - Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, osteologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
-# Pelvis en General - Forma, dimensiones y sexo
+# Pelvis en General — Forma, Dimensiones y Sexo
 
-#### B. Pelvis en general
+## Generalidades
 
-- La **[[Pelvis]]** o bacinete es la porción del esqueleto formada por:
-  - los dos **[[Huesos coxales]]**;
-  - el **[[Sacro]]**;
-  - el **[[Cóccix]]**.
-- La pelvis constituye la parte más inferior del tronco.
-- En el adulto de talla ordinaria corresponde aproximadamente a la parte media del cuerpo.
-- En el hombre se sitúa relativamente algo más arriba que en la mujer.
-- Por detrás sostiene los segmentos superiores de la columna vertebral.
-- Por abajo descansa sobre los dos fémures, cuyas cabezas se articulan con las cavidades cotiloideas.
-- En el estudio de la pelvis se consideran:
-  - conformación general;
-  - inclinación y ejes;
-  - índices;
-  - diferencias sexuales;
-  - desarrollo.
+Se denomina **[[Pelvis]]** (o *bacinete*) a la porción del esqueleto formada por los [[Hueso-Coxal|huesos coxales]] y las dos últimas piezas de la columna vertebral: [[Sacro]] y [[Coccix|cóccix]]. Constituye la parte más inferior del tronco; en el adulto corresponde aproximadamente a la parte media del cuerpo, aunque en el hombre está situada relativamente algo más arriba que en la mujer. Por detrás sostiene los primeros segmentos de la columna vertebral; por abajo descansa sobre ambos [[Femur|fémures]], cuyas cabezas se articulan con las [[Cavidad-Cotiloidea|cavidades cotiloideas]].
 
-#### 1. Conformación general
+Se estudian sucesivamente: 1) conformación general; 2) inclinación y ejes; 3) índices; 4) diferencias sexuales; 5) desarrollo.
 
-- La pelvis, considerada en conjunto, tiene forma de cono truncado.
-- Su base superior y su vértice inferior corresponden a dos circunferencias más o menos completas.
-- Presenta cuatro elementos de estudio:
-  - **[[Circunferencia superior de la pelvis]]** o base;
-  - **[[Superficie exterior de la pelvis]]** o superficie exopélvica;
-  - **[[Superficie interior de la pelvis]]** o superficie endopélvica;
-  - **[[Circunferencia inferior de la pelvis]]** o estrecho inferior.
+---
 
-#### A. Circunferencia superior o base
+## 1. Conformación general
 
-- La **[[Circunferencia superior de la pelvis]]** mira oblicuamente arriba y adelante por la inclinación de la pelvis sobre el plano horizontal.
-- Está formada:
-  - por detrás, por la articulación sacrovertebral y el borde posterior de las alas del sacro;
-  - a los lados, por las crestas ilíacas contorneadas en S itálica;
-  - por delante, por el borde anterior del hueso coxal.
-- En el borde anterior del coxal se reconocen, de fuera adentro y de atrás adelante:
-  - espina ilíaca anterosuperior;
-  - escotadura innominada;
-  - espina ilíaca anteroinferior;
-  - eminencia iliopectínea;
-  - superficie pectínea;
-  - espina del pubis;
-  - sínfisis púbica.
+Considerada en conjunto, la pelvis tiene forma de **cono truncado** cuya base superior e inferior son dos circunferencias. Se distinguen cuatro elementos: circunferencia superior, superficie exterior (exopélvica), superficie interior (endopélvica) y circunferencia inferior.
 
-#### B. Superficie exterior o exopélvica
+### A. Circunferencia superior (base)
 
-- La **[[Superficie exopélvica]]** se divide en regiones:
-  - anterior;
-  - posterior;
-  - laterales.
+A causa de la inclinación pélvica, esta circunferencia mira oblicuamente arriba y adelante. Está formada:
+- **Por detrás** → articulación sacrovertebral y borde posterior de las alas del sacro
+- **A los lados** → cresta ilíaca contorneada en S itálica
+- **Por delante** (de fuera a dentro y de atrás a delante) → espina ilíaca anterosuperior, escotadura innominada, espina ilíaca anteroinferior, eminencia iliopectínea, superficie pectínea, espina del pubis, sínfisis púbica
 
-#### a) Región anterior
+### B. Superficie exterior (exopélvica)
 
-- La **[[Región anterior de la pelvis]]**, en una pelvis bien orientada, mira más hacia abajo que hacia delante.
-- Por esta dirección puede llamarse región anteroinferior.
-- Presenta:
-  - la sínfisis púbica en el plano sagital medio;
-  - a cada lado, el cuerpo del pubis;
-  - las ramas horizontal y descendente del pubis;
-  - la rama ascendente del isquion;
-  - el agujero obturador o isquiopubiano.
-- La altura normal de esta región es de 4 cm, pero puede alcanzar 5 a 6 cm.
-- Si aumenta la altura, aumenta también la diferencia entre los diámetros anteroposteriores suprapúbico y subpúbico.
-- La inclinación normal de la sínfisis con la horizontal es de 105 a 95 grados.
-- Si este ángulo desciende a 90 grados o menos:
-  - un borde se aproxima al sacro;
-  - disminuye el diámetro promontosuprapúbico respecto del promontoinfrapúbico.
+Se subdivide en cuatro regiones:
 
-#### b) Región posterior
+#### a) Región anterior (anteroinferior)
 
-- La **[[Región posterior de la pelvis]]**, o posterosuperior, es fuertemente convexa.
-- Está constituida en gran parte por la cara posterior del sacro y del cóccix.
-- Fuera del sacro se encuentran:
-  - la sínfisis sacroilíaca;
-  - el borde posterior del hueso coxal.
-- En el borde posterior del coxal se observan, de arriba abajo:
-  - espinas ilíacas posteriores;
-  - escotadura ciática mayor;
-  - espina ciática;
-  - escotadura ciática menor;
-  - isquion.
-- Entre el borde lateral del sacro y del cóccix, por un lado, y el borde posterior del coxal, por otro, queda la **[[Escotadura sacrociática]]**.
-- La escotadura sacrociática es amplia y más ancha por arriba que por abajo.
+Ofrece la [[Sinfisis-Pubica|sínfisis púbica]] en el plano medio; a cada lado: cuerpo del pubis con sus ramas horizontal y descendente, rama ascendente del isquion y [[Agujero-Obturador|agujero obturador]] isquiopúbico.
+
+Desde el punto de vista obstétrico importa conocer las variaciones de la sínfisis en **altura** (normalmente 4 cm, puede llegar a 5–6 cm) e **inclinación** (normalmente 105°–95°, puede bajar a 90° o menos). Una sínfisis alta o más vertical aumenta la diferencia entre los diámetros anteroposteriores suprapúbico e infrapúbico.
+
+![FIG.382](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.382_Variaciones_proporcionales_del_diametro_promontosubpubico_y_del_diametro_promont.png)
+> *Variaciones proporcionales del diámetro promontosubpúbico y promontopúbico mínimo según la inclinación de la sínfisis (Commandeur): cuanto más obtuso el ángulo sínfisis-horizontal, mayor la diferencia entre ambos diámetros.*
+
+#### b) Región posterior (posterosuperior)
+
+Fuertemente convexa; constituida principalmente por la cara posterior del sacro y del cóccix. Fuera del sacro encontramos la [[Articulacion-Sacroiliaca|sínfisis sacroilíaca]] y el borde posterior del hueso coxal con (de arriba abajo): espinas ilíacas posteriores, escotadura ciática mayor, espina ciática, escotadura ciática menor e isquion.
+
+Entre el borde lateral del sacrocóccix y el borde posterior del hueso coxal existe la vasta **[[Escotadura-Sacrociática|escotadura sacrociática]]**, más ancha por arriba.
+
+![FIG.383](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.383_Pelvis_femenina_vista_por_detras.png)
+> *Pelvis femenina vista por detrás: sacro (1), cóccix (2), espina ciática (7), escotaduras ciáticas mayor y menor (8, 9), agujero obturador (10) y sínfisis sacroilíaca (11).*
 
 #### c) Regiones laterales
 
-- Las **[[Regiones laterales de la pelvis]]** son extensas, irregulares y muy oblicuas.
-- En su mitad superior miran atrás, afuera y algo abajo.
-- En su mitad inferior miran adelante, afuera y abajo.
-- Presentan, de arriba abajo:
-  - fosa ilíaca externa con sus líneas semicirculares;
-  - cavidad cotiloidea con ceja cotiloidea y escotadura isquiopúbica;
-  - tuberosidad del isquion.
-- La escotadura sacrociática pertenece funcionalmente a la región posterior y a la región lateral.
+Muy extensas y oblicuas; en ellas se reconocen (de arriba abajo): fosa ilíaca externa con sus líneas semicirculares, cavidad cotiloidea con ceja y escotadura isquiopúbica, y tuberosidad del isquion.
 
-#### C. Superficie interior o endopélvica
+![FIG.384](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.384_Pelvis_femenina_vista_de_lado.png)
+> *Pelvis femenina vista de lado: cresta ilíaca (1), fosa ilíaca externa con líneas semicirculares (2, 2'), sacro (3), cóccix (4), cavidad cotiloidea (5), espina ciática (9) y escotaduras ciáticas (10, 11).*
 
-- La **[[Superficie endopélvica]]** presenta en su parte media una estrangulación anular: el **[[Estrecho superior]]**.
-- El estrecho superior se extiende desde la base del sacro hasta el borde superior de la sínfisis púbica.
-- Divide la cavidad pélvica en:
-  - **[[Pelvis mayor]]**, superior;
-  - **[[Pelvis menor]]**, inferior.
+### C. Superficie interior (endopélvica)
+
+Lo más destacado es una **estrangulación anular** denominada **[[Estrecho-Superior]]**, que parte de la base del sacro y termina en el borde superior de la sínfisis púbica. Divide la cavidad pélvica en:
+- **[[Pelvis-Mayor]]** (superior) → porción abdominal
+- **[[Pelvis-Menor]]** / excavación pélvica (inferior)
+
+![FIG.385](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.385_Corte_sagital_de_la_pelvis_femenina_cara_lateral_derecha.png)
+> *Corte sagital de la pelvis femenina (cara lateral derecha): estrecho superior (4), estrecho medio (12), espina ciática (11) y promontorio sacrovertebral (18).*
 
 #### a) Pelvis mayor
 
-- La **[[Pelvis mayor]]** está formada principalmente por:
-  - fosa ilíaca interna del hueso coxal;
-  - alas del sacro.
-- Presenta dos escotaduras:
-  - **[[Escotadura anteroinferior de la pelvis mayor]]**;
-  - **[[Escotadura posterosuperior de la pelvis mayor]]**.
-- La escotadura anteroinferior es amplia y, en el sujeto fresco, se cierra por la parte inferior de la pared abdominal.
-- La escotadura posterosuperior es menor y recibe la columna vertebral.
-- La pelvis mayor forma parte de la cavidad abdominal.
-- Desde el punto de vista obstétrico, la pelvis mayor es menos importante que el estrecho superior y la pelvis menor.
-- Sin embargo, sus alas inclinadas hacia la pelvis menor contribuyen a dirigir el feto hacia la cavidad pélvica inferior.
-- El **[[Plano lumboilíaco]]** está formado por la columna vertebral y la fosa ilíaca interna revestida por partes blandas, especialmente el psoasilíaco.
-- Este plano puede intervenir en la rotación del tronco fetal y, por continuidad, de la cabeza fetal.
+Formada esencialmente por la fosa ilíaca interna y las alas del sacro. Desde el punto de vista obstétrico su interés es secundario, aunque el plano lumboilíaco (músculo psoasilíaco + fosa ilíaca) orienta al feto hacia la pelvis menor.
 
 #### b) Estrecho superior
 
-- El **[[Estrecho superior]]** es irregularmente circular.
-- Su forma se ha comparado con un óvalo, una elipse o un corazón de naipe francés.
-- Su configuración varía según el sexo y el individuo.
-- La disposición cordiforme pertenece más especialmente al sexo femenino.
-- La forma del estrecho superior influye de manera directa en el mecanismo del parto.
-- Está constituido:
-  - por delante, por el borde superior de la sínfisis púbica;
-  - por detrás, por el **[[Promontorio]]** o eminencia sacrovertebral;
-  - a los lados, por la línea innominada del hueso ilíaco.
-- El contorno lateral se continúa:
-  - hacia atrás, por el borde anterior del ala del sacro;
-  - hacia delante, por la superficie pectínea, la espina del pubis y la superficie rugosa que termina en el ángulo del pubis y en el borde superior de la sínfisis.
-- Estas formaciones no están en un mismo plano.
-- El promontorio y el borde superior del pubis se sitúan por encima de las líneas innominadas.
-- Un corte que pase por el promontorio y por la parte más alta de la sínfisis púbica deja las líneas innominadas por debajo.
+El **[[Estrecho-Superior]]** es irregularmente circular (ovaloide, elíptico o cordiforme; la forma cordiforme es más frecuente en el sexo femenino). Está constituido:
+- **Por delante** → borde superior de la sínfisis púbica
+- **Por detrás** → eminencia sacrovertebral = **[[Promontorio]]**
+- **A los lados** → línea innominada del ilíaco → borde anterior del ala del sacro (hacia atrás) → eminencia iliopectínea → superficie pectínea → espina del pubis → ángulo del pubis (hacia delante)
 
-#### Diámetros anatómicos del estrecho superior
+Cabe destacar que el promontorio y el borde superior del pubis exceden por arriba al nivel de las líneas innominadas (Balandin), de modo que no existe un plano único del estrecho superior.
 
-- Los **[[Diámetros anatómicos del estrecho superior]]** son cuatro.
-- El **[[Diámetro sacrosuprapúbico]]** o **[[Conjugado anatómico]]**:
-  - va del promontorio al borde superior de la sínfisis púbica;
-  - mide 11 cm en el sujeto normal.
-- El **[[Diámetro transverso máximo]]**:
-  - mide la mayor dimensión transversal de la pelvis;
-  - corta al diámetro anteroposterior en la unión de sus dos tercios anteriores con su tercio posterior;
-  - mide en promedio 13,5 cm.
-- Los **[[Diámetros oblicuos del estrecho superior]]**:
-  - van de la sínfisis sacroilíaca de un lado a la eminencia iliopectínea del lado opuesto;
-  - se denominan oblicuo derecho y oblicuo izquierdo;
-  - miden en promedio 12 cm.
+##### Diámetros anatómicos del estrecho superior
 
-#### Diámetros obstétricos del estrecho superior
+| Diámetro | Trayecto | Medida |
+|---|---|---|
+| **Anteroposterior (conjugado anatómico)** | Promontorio → borde superior de la sínfisis | **11 cm** |
+| **Transverso máximo** | Mayor dimensión transversal (cruza el AP en unión 2/3 ant–1/3 post) | **13,5 cm** |
+| **Oblicuo derecho e izquierdo** | Sínfisis sacroilíaca de un lado → eminencia iliopectínea del lado opuesto | **12 cm** cada uno |
 
-- El **[[Encajamiento]]** corresponde a la travesía del estrecho superior por la parte fetal que desciende primero.
-- En la presentación de vértice, la cabeza flexionada ofrece un contorno ovoideo.
-- Este ovoide se orienta para franquear el estrecho superior:
-  - a veces transversalmente;
-  - con mayor frecuencia en sentido oblicuo.
-- Por ello, los diámetros anatómicos no bastan para valorar una pelvis desde el punto de vista obstétrico.
-- El **[[Diámetro promontosubpúbico]]**:
-  - va del promontorio al borde inferior de la sínfisis púbica;
-  - solo su extremo posterior corresponde al estrecho superior;
-  - mide en promedio 12 cm;
-  - supera en 1,5 cm al promontopúbico mínimo.
-- El **[[Diámetro transversal obstétrico]]** se sitúa más cerca del centro útil del área del estrecho superior que el transverso máximo.
-- Su valor medio se fija, según autores, en 12 cm o 12,8 cm.
-- Los diámetros oblicuos anatómicos conservan valor obstétrico.
-- El diámetro oblicuo izquierdo suele exceder al derecho en algunos milímetros, sin constituir por ello asimetría pélvica.
+##### Diámetros obstétricos del estrecho superior
 
-#### Área del estrecho superior
+El mecanismo del parto depende del **[[Encajamiento-Fetal|encajamiento]]**: travesía del estrecho superior por la presentación fetal (habitualmente cefálica de vértice). El ovoide cefálico orienta primero su eje mayor en sentido transversal u oblicuo y luego progresa por el área útil del estrecho.
 
-- Las cifras normales del estrecho superior representan un tipo medio ideal.
-- La pelvis normal puede variar en forma y dimensiones sin perder suficiencia obstétrica.
-- El área del estrecho superior se divide por el diámetro transverso medio en dos mitades semicirculares.
-- La mitad anterior corresponde al **[[Arco anterior de la pelvis]]**.
-- El arco anterior:
-  - es bastante regularmente circular en condiciones normales;
-  - pertenece a una circunferencia de radio aproximado de 6 cm;
-  - varía de forma y radio con valor obstétrico.
-- Las dimensiones transversales del estrecho superior varían en el mismo sentido que el arco anterior.
-- En pelvis aplanadas o con predominio transversal, la curva del arco anterior tiene radio amplio.
-- En pelvis generalmente estrechas, el radio es reducido.
-- La mitad posterior del área del estrecho superior es irregular por la eminencia del promontorio entre las alas del sacro.
-- A cada lado del promontorio se forman los **[[Senos sacroilíacos]]** o sacrocotiloideos.
-- La profundidad de estos senos depende de la prominencia del promontorio.
-- El valor obstétrico de los senos sacroilíacos depende de la distancia entre:
-  - el promontorio;
-  - el punto de la línea innominada correspondiente al borde superior de la cavidad cotiloidea.
-- Esta distancia es el **[[Diámetro sacrocotiloideo]]** de Velpeau.
-- Su valor normal es de 9 cm.
-- La reducción marcada del diámetro sacrocotiloideo puede inutilizar una parte del área del estrecho superior para el paso de la cabeza fetal.
-- Esta disposición se observa de modo típico en la **[[Pelvis oblicua oval de Naegele]]**.
+- **Promontopúbico mínimo** (*conjugado verdadero obstétrico*, *diámetro útil* de Pinard): va del promontorio al *punto postpúbico de Crouzet* (eminencia máxima del **[[Reborde-Retrosinfisiario|reborde retrosinfisiario]]**). Mide **10,5 cm**. Es el mínimo que debe franquear la cabeza.
+- **Promontosubpúbico**: del promontorio al borde inferior de la sínfisis. Mide **12 cm** (1,5 cm más que el anterior); es la referencia práctica en pelvimetría interna.
+- **Transverso útil**: equidistante del promontorio y de la sínfisis; valor medio entre **12 y 12,8 cm**.
+- **Oblicuos**: conservan su valor anatómico; el izquierdo suele exceder al derecho por algunos milímetros.
 
-#### Excavación pélvica
+![FIG.387](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.387_section_Diametros_anteroposteriores.png)
+> *Diámetros anteroposteriores del estrecho superior e inferior: promontosuprapúbico 11 cm, promontopúbico mínimo 10,5 cm, promontosubpúbico 12 cm, coccisubpúbico 9,5 cm, subsacrosubpúbico 10 cm.*
 
-- La **[[Excavación pélvica]]** o pequeña pelvis se considera en obstetricia como un cilindro de paredes incompletas.
-- Sus dimensiones se aproximan, en conjunto, a 12 cm.
-- En el estrecho medio se describen:
-  - diámetro anteroposterior;
-  - diámetro transverso o bisilíaco;
-  - diámetros oblicuos.
-- El diámetro anteroposterior mide 11,8 cm según Brindeau.
-- El diámetro transverso o **[[Diámetro bisilíaco]]**:
-  - mide 10,8 cm entre las puntas de las espinas ciáticas;
-  - mide 11 cm entre sus bases.
-- Los diámetros oblicuos miden 11 cm desde el centro del agujero obturador al borde superior del ligamento sacrociático menor.
-- La forma de la excavación depende:
-  - de la inclinación de la sínfisis púbica;
-  - del relieve retrosinfisiario;
-  - de la curvatura de la cara anterior del sacro;
-  - de posibles falsos promontorios;
-  - de variaciones en el número de piezas sacras.
-- Las anomalías de la pared posterior pueden originar:
-  - **[[Pelvis por asimilación superior]]**, por sacralización de la quinta lumbar;
-  - **[[Pelvis por asimilación inferior]]**, por sacralización de la primera coccígea;
-  - **[[Pelvis por desasimilación]]**, cuando el sacro cede su última vértebra al cóccix.
+Además, el área del estrecho superior se divide en mitad anterior (**arco anterior**, radio ≈6 cm) y mitad posterior por el diámetro transverso medio. Los **[[Seno-Sacrocotiloideo|senos sacrocotiloideos]]** flanquean la eminencia del promontorio; el **diámetro sacrocotiloideo** (Velpeau) mide normalmente **9 cm** y su reducción puede inutilizar parte del área del estrecho superior — situación típica de la **pelvis oblicua oval de Naegele**.
 
-#### D. Circunferencia inferior o estrecho inferior
+![FIG.388](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.388_Los_senos_sacrocotiloideos.png)
+> *Los senos sacrocotiloideos: espacios a cada lado del promontorio que pueden ser utilizados por la cabeza fetal si el diámetro sacrocotiloideo (normal: 9 cm) es suficiente.*
 
-- La **[[Circunferencia inferior de la pelvis]]** corresponde al **[[Estrecho inferior]]**.
-- También se denomina **[[Estrecho perineal]]** o **[[Estrecho menor]]**.
-- Está constituido:
-  - por delante, por la parte más inferior de la sínfisis púbica;
-  - por detrás, por la punta del cóccix;
-  - a los lados, por los isquiones, las ramas isquiopúbicas y los ligamentos sacrociáticos mayores.
-- A diferencia del estrecho superior, el estrecho inferior no es óseo en toda su extensión.
-- Su porción posterolateral está formada por ligamentos.
-- En el sujeto fresco, el estrecho inferior está cerrado por planos musculomembranosos que forman el **[[Periné]]** o **[[Suelo pélvico]]**.
-- Sus diámetros principales son anteroposterior y transversal.
-- El **[[Diámetro coccisubpúbico]]**:
-  - va desde la punta del cóccix hasta la parte inferior de la sínfisis púbica;
-  - mide en estado estático unos 9 cm.
-- Durante el paso de la cabeza fetal, este diámetro aumenta por:
-  - nutación del sacro;
-  - retropulsión del cóccix.
-- Entonces se sustituye funcionalmente por el **[[Diámetro subsacrosubpúbico]]**.
-- El diámetro subsacrosubpúbico mide, y a veces supera, 12 cm.
-- En anquilosis sacrococcígea o intercoccígea, el diámetro coccisubpúbico varía poco.
-- El **[[Diámetro bisquiático]]**:
-  - va de la cara interna de una tuberosidad isquiática a la del lado opuesto;
-  - mide aproximadamente 12,5 cm.
-- Demelin propone tomar como extremos los puntos extremos de inserción del ligamento sacrociático mayor en el labio interno de cada isquion.
-- El arco púbico tiene gran importancia obstétrica.
-- Las ramas isquiopúbicas presentan una cresta anterior aguda y sinuosa.
-- Cerca del extremo inferior del agujero obturador, esa cresta se bifurca:
-  - una rama va hacia fuera;
-  - otra va hacia dentro.
-- Entre ambas se encuentra la superficie rugosa en forma de coma descrita por Perrignan, correspondiente a la tuberosidad isquiática.
-- Los extremos del diámetro bisquiático se sitúan en la cresta interna, cerca de 2 cm del punto de bifurcación con la cresta externa.
-- Las dos ramas isquiopúbicas del arco púbico no son estrictamente simétricas.
-- Entre ellas suele existir una diferencia de 2 a 7 mm, generalmente a favor de la izquierda.
-- La altura media del arco púbico:
-  - se mide por una perpendicular desde el subpubis al diámetro bisquiático;
-  - mide en promedio 56 mm.
-- El índice del arco púbico puede expresarse como altura dividida por diámetro bisquiático.
-- En pelvis normal, el índice aproximado es 56:109 = 0,51.
-- Un índice superior indica arco alto y estrecho.
-- Un índice inferior indica arco bajo y ancho.
+![FIG.389](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.389_Pelvis_oblicua_oval_de_N%C3%A6gele_vista_superior.png)
+> *Pelvis oblicua oval de Naegele (vista superior): reducción pronunciada de un seno sacrocotiloideo por atrofia de un ala sacra, que anula la utilidad obstétrica de ese hemicampo.*
 
-#### 2. Planos, inclinación y ejes de la pelvis
+#### c) Pelvis menor (excavación pélvica)
 
-- La pelvis debe considerarse en su situación normal respecto del esqueleto axial.
-- Dos cuestiones principales son:
-  - la **[[Inclinación de la pelvis]]**;
-  - los **[[Ejes de la pelvis]]**.
-- Los ejes indican la dirección seguida por el móvil fetal durante el parto.
+Situada debajo del estrecho superior. Presenta **cuatro paredes**:
 
-#### a) Planos de la pelvis
+- **Pared anteroinferior** (inclinada ≈60° de la vertical): línea media → sínfisis púbica; lateralmente → cuerpo del pubis, rama horizontal y porción del agujero isquiopúbico (membrana obturatriz + obturadores). Altura: 45 mm (mujer) / 50 mm (hombre) en línea media; 9 cm (mujer) / 10,5 cm (hombre) en los lados.
+- **Pared posterosuperior** (12–15 cm): columna sacrococcígea, bóveda triangular cóncava hacia abajo y adelante.
+- **Paredes laterales**: superficie cuadrilátera interna a la cavidad cotiloidea; ligeramente convergentes hacia abajo (altura 9–10 cm) → la excavación es algo más estrecha en su parte inferior.
 
-- Se describen planos para:
-  - estrecho superior;
-  - estrecho inferior;
-  - excavación pélvica.
-- En sentido estricto no existe un plano único del estrecho superior.
-- El promontorio no está en el mismo nivel que las líneas innominadas.
-- El plano que pasa por el promontorio y el borde superior del pubis queda unos 2 cm por encima de las líneas innominadas en su parte media.
-- Conviene distinguir:
-  - un plano para el diámetro promontopúbico anatómico;
-  - un plano para el promontopúbico mínimo, que pasa por el promontorio y por el punto más saliente del reborde retrosinfisiario.
-- Tampoco existe un plano único útil para el estrecho inferior.
-- El plano subcoccisubpúbico corresponde al reposo.
-- En obstetricia, tras la retropulsión del cóccix, interesa el plano del diámetro subsacrosubpúbico.
-- Los isquiones se sitúan por debajo de ambos planos.
-- En la excavación se han propuesto numerosos planos para trazar el eje pélvico.
-- El plano descrito por Brindeau corresponde aproximadamente al estrecho medio.
-- Este plano va de la línea interarticular de las dos últimas vértebras sacras a la unión de los dos tercios superiores con el tercio inferior de la cara posterior de la sínfisis.
-- Los **[[Planos de Hodge]]** son cuatro planos paralelos:
-  - primero, por el estrecho superior;
-  - segundo, rasante al borde inferior de la sínfisis y al cuerpo de la segunda sacra;
-  - tercero, por las espinas ciáticas, cortando por delante los isquiones y por detrás la quinta sacra;
-  - cuarto, por la punta del cóccix.
+Prácticamente en obstetricia la excavación pélvica se considera un **cilindro** cuyos diámetros miden todos **12 cm**.
 
-#### b) Inclinación de la pelvis
+El **[[Estrecho-Medio]]** (*Beckerenge* de los alemanes) es una constricción a la unión de los 2/3 superiores con el 1/3 inferior de la excavación; su trazado pasa (de atrás a delante) por: articulación S4–S5, tubérculo sacro IV, ligamento sacrociático menor, espina ciática, y línea que une la espina ciática al 1/3 inferior de la sínfisis por el fondo del cotilo.
 
-- La inclinación pélvica varía según el plano tomado como referencia.
-- En la práctica se consideran:
-  - un plano superior que pasa por el promontorio y el borde superior del pubis;
-  - un plano inferior que pasa por la punta del cóccix y el borde inferior de la sínfisis.
-- En el sujeto de pie:
-  - el plano superior forma con la horizontal un ángulo medio de 60 grados;
-  - el plano inferior forma con la horizontal un ángulo medio de 10 grados;
-  - ambos planos prolongados hacia delante forman un ángulo de 50 grados.
-- Las variaciones individuales del plano superior oscilan entre 45 y 70 grados.
-- Las variaciones del plano inferior oscilan entre 7 y 27 grados.
-- La **[[Línea de Meyer]]** une el borde superior de la sínfisis con el centro de la cara anterior de la tercera sacra.
-- Esta línea forma con la horizontal un ángulo aproximado de 30 grados, con variaciones de 5 grados.
-- La pelvis puede oscilar alrededor de su posición normal:
-  - en **[[Anteversión pélvica]]**, abre sus ángulos con la horizontal;
-  - en **[[Retroversión pélvica]]**, los cierra.
-- Respecto de la columna vertebral, la primera pieza sacra forma con la columna lumbar un ángulo aproximado de 110 grados en la mujer adulta.
-- Este ángulo es más marcado en la mujer que en el hombre.
-- La inclinación respecto de la columna se manifiesta por la **[[Ensilladura lumbar]]**.
-- La ensilladura lumbar:
-  - aumenta en la anteversión pélvica;
-  - disminuye en la retroversión pélvica.
-- En deformaciones vertebrales o cojeras puede existir **[[Lateroversión pélvica]]**.
-- La lateroversión es izquierda o derecha según la línea innominada correspondiente sea más declive y más próxima al suelo.
+##### Diámetros del estrecho medio (Brindeau)
 
-#### c) Ejes de la pelvis
+| Diámetro | Medida |
+|---|---|
+| **Anteroposterior** | 11,8 cm |
+| **Transverso bisiliaco mínimo** (entre puntas de espinas ciáticas) | 10,8 cm |
+| **Transverso bisiliaco máximo** (entre bases de espinas ciáticas) | 11 cm |
+| **Oblicuos** (centro del agujero obturador → lig. sacrociático menor opuesto) | 11 cm |
 
-- Los ejes pélvicos interesan principalmente a la mecánica obstétrica.
-- El feto atraviesa sucesivamente:
-  - estrecho superior;
-  - excavación pélvica;
-  - estrecho inferior.
-- Desde el punto de vista geométrico, las perpendiculares a los planos de la excavación dibujan un eje curvo subordinado a la cara anterior del sacro.
-- Desde el punto de vista obstétrico, la pelvis menor puede considerarse como un cilindro abierto por abajo.
-- El **[[Eje del estrecho superior]]** y el **[[Eje de la excavación]]** pueden confundirse en un eje recto.
-- Este eje recto corresponde a una perpendicular trazada en el centro del plano promontopúbico y termina en la segunda pieza del cóccix.
-- En el vivo puede representarse por una línea ficticia del ombligo a la segunda pieza del cóccix.
-- El **[[Eje del estrecho inferior]]** es distinto.
-- Está representado por la perpendicular al plano subcoccisubpúbico después de la retropulsión del cóccix.
-- En el sujeto de pie, este eje tiende a aproximarse a la vertical y forma con el eje precedente un ángulo muy obtuso.
-- En la progresión real de la cabeza fetal, el eje teórico se reemplaza por ejes prácticos de movimiento.
-- El estrecho superior funciona como dos elipses reunidas por delante y divergentes por detrás.
-- La cabeza fetal ocupa una de estas elipses durante el encajamiento.
-- El eje práctico de cada elipse se prolonga en la excavación y tiende a aproximarse al plano mediano.
-- Al llegar al fondo de la excavación, la cabeza cambia de dirección para seguir el eje único de salida o eje del estrecho inferior.
+Las variaciones de la excavación dependen de la inclinación de la sínfisis, la eminencia del reborde retrosinfisiario y las variaciones de la cara anterior del sacro (concavidad exagerada → pelvis raquítica; enderezamiento → diámetros AP supranormales; falsos promontorios; variaciones del número de vértebras sacras → pelvis por asimilación superior/inferior o desasimilación).
 
-#### 3. Pelvimetría
+![FIG.390](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.390_Pelvis_raquitica._Promontorio_muy_bajo._Sacro_acodado_en_angulo._Los_diametros_a.png)
+> *Pelvis raquítica con promontorio muy bajo y sacro acodado en ángulo: reducción excepcional de los diámetros anteroposteriores (Pinard).*
 
-- La **[[Pelvimetría]]** estudia los procedimientos usados para evaluar las dimensiones de la pelvis.
-- Se distinguen:
-  - **[[Pelvimetría externa]]**, basada en la medición de la superficie externa;
-  - **[[Pelvimetría interna]]**, basada en la exploración vaginal;
-  - **[[Radiopelvimetría]]**, basada en la exploración radiológica.
+![FIG.391](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.391_Pelvis_raquitica._Promontorio_bajo._Exageracion_de_la_concavidad_sacra._Los_diam.png)
+> *Pelvis raquítica con promontorio bajo y exageración de la concavidad sacra: reducción considerable de los diámetros anteroposteriores (Pinard).*
 
-#### A. Pelvimetría externa
+![FIG.392](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.392_Enderezamiento_del_sacro._Exageracion_de_la_altura_de_la_excavacion_pelvica_los_.png)
+> *Enderezamiento del sacro con exageración de la altura de la excavación pélvica: los diámetros anteroposteriores son superiores a la normal (Pinard).*
 
-- La pelvimetría externa utiliza puntos óseos de referencia.
-- Los principales puntos son:
-  - espina ilíaca anterior superior;
-  - espina ilíaca posterior superior;
-  - puntos más salientes de las crestas ilíacas;
-  - apófisis espinosa de la quinta vértebra lumbar;
-  - borde superior de la sínfisis púbica;
-  - trocánteres mayores;
-  - bifurcación superior del pliegue interglúteo;
-  - tuberosidades isquiáticas.
-- Según Baudelocque, estos puntos permiten trazar los diámetros externos de la pelvis con el compás pelvimétrico.
-- El **[[Diámetro anteroposterior externo]]** o diámetro de Baudelocque:
-  - va de la apófisis espinosa de la quinta vértebra lumbar al vértice de la sínfisis púbica;
-  - mide aproximadamente 20 cm.
-- El **[[Diámetro biespinoso anterior]]**:
-  - va de una espina ilíaca anterosuperior a la otra;
-  - mide 23 a 24 cm.
-- El **[[Diámetro bicrestal]]**:
-  - une los puntos más salientes de ambas crestas ilíacas;
-  - mide 26 a 28 cm.
-- El **[[Diámetro biespinoso posterior]]**:
-  - une las dos espinas ilíacas posteriores superiores;
-  - mide 8 a 10 cm.
-- El **[[Diámetro bitrocantéreo]]**:
-  - une las eminencias de los trocánteres mayores;
-  - mide cerca de 32 cm.
-- Las relaciones entre dimensiones externas e internas no tienen la importancia que Baudelocque les atribuía.
-- Sin embargo, sus variaciones pueden indicar lesiones pélvicas importantes.
-- El **[[Rombo de Michaelis]]** se obtiene uniendo:
-  - cada espina ilíaca posterosuperior con la apófisis espinosa de la quinta lumbar;
-  - las espinas ilíacas posteroinferiores con la bifurcación superior del pliegue interglúteo.
-- En el vivo, estos puntos corresponden a fositas cutáneas fáciles de reconocer.
-- En la pelvis normal:
-  - la altura del rombo mide 11 cm;
-  - la diagonal transversal mide 10 cm;
-  - el triángulo superior mide 4 cm de altura;
-  - el triángulo inferior mide 7 cm de altura.
-- La disminución marcada del triángulo superior sugiere proyección anterior del sacro y estrechez anterosuperior.
-- La asimetría marcada de los triángulos laterales indica asimetría pélvica.
-- El diámetro bisquiático también puede evaluarse por pelvimetría externa.
-- En el procedimiento de Varnier:
-  - se deprimen con ambos pulgares los tegumentos sobre las tuberosidades isquiáticas;
-  - se mide la distancia entre los pulgares;
-  - se resta 1 a 1,5 cm por el espesor de los tegumentos.
+![FIG.393](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.393_Variaciones_proporcionales_del_diametro_promontosubpubico_y_del_diametro_promont.png)
+> *Variaciones proporcionales del diámetro promontosubpúbico y promontopúbico mínimo según la altura del promontorio: cuanto más elevado el promontorio, mayor la diferencia entre ambos (Commandeur).*
 
-#### B. Pelvimetría interna
+![FIG.394](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.394_Pelvis_anormal_por_enderezamiento_del_sacro.png)
+> *Pelvis anormal por enderezamiento del sacro.*
 
-- En la **[[Pelvimetría interna]]** se abandonan, en la práctica usual, los instrumentos propuestos por distintos autores.
-- El procedimiento corriente busca estimar el **[[Diámetro promontosubpúbico]]** por exploración vaginal.
-- A la cifra obtenida se le resta aproximadamente 1,5 cm para estimar el **[[Diámetro promontopúbico mínimo]]**.
-- La cifra que debe restarse varía según:
-  - la inclinación de la sínfisis;
-  - la altura de la sínfisis;
-  - la elevación del promontorio.
-- Con sínfisis alta o enderezada, o con promontorio elevado, la resta puede aumentar a 2 cm o incluso 2,5 cm.
-- Con sínfisis baja o inclinada, y promontorio bajo, la resta es menor.
-- El diámetro subcoccisubpúbico puede medirse de modo semejante, pero con muchas más probabilidades de error.
-- La pelvimetría interna estricta se limita principalmente a estas mediciones.
-- La valoración de:
-  - dimensiones transversales del estrecho superior;
-  - curva del arco anterior;
-  - profundidad de los senos sacroilíacos;
-  - forma de la excavación;
-  - relaciones a nivel de los cotilos;
-  depende del juicio clínico y no de una medición precisa.
+![FIG.395](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.395_Pelvis_anormal_por_lumbosacralizacion._1_borde_superior_de_la_mathbf_V.png)
+> *Pelvis anormal por lumbosacralización: incorporación de la 5.ª vértebra lumbar al sacro, modificando la forma del estrecho superior.*
 
-#### C. Radiopelvimetría
+### D. Circunferencia inferior (estrecho inferior)
 
-- La **[[Radiopelvimetría]]** se desarrolló tras las primeras radiografías de pelvis de mujeres vivas presentadas en el Congreso de Moscú de 1897.
-- Su objetivo es medir con rayos X los diámetros pélvicos.
-- El método de Fabre utiliza reglas metálicas con dientes separados 1 cm.
-- Las reglas se colocan en el plano de los diámetros que se quieren medir.
-- En la placa revelada:
-  - los dientes se numeran;
-  - los dientes correspondientes se unen por líneas rectas;
-  - se obtiene un cuadriculado irregular cuyos lados equivalen a centímetros.
-- El radiograma se reproduce sobre papel cuadriculado, marcando los puntos en que el contorno del estrecho corta esas líneas.
-- Este método solo da una imagen probable de la posición exacta del promontorio.
-- En cambio, aproxima con rigor:
-  - diámetros transversos;
-  - forma del estrecho superior;
-  - circunferencia del estrecho superior;
-  - arco anterior.
-- Los métodos basados en intersecciones cónicas y montea no han mostrado resultados claramente superiores al método de Fabre.
-- La radiopelvimetría también se ha aplicado al estrecho inferior y al arco púbico.
+El **[[Estrecho-Inferior]]** (*estrecho perineal*, *estrecho menor*) está constituido:
+- **Por delante** → parte más inferior de la sínfisis púbica
+- **Por detrás** → punta del cóccix
+- **A los lados** → isquiones unidos a la sínfisis por ramas isquiopúbicas y al cóccix por ligamentos sacrociáticos mayores
 
-#### 4. Diferencias sexuales
+A diferencia del estrecho superior, su porción posterolateral no es ósea sino ligamentosa. En el sujeto vivo está cerrado por los planos musculomembranosos del [[Perineo|perineo]].
 
-- La pelvis masculina y la femenina responden al mismo tipo fundamental.
-- La pelvis femenina presenta caracteres propios relacionados con embarazo y parto.
-- Estos caracteres permiten, en la mayoría de los casos, distinguir pelvis femeninas y masculinas.
-- En conjunto:
-  - la pelvis femenina desarrolla más sus dimensiones transversales;
-  - la pelvis masculina conserva mayor predominio vertical.
-- Según Sappey, la diferencia sexual entre diámetros bilíacos homólogos es de unos 5 mm.
-- Testut y Latarjet consideran que estas cifras son bajas, sobre todo para dimensiones verticales.
-- Respecto de la inclinación:
-  - la pelvis femenina está más inclinada que la masculina;
-  - el plano del estrecho superior forma 58 grados con la horizontal en la mujer;
-  - forma 54 grados en el hombre.
-- El embarazo aumenta temporalmente la inclinación pélvica de 8 a 10 grados.
-- Después del parto, la pelvis tiende a recuperar su posición, pero no siempre vuelve por completo al estado previo.
-- El ángulo sacrovertebral:
-  - es más abierto en el hombre, cerca de 110 grados;
-  - es menor en la mujer, cerca de 107 grados;
-  - hace más pronunciada la combadura lumbosacra femenina.
-- La inclinación de la sínfisis sobre la vertical es algo menor en la mujer:
-  - 60 grados en la mujer;
-  - 55 grados en el hombre.
+![FIG.396](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.396_Estrecho_inferior.png)
+> *Estrecho inferior: contorno con sus componentes óseos (sínfisis, isquiones, ramas isquiopúbicas) y ligamentosos (sacrociáticos mayores) flanqueando la punta del cóccix.*
 
-#### Configuración comparada
+##### Diámetros del estrecho inferior
 
-- En la mujer, las fosas ilíacas internas son más anchas, extensas e inclinadas hacia fuera.
-- En el hombre, las fosas ilíacas internas son menos anchas, más excavadas y más verticales.
-- En la mujer, las crestas ilíacas son menos sinuosas.
-- En el hombre, la S itálica de las crestas ilíacas es más pronunciada.
-- En la mujer, el ángulo sacrovertebral es más pronunciado y más saliente hacia delante.
-- En el hombre, es menos pronunciado y menos saliente.
-- En la mujer, el sacro es más bajo y ancho.
-- En el hombre, el sacro es más alto y estrecho.
-- En la mujer, la curva del sacro es menos pronunciada.
-- En el hombre, la curva sacra es más pronunciada.
-- En la mujer, la pelvis menor es más espaciosa, sobre todo en sentido transversal.
-- En el hombre, la pelvis menor es menos espaciosa.
-- En la mujer, la sínfisis del pubis es más baja, cerca de 45 mm.
-- En el hombre, mide cerca de 50 mm.
-- En la mujer, la pared anterior de la pelvis menor es más extensa transversalmente.
-- En el hombre, es más extensa verticalmente.
-- En la mujer, el cuerpo del pubis es más ancho y las espinas púbicas están más separadas.
-- En el hombre, el cuerpo del pubis es más alto y las espinas púbicas están más aproximadas.
-- En la mujer, el arco del pubis es más abierto, cerca de 110 grados en su parte superior.
-- En el hombre, el arco del pubis es menos abierto, cerca de 70 grados.
-- En la mujer, el labio interno de las ramas isquiopubianas está notablemente vuelto hacia fuera.
-- En el hombre, este labio está menos vuelto hacia fuera.
-- En la mujer, los agujeros isquiopubianos tienden a forma triangular y el ángulo interno mide cerca de 70 grados.
-- En el hombre, tienden a forma oval y el ángulo interno mide cerca de 110 grados.
-- En la mujer, las cavidades cotiloideas están más separadas, lo que aumenta la oblicuidad de los fémures.
-- En el hombre, las cavidades cotiloideas están más próximas y la oblicuidad femoral es menor.
-- En la mujer, las escotaduras ciáticas mayores tienen diámetro horizontal más largo, cerca de 72 mm.
-- En el hombre, ese diámetro mide cerca de 60 mm.
-- En la mujer, la punta del cóccix queda por detrás del plano frontal biciático.
-- En el hombre, la punta del cóccix sobrepasa hacia delante ese plano.
-- En la mujer, la relación centesimal entre diámetro sacrosuprapúbico y transverso es cerca de 81,4.
-- En el hombre, esta relación es cerca de 80.
-- En la mujer, el diámetro transverso máximo pasa por delante del cruce de los diámetros oblicuos.
-- En el hombre, pasa por detrás de ese cruce.
-- La secreción interna de las glándulas genitales tiene papel principal en el establecimiento de las diferencias sexuales pélvicas.
-- En mujeres con pelvis generalmente estrecha no raquítica, denominada **[[Pelvis justo minor]]**, puede observarse falta de desarrollo concomitante de partes blandas por aplasia genital que alcanza el sistema pélvico.
+| Diámetro | Trayecto | Medida |
+|---|---|---|
+| **Anteroposterior coccisubpúbico** | Punta del cóccix → parte inferior de la sínfisis | **9,5 cm** (estático) |
+| **Subsacrosubpúbico** (obstétrico, tras retropulsión del cóccix) | Art. sacrococcígea → borde inferior de la sínfisis | **hasta 12 cm** |
+| **Transverso bisquiático** | Cara interna de una tuberosidad isquiática a la otra (extremos en la cresta interna, a 2 cm del punto de bifurcación) | **12,5 cm** |
+| **Oblicuos** (×2) | Centro de un lig. sacrociático → centro de la rama isquiopúbica opuesta | **11 cm** cada uno |
 
-#### 5. Desarrollo general de la pelvis
+Durante el parto el diámetro coccisubpúbico se amplía por la **[[Nutacion-del-Sacro|nutación del sacro]]** y la retropulsión del cóccix. En anquilosis sacrococcígea o intercoccígea el diámetro es casi invariable.
 
-- La cavidad pélvica es una de las cavidades óseas de evolución más tardía.
-- La pelvis participa del menor desarrollo inicial de los miembros inferiores.
-- La porción superior o abdominal de la pelvis se desarrolla antes que la porción inferior o cotiloidea.
-- La porción cotiloidea se relaciona más directamente con los miembros inferiores.
+El **arco púbico** tiene además interés obstétrico especial:
+- Las ramas isquiopúbicas no son rigurosamente simétricas (diferencia 2–7 mm, generalmente a favor de la izquierda).
+- **Altura media del arco púbico** (perpendicular del subpubis al bisquiático): **56 mm**.
+- **Índice del arco púbico** = 56/109 = **0,51** en pelvis normal; superior → arco alto y estrecho; inferior → arco bajo y ancho.
 
-#### a) Pelvis del feto y del recién nacido
+---
 
-- En el feto y en el recién nacido, las dimensiones pélvicas son reducidas.
-- Las vísceras que más tarde ocuparán la pelvis se acumulan en la cavidad abdominal.
-- La pelvis neonatal difiere claramente de la pelvis adulta.
-- Sus principales caracteres son:
-  - alas ilíacas poco proyectadas hacia fuera;
-  - continuidad casi directa entre fosa ilíaca interna y pared lateral de la excavación;
-  - relieve de las líneas innominadas apenas bosquejado;
-  - paredes pélvicas muy oblicuas hacia abajo y adentro;
-  - tendencia de los isquiones a converger hacia la parte inferior de la excavación.
-- En esta etapa, los huesos ilíacos están constituidos por tres piezas:
-  - ilion;
-  - pubis;
-  - isquion.
-- Estas piezas están separadas por zonas cartilaginosas que forman una Y en el fondo del cotilo.
-- Su osificación no suele completarse antes de los 16 años.
-- Los puntos complementarios se sueldan más tarde.
-- El estrecho superior del recién nacido:
-  - tiene contorno casi circular;
-  - presenta diámetros casi iguales;
-  - mide cerca de 4 cm.
-- El estrecho inferior es muy reducido por la convergencia de la punta del sacro y de ambos isquiones.
-- La excavación pélvica tiene forma de embudo entre ambos estrechos.
-- La maleabilidad exagerada de los huesos pélvicos interviene en deformaciones patológicas.
-- Ejemplos importantes:
-  - **[[Osteomalacia]]**, en la edad adulta;
-  - **[[Raquitismo]]**, durante la transformación evolutiva.
-- Los puntos costales de la primera vértebra sacra originan las **[[Alas del sacro]]** y tienen gran importancia en la transformación pélvica.
-- La atrofia completa de un ala sacra caracteriza a la **[[Pelvis oblicua oval de Naegele]]**.
-- La ausencia o extrema reducción de ambas alas corresponde a la **[[Pelvis oblicua oval doble]]** o **[[Pelvis de Robert]]**, con marcada reducción transversal.
+## 2. Planos, inclinación y ejes de la pelvis
 
-#### b) Acciones mecánicas
+### a) Planos de la pelvis
 
-- Las acciones mecánicas sobre la pelvis se reducen a dos grupos:
-  - presiones de arriba abajo ejercidas por el tronco sobre el sacro y las piezas pélvicas;
-  - presiones opuestas ejercidas por las cabezas femorales en bipedestación y por los isquiones en sedestación.
-- Las actitudes del niño también influyen en el esqueleto osteocartilaginoso pélvico.
-- Durante los dos primeros años, las modificaciones son menores que las producidas después por la marcha y la estación de pie.
-- Con el peso de la columna:
-  - el sacro desciende;
-  - se hunde como cuña entre ambos huesos ilíacos;
-  - el cuerpo de la primera pieza sacra sobresale en la excavación.
-- Las alas sacras, firmemente unidas a los ilíacos por ligamentos, no siguen por completo el descenso del cuerpo sacro.
-- El descenso del sacro hace descender el plano del estrecho superior.
-- La presión vertical tiende a aplanar la pelvis y favorece el predominio progresivo de las dimensiones transversales sobre las anteroposteriores.
-- La curva vertical de la pared posterior se debe a una báscula anterior de la base del sacrocóccix.
-- Este movimiento implica traslación hacia arriba y atrás del vértice sacrococcígeo.
-- Los ligamentos sacrociáticos limitan esa traslación al atraer el cóccix hacia delante, hacia los isquiones.
-- El antagonismo entre estas fuerzas incurva la pared posterior, aproximando promontorio y vértice del cóccix.
-- La curva se establece sobre todo en:
-  - vértebras coccígeas;
-  - tres últimas vértebras sacras.
-- Al mismo tiempo se dibuja la curva lumbar, ligada a la actitud bípeda.
-- Al crecer las ramas horizontales y el arco pubiano, aumenta la separación entre cavidades cotiloideas.
-- El peso visceral sobre la sínfisis y el cuerpo del pubis inclina estas partes hacia delante.
-- La contrapresión femoral asegura el contacto interpúbico y limita la inclinación de la sínfisis.
-- Con la evolución desaparecen los caracteres de la cifosis infantil de la pelvis.
-- El estrecho inferior se ensancha.
-- La traslación ascendente y posterior del sacrocóccix aumenta el diámetro coccisubpúbico.
-- La ampliación de los otros diámetros se debe sobre todo a la separación de los isquiones.
-- Las tracciones directas o mediatas de los músculos pelvitrocantéreos desplazan las tuberosidades isquiáticas hacia fuera.
-- Así, la cara interna de los isquiones pasa de una oblicuidad abajo y adentro a una posición cercana a la vertical.
+No existe un plano único del estrecho superior: el promontorio y el borde superior del pubis están ≈2 cm por encima de las líneas innominadas (Balandin). Conviene distinguir al menos el plano del conjugado anatómico y el del promontopúbico mínimo. El estrecho inferior tiene igualmente dos planos: el coccisubpúbico (reposo) y el subsacrosubpúbico (tras retropulsión del cóccix).
 
-#### c) Aparición de las diferencias sexuales
+Los **[[Planos-Paralelos-de-Hodge|planos paralelos de Hodge]]** son cuatro planos de referencia clínica para el descenso fetal:
+- **1.º plano** → estrecho superior (promontosuprapúbico)
+- **2.º plano** → rasa el borde inferior de la sínfisis, corta el cuerpo de S2 por su parte media (parte más amplia de la excavación)
+- **3.º plano** → espinas ciáticas (isquiones por delante, S5 por detrás)
+- **4.º plano** → punta del cóccix
 
-- Las diferencias sexuales existen ya en el recién nacido, pero son poco acentuadas.
-- Hasta los 8 años, el diámetro anteroposterior del estrecho superior es igual o superior al transverso.
-- Desde los 9 años, el diámetro transverso se desarrolla bruscamente y supera cada vez más al anteroposterior.
-- Según Burns, el crecimiento del estrecho superior entre 9 y 18 años es:
-  - 9 años: anteroposterior 7 cm; transverso 7 cm;
-  - 10 años: anteroposterior 8 cm; transverso 8,5 cm;
-  - 13 años: anteroposterior 8 cm; transverso 9,5 cm;
-  - 14 años: anteroposterior 9,5 cm; transverso 10 cm;
-  - 18 años: anteroposterior 9,75 cm; transverso 11,5 cm.
-- En la pubertad, el desarrollo genital se acompaña de crecimiento y transformación pélvica.
-- En pocos años la pelvis adquiere su configuración definitiva.
+### b) Inclinación de la pelvis
 
-#### Índices de la pelvis
+En el sujeto de pie:
+- **Plano superior** (promontosuprapúbico) con la horizontal → **60°** (rango: 45°–70°)
+- **Plano inferior** (coccisubpúbico) con la horizontal → **10°** (rango: 7°–27°)
+- Ambos planos prolongados hacia delante se encuentran más allá de la sínfisis formando un ángulo de **50°**
 
-- La pelvis puede medirse por numerosos índices.
-- En este texto se consignan dos:
-  - **[[Índice general de la pelvis]]**;
-  - **[[Índice anteroposterior del estrecho superior]]**.
+La **línea de Meyer** (borde superior de la sínfisis → centro de la cara anterior de S3) forma con la horizontal **30°** (±5°).
 
-#### a) Índice general de la pelvis
+En la posición acostada el ángulo del plano superior es de **30°**; en posición obstétrica (nalgas levantadas, muslos flexionados) es de **20°** (Hégar).
 
-- El **[[Índice general de la pelvis]]** expresa la relación centesimal entre:
-  - amplitud máxima de la pelvis o anchura, medida a nivel de las crestas ilíacas;
-  - altura máxima, medida desde el isquion hasta el punto culminante de la cresta ilíaca.
-- Fórmula:
-  - índice = anchura x 100 / altura.
-- Cifras de Topinard:
-  - europeos: hombres 126,3; mujeres 136,9;
-  - negros de África: hombres 121,8; mujeres 134,2;
-  - negros de Oceanía: hombres 122,7; mujeres 129.
-- Estas cifras indican:
-  - la pelvis se ensancha al pasar de razas negras a europeas;
-  - en todas las razas, la pelvis femenina es más ancha que la masculina.
+Respecto a la columna vertebral, la primera pieza del sacro forma con la columna lumbar un ángulo de ≈110° en la mujer (siempre mayor que en el hombre); la inclinación pélvica se traduce en la **ensilladura lumbar**. En anteversión pélvica se exagera; en retroversión disminuye. También existe la **lateroversión pélvica** (izquierda o derecha), en la que una línea innominada está más próxima al suelo que su congénere (Demel).
 
-#### b) Índice anteroposterior del estrecho superior
+![FIG.397](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.397_Inclinacion_y_ejes_de_la_pelvis.png)
+> *Inclinación y ejes de la pelvis: plano del estrecho superior (AA') formando ~55–60° con la horizontal (HH'), plano del estrecho inferior (BB') y ejes de ambos estrechos (DD', EE').*
 
-- El **[[Índice anteroposterior del estrecho superior]]** expresa la relación centesimal entre:
-  - diámetro sacrosuprapúbico;
-  - anchura máxima de la circunferencia superior de la pelvis.
-- Fórmula:
-  - índice = diámetro sacrosuprapúbico x 100 / anchura.
-- Cifras comparativas:
-  - europeos: hombres 80; mujeres 79;
-  - negros de África: hombres 89; mujeres 81;
-  - neocaledonios: hombres 91; mujeres 89.
-- Estas cifras muestran:
-  - el diámetro anteroposterior o coccipúbico es relativamente más corto en la mujer que en el hombre respecto de las dimensiones transversales;
-  - el diámetro anteroposterior está relativamente más desarrollado en razas negras que en europeas.
+### c) Ejes de la pelvis
+
+La pelvis menor puede considerarse un **cilindro** cuyo **eje del estrecho superior y eje de la excavación se confunden en un eje recto**: perpendicular trazada en el centro del plano promontopúbico, que en el vivo une ficticiamente el **ombligo con la segunda pieza del cóccix** (Fabbri, Sabatier, Boissard).
+
+El **eje del estrecho inferior** es perpendicular al plano subsacrosubpúbico y tiende en el sujeto de pie a aproximarse a la vertical, formando con el eje superior un ángulo muy obtuso.
+
+En la práctica (José Morales, Sabatier), la cabeza fetal sigue uno de los dos **ejes prácticos de movimiento** (uno por cada seno sacrocotiloideo) que convergen hacia el plano mediano al descender por la excavación, hasta girar hacia el eje único de salida.
+
+![FIG.398](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.398_Ejes_pelvicos.png)
+> *Ejes pélvicos: el eje del estrecho superior y el eje de la excavación coinciden en una línea recta; el eje del estrecho inferior diverge y es casi vertical en el sujeto de pie.*
+
+![FIG.399](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.399_Ejes_de_la_progresion_de_la_cabeza_fetal.png)
+> *Ejes de la progresión de la cabeza fetal: los dos ejes prácticos de movimiento (uno por cada seno sacrocotiloideo) convergen hacia el plano mediano durante el descenso por la excavación.*
+
+---
+
+## 3. Pelvimetría
+
+La **[[Pelvimetria|pelvimetría]]** comprende los métodos para evaluar las dimensiones de la pelvis. Se distinguen tres modalidades:
+
+### A. Pelvimetría externa
+
+Los principales puntos de referencia son: espinas ilíacas anterosupriores y posteriores, puntos más salientes de las crestas ilíacas, apófisis espinosa de L5, borde superior de la sínfisis, trocánteres, bifurcación superior del pliegue interglúteo y tuberosidades isquiáticas.
+
+Diámetros de Baudelocque (medidos con el compás de su nombre):
+
+| Diámetro | Trayecto | Medida |
+|---|---|---|
+| **Anteroposterior (de Baudelocque)** | Apóf. espinosa L5 → vértice de la sínfisis | **~20 cm** |
+| **Biespinoso anterior** | Espina ilíaca ant.-sup. → espina ilíaca ant.-sup. | **23–24 cm** |
+| **Bicrestal** | Puntos más salientes de ambas crestas ilíacas | **26–28 cm** |
+| **Biespinoso posterior** | Espinas ilíacas post.-sup. → post.-sup. | **8–10 cm** |
+| **Bitrocantéreo** | Trocánteres mayores | **32 cm** |
+
+![FIG.400](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.400_Pelvimetria_externa._Medicion_del_diametro_biespinoso_con_el_compas_de_Bauderocq.png)
+> *Pelvimetría externa: medición del diámetro biespinoso anterior con el compás de Baudelocque.*
+
+El **[[Rombo-de-Michaelis]]** se traza reuniendo: espinas ilíacas posterosuperiores ↔ apófisis espinosa de L5 ↔ bifurcación superior del pliegue interglúteo. En la pelvis normal la altura del rombo es ≈11 cm y la diagonal transversal ≈10 cm (triángulo superior 4 cm, inferior 7 cm). Una reducción del triángulo superior sugiere proyección anterior del sacro (estrechez anterosuperior); asimetría de los triángulos laterales indica asimetría pélvica.
+
+El diámetro bisquiático se mide externamente mediante el **procedimiento de Varnier**: compresión de las tuberosidades isquiáticas con los pulgares en posición obstétrica y medición con cinta métrica (restar 1–1,5 cm por grosor de tegumentos).
+
+![FIG.401](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.401_Rombo_de_Michelis.png)
+> *Rombo de Michaelis: figura externa de referencia para estimar la arquitectura posterior de la pelvis; su altura y simetría orientan sobre posibles deformidades.*
+
+### B. Pelvimetría interna
+
+Se mide directamente el **diámetro promontosubpúbico** mediante tacto vaginal: el dedo medio derecho alcanza el promontorio mientras el índice izquierdo marca el contacto del borde externo con el subpubis; la distancia medida menos 1,5 cm (o hasta 2–2,5 cm si la sínfisis es alta/vertical o el promontorio elevado) da el **promontopúbico mínimo**.
+
+No obstante, la apreciación de las dimensiones transversales del estrecho superior, la curva del arco anterior, la profundidad de los senos sacroilíacos y la forma de la excavación es cuestión de sentido clínico, no de medición precisa.
+
+![FIG.402](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.402_Medicion_digital_del_diametro_promontosubpubico.png)
+> *Medición digital del diámetro promontosubpúbico por tacto vaginal: restar 1,5 cm entrega el promontopúbico mínimo (conjugado verdadero).*
+
+### C. Radiopelvimetría
+
+Desde el Congreso de Moscú (1897) se desarrollaron métodos radiológicos. El más difundido es el **método de Fabre**: se radiografían simultáneamente la pelvis y reglas metálicas dentadas (dientes cada 1 cm) colocadas en el plano de los diámetros a medir; el cuadriculado resultante permite reproducir en papel cuadriculado la curva real del estrecho superior compensando la magnificación radiológica. Los diámetros transversos y la forma del arco anterior se obtienen con rigurosa exactitud; la situación del promontorio es solo «probable».
+
+![FIG.403](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.403_Cuadro_radiopelvimetrico_de_Fabre_esquematica.png)
+> *Cuadro radiopelvimétrico de Fabre (esquemática): reglas metálicas dentadas que sufren la misma deformación que la imagen radiológica permiten obtener un cuadriculado de centímetros reales.*
+
+![FIG.404](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.404_Cuadro_radiopelvimetrico_esquematica.png)
+> *Cuadriculado establecido sobre el clisé radiográfico: los nodos corresponden a centímetros reales, permitiendo trazar el contorno del estrecho superior a escala.*
+
+---
+
+## 4. Diferencias sexuales
+
+La pelvis está constituida bajo el mismo tipo fundamental en ambos sexos, pero la pelvis femenina presenta caracteres propios relacionados con el embarazo y el parto.
+
+![FIG.405](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.405_Pelvis_de_mujer_vista_de_frente.png)
+> *Pelvis de mujer vista de frente: fosas ilíacas amplias, pubis bajo, agujero obturador de tendencia triangular y cavidades cotiloideas más separadas.*
+
+![FIG.406](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.406_Pelvis_de_hombre_vista_de_frente.png)
+> *Pelvis de hombre vista de frente: fosas ilíacas más excavadas y verticales, pubis más alto, agujero obturador oval y cavidades cotiloideas más próximas entre sí.*
+
+Las diferencias sexuales se agrupan en cuatro caracteres (Sappey):
+
+### α) Grosor de las paredes
+
+La pelvis masculina es gruesa, maciza y sólida; la femenina es débil, delicada y frágil. En la mujer los huesos coxales pueden ser translúcidos en el centro de las fosas ilíacas e incluso presentar perforaciones (Tarnier y Chantreuil). Las eminencias rugosas musculares están muy desarrolladas en el hombre y son apenas visibles o ausentes en la mujer.
+
+### β) Dimensiones
+
+- En el **hombre**: las dimensiones **verticales** son mayores.
+- En la **mujer**: las dimensiones **transversales** predominan.
+
+Según Sappey, la diferencia transversal entre sexos es ≈5 mm; la diferencia vertical es triple.
+
+### γ) Inclinación
+
+La pelvis femenina está **más inclinada** que la masculina:
+- Mujer → **58°** (ángulo del estrecho superior con la horizontal)
+- Hombre → **54°**
+
+Confirmado por Mayer, Prochownick y Charpy. Cada embarazo aumenta la inclinación 8–10° (Prochownick); tras el parto se recupera parcialmente, pero la acumulación generacional ha modelado definitivamente la configuración femenina. Por su parte, el ángulo sacrovertebral es más abierto en el hombre (110°) que en la mujer (107°); la inclinación de la sínfisis sobre la vertical es 60° en la mujer y 55° en el hombre.
+
+### δ) Configuración — cuadro comparativo
+
+| Punto anatómico | En la mujer | En el hombre |
+|---|---|---|
+| **Fosas ilíacas internas** | Más anchas, extensas e inclinadas hacia fuera | Menos anchas, más excavadas y más verticales |
+| **Crestas ilíacas** | S itálica menos pronunciada | S itálica más pronunciada |
+| **Ángulo sacrovertebral** | Más pronunciado y más saliente hacia delante | Menos pronunciado |
+| **Sacro** | Más bajo y más ancho | Más alto y más estrecho |
+| **Curva del sacro** | Menos pronunciada | Más pronunciada |
+| **Pelvis menor** | Más espaciosa (especialmente en anchura) | Menos espaciosa |
+| **Sínfisis del pubis** | Más baja (45 mm) | Más alta (50 mm) |
+| **Pared anterior de la pelvis menor** | Más extensa transversalmente | Más extensa verticalmente |
+| **Cuerpo del pubis** | Más ancho; espinas más separadas | Más alto; espinas más aproximadas |
+| **Arco del pubis** | Ángulo superior más abierto (110°) | Ángulo superior menos abierto (70°) |
+| **Ramas isquiopubianas** | Labio interno notablemente vuelto hacia fuera | Labio interno menos vuelto hacia fuera |
+| **Agujeros isquiopubianos** | Tendencia triangular; ángulo interno 70° | Tendencia oval; ángulo interno 110° |
+| **Cavidades cotiloideas** | Más separadas → fémures más oblicuos | Más próximas → fémures menos oblicuos |
+| **Escotaduras ciáticas mayores** | Diámetro horizontal más largo (72 mm) | Diámetro horizontal más corto (60 mm) |
+| **Estrecho inferior (cóccix)** | Punta del cóccix queda detrás del plano frontal biciático | Punta del cóccix traspasa por delante el plano frontal biciático |
+| **Estrecho superior** | Relación sacrosuprapúbico/transverso = **81,4**; diámetro transverso máximo pasa **por delante** de la cruz de los oblicuos | Relación = **80**; diámetro transverso máximo pasa **por detrás** de la cruz de los oblicuos |
+
+Desde el punto de vista clínico, a la secreción interna de las glándulas genitales corresponde el papel principal en el establecimiento de estas diferencias (Fehling). La *pelvis justo minor* (generalmente estrecha, no raquítica) se asocia con frecuencia a aplasia genital que afecta todo el sistema pélvico.
+
+---
+
+## 5. Desarrollo de la pelvis
+
+### a) Pelvis del feto y del recién nacido
+
+En el recién nacido las vísceras pélvicas no caben en la pelvis y se alojan en el abdomen. Los caracteres morfológicos principales son:
+
+**Por parte del sacro:**
+- Cara anterior sensiblemente rectilínea o ligeramente convexa → **curva sacra ausente**
+- Base muy elevada y muy posterior → **no existe promontorio** (como en antropoides)
+- Dirección oblicua abajo y adelante; punta próxima al centro de la excavación
+- Constituido por **cinco vértebras separadas** que se soldarán entre los 20 y 25 años (de abajo arriba y de la periferia hacia el centro)
+
+**Por parte de los huesos ilíacos:**
+- Alas ilíacas apenas proyectadas hacia fuera; fosa ilíaca interna se continúa casi directamente con la pared lateral de la excavación
+- Paredes pélvicas muy oblicuas abajo y adentro (isquiones convergentes)
+- **Tres piezas distintas** (isquion, pubis, ilion) separadas por cartílagos en Y en el cotilo; osificación completa habitualmente antes de los 16 años
+
+**Forma general:**
+- Estrecho superior de contorno casi **circular**; diámetros ≈4 cm
+- Estrecho inferior muy exiguo por la convergencia sacrococcígea e isquiática
+- Excavación en forma de **embudo** (más ancha arriba que abajo)
+
+![FIG.407](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.407_Pelvis_de_recien_nacida.png)
+> *Pelvis de recién nacida: estrecho superior circular con diámetros casi iguales (~4 cm) y excavación en embudo sin promontorio evidente.*
+
+![FIG.408](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.408_Pelvis_de_recien_nacida.png)
+> *Pelvis de recién nacida (corte): ilion, isquion y sacro como piezas separadas; la fosa ilíaca interna se continúa casi directamente con la pared lateral de la excavación.*
+
+### b) Modificaciones evolutivas del nacimiento a la pubertad
+
+Dos grupos de factores modelan la pelvis:
+
+**1) Desarrollo de los segmentos esqueléticos:**
+La maleabilidad prolongada del esqueleto pélvico permite deformaciones patológicas: [[Raquitismo]] (ataca en plena transformación → pelvis raquíticas, las más frecuentes e importantes) y osteomalacia (adulto). Los **puntos costales de S1** (origen de las alas del sacro) son cruciales: su atrofia unilateral produce la *pelvis oblicua oval de Naegele*; su atrofia bilateral produce la *pelvis de Robert* (oblicua oval doble, reducida en sentido transversal).
+
+**2) Acciones mecánicas:**
+- **Presión vertical** del tronco sobre el sacro → descenso del sacro en cuña entre los ilíacos, formación del promontorio, disminución del ángulo de inclinación, predominio de dimensiones transversales
+- **Presión lateral** de las cabezas femorales (estación de pie) y de los isquiones (estación sentada) → separación de los isquiones y verticalización de las paredes laterales
+- **Basculación hacia delante de la base del sacrocóccix** → el vértice (retenido por los ligamentos sacrociáticos) se traslada hacia arriba y atrás → se incurva la pared posterior → aparece la curva sacra y simultáneamente la curva lumbar (consecuencia de la actitud bípeda)
+
+Las diferencias sexuales existen ya en el recién nacido pero son poco acentuadas. Hasta los 8 años el diámetro AP del estrecho superior es igual o mayor que el transverso; a partir de los **9 años** el transverso excede progresivamente al AP (datos de Burns):
+
+| Edad | Diámetro AP | Diámetro transverso |
+|---|---|---|
+| 9 años | 7 cm | 7 cm |
+| 10 años | 8 cm | 8,5 cm |
+| 13 años | 8 cm | 9,5 cm |
+| 14 años | 9,5 cm | 10 cm |
+| 18 años | 9,75 cm | 11,5 cm |
+
+En la pubertad la pelvis adquiere su configuración definitiva en pocos años.
+
+![FIG.409](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.409_Pelvis_de_una_nina_de_seis_anos_vista_por_arriba_3_5.png)
+> *Pelvis de una niña de seis años vista por arriba (3/5): diámetros AP y transverso aún casi iguales; la configuración adulta no se alcanza hasta la pubertad.*
+
+---
+
+## 6. Índices de la pelvis
+
+De las numerosas mediciones posibles (hasta 53 según Verneau), se consignan dos:
+
+### Índice general
+
+Relación centesimal de la anchura máxima (a nivel de crestas ilíacas) con la altura máxima (isquion → punto culminante de la cresta ilíaca):
+
+**Índice = (anchura × 100) / altura**
+
+| Grupo | Hombres | Mujeres |
+|---|---|---|
+| Europeos | 126,3 | 136,9 |
+| Negros de África | 121,8 | 134,2 |
+| Negros de Oceanía | 122,7 | 129 |
+
+*(Datos de Topinard)*
+
+### Índice anteroposterior del estrecho superior
+
+Relación centesimal del diámetro sacrosuprapúbico con el diámetro transverso máximo:
+- Mujer → (11/13,5) × 100 = **81,4**
+- Hombre → (10,4/13) × 100 = **80**
+
+El índice femenino es sistemáticamente más elevado, reflejando la relativa mayor importancia del diámetro AP en la pelvis femenina.
+
+---
+
+## Variaciones anatómicas notables
+
+- **Surco preauricular** (Zaaijer): surco paralelo al borde inferior de la carilla auricular del coxal; más frecuente en pelvis javanesas; sirve de inserción al ligamento sacroilíaco anterior. No tiene valor como carácter racial (Zaaijer, Verneau).
+- **Línea espinocotiloidea**: tercera línea curva en la fosa ilíaca externa, entre la espina anteroinferior y el rodete cotiloideo.
+- **Cresta pecteal o clitorídea**: irregularidades en la soldadura de la rama descendente del pubis con la rama ascendente del isquion (Hyrtl).
+
+![FIG.380](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.380_Pelvis_de_enana.png)
+> *Pelvis de enana: morfología característica con los surcos iliopúbico (1), ilioisquiático (2) e isquiopúbico (3) bien definidos.*

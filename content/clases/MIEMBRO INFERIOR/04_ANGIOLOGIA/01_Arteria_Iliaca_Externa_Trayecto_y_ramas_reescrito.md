@@ -1,435 +1,142 @@
 ---
-subtema: "Arteria Iliaca Externa - Trayecto y ramas"
-seccion: "04_ANGIOLOGIA"
-fuente: "Testut & Latarjet - Tratado de Anatomia Humana"
+tags: [anatomia, miembro-inferior, angiologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
-# Arteria Iliaca Externa - Trayecto y ramas
+# Arteria Ilíaca Externa — Trayecto y Ramas
 
-<!-- meta: tipo=texto | seccion=ANGIOLOGIA | figura=no -->
+La **[[Arteria-Iliaca-Externa]]** es la rama de bifurcación externa de la [[Arteria-Iliaca-Primitiva]]. Constituye el eje arterial que conduce la sangre desde la pelvis al miembro inferior, convirtiéndose en [[Arteria-Femoral]] al cruzar el arco femoral.
 
-# Arteria iliaca externa
+---
 
-La **[[Arteria Iliaca Externa]]** es la rama externa de bifurcacion de la **[[Arteria Iliaca Primitiva]]**.
+## Límites y dimensiones
 
-Continua hacia el muslo y se convierte en **[[Arteria Femoral]]** al pasar el angulo crural.
+El límite superior corresponde a la bifurcación de la [[Arteria-Iliaca-Primitiva]], situada en general a nivel del borde inferior de la quinta vértebra lumbar, en el borde superior del *ala* sacra o en el ángulo sacrovertebral, a 3,5 cm de la línea media. El límite inferior corresponde al **ángulo crural** (centro del [[Arco-de-Falopio]]), a mitad de la distancia entre la espina ilíaca anterosuperior y la espina del pubis.
 
-# Limites
+Su longitud media es de **10 cm**; su calibre, de **7 mm** en el hombre y **6,5 mm** en la mujer.
 
-## Limite superior
+![FIG.269](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/04_ANGIOLOGIA/FIG.269_Region_lumboiliaca_plano_prosundo_T._J.png)
+> *Plano profundo de la región lumboilíaca: se distinguen la arteria ilíaca externa (14) y la hipogástrica (15) en su origen a partir de la ilíaca primitiva, junto a sus relaciones con el psoas, el uréter y los vasos gonadales. Fundamental para contextualizar los límites y calibre del vaso.*
 
-El limite superior corresponde a la bifurcacion de la arteria iliaca primitiva.
+---
 
-Esta bifurcacion se situa habitualmente:
+## Dirección
 
-- cerca del borde inferior de la quinta vertebra lumbar;
-- sobre el borde superior del ala sacra;
-- en el angulo sacrovertebral;
-- a unos 3,5 cm de la linea media;
-- por dentro de la insercion iliopsoas.
+La arteria ilíaca externa es **oblicua hacia abajo, adelante y afuera**. Se adapta a la forma del estrecho superior, describiendo una curva de concavidad inferior e interna. En el anciano puede flexionarse.
 
-La arteria iliaca externa mide aproximadamente 10 cm de longitud.
-
-Su calibre medio es de 7 mm en el hombre y de 6,5 mm en la mujer.
-
-## Limite inferior
-
-El limite inferior corresponde al **[[Angulo Crural]]**.
-
-Desde este punto la arteria toma el nombre de arteria femoral.
-
-Su terminacion se ubica en el centro del arco femoral.
-
-Ese punto corresponde a la mitad de la distancia entre:
-
-- la espina iliaca anterosuperior;
-- la espina del pubis.
-
-# Direccion
-
-La arteria iliaca externa desciende oblicuamente hacia abajo, adelante y afuera.
-
-Se adapta al estrecho superior de la pelvis.
-
-Describe una curva de concavidad inferior e interna.
-
-En el anciano puede presentar flexuosidades.
-
-# Relaciones
-
-Las relaciones de la arteria iliaca externa se ordenan en:
-
-- relaciones anteriores;
-- relaciones internas;
-- relaciones externas y posteriores.
-
-## Relaciones anteriores
-
-La arteria esta cubierta al principio por el peritoneo.
-
-Luego sale por debajo de el.
-
-Entre el peritoneo y la arteria existe tejido celular subperitoneal laxo.
-
-Este plano facilita el desprendimiento de la serosa y permite el acceso quirurgico a la arteria.
-
-Detras del arco femoral, este tejido forma el **[[Espacio de Bogros]]**.
-
-En la mujer, el **[[Ligamento Redondo]]** cruza la arteria oblicuamente para dirigirse al orificio inguinal profundo.
-
-### Segmento inicial
-
-En su segmento inicial, la arteria iliaca externa puede ser cruzada por:
-
-- el ureter;
-- los vasos ovaricos en la mujer.
-
-La relacion del ureter con los vasos iliacos varia segun el lado.
-
-La clasica **[[Ley de Luschka]]** establece:
-
-- a la derecha, el ureter cruza la iliaca externa poco por debajo de la bifurcacion de la iliaca primitiva;
-- a la izquierda, el ureter cruza la iliaca primitiva por encima de su bifurcacion.
-
-Esta regla no es absoluta.
-
-El punto de cruce depende del nivel de bifurcacion de la iliaca primitiva.
-
-Cuando la bifurcacion es alta, el ureter puede cruzar la iliaca externa en ambos lados.
-
-Los vasos ovaricos cruzan la arteria antes de penetrar en el ligamento ancho.
-
-Se situan por delante del ureter y muy proximos a el.
-
-Luego se separan:
-
-- el ureter desciende hacia dentro;
-- la arteria ovarica mantiene una direccion oblicua.
-
-### Segmento terminal
-
-En el segmento terminal, la arteria es cruzada por estructuras distintas segun el sexo.
-
-En el hombre, el **[[Conducto Deferente]]** pasa por delante de la iliaca externa, algo por encima del arco crural.
-
-Tambien cruzan la region terminal ramas superficiales:
-
-- circunflejas iliacas superficiales;
-- pudendas superficiales.
-
-En este punto nacen la arteria epigastrica y la arteria circunfleja iliaca.
-
-La abundancia de vasos y tejido celular dificulta la denudacion quirurgica cerca del arco.
-
-Por ello, cuando se liga la iliaca externa, se prefiere hacerlo mas arriba, tras desprender el peritoneo en el espacio de Bogros.
-
-### Relaciones peritoneales e intestinales
-
-Por medio del peritoneo, la arteria se relaciona:
-
-- a la derecha, con el ileon terminal que se dirige al ciego;
-- a la izquierda, con el colon iliaco.
-
-Estas relaciones varian segun la posicion de las asas intestinales en la fosa iliaca.
-
-En el lado izquierdo, la raiz secundaria del mesocolon pelvico sigue primero el costado izquierdo de la iliaca externa y luego el de la iliaca primitiva.
-
-## Relaciones internas
-
-Por dentro, la arteria se relaciona con su vena satelite, la **[[Vena Iliaca Externa]]**.
-
-Ambas estan unidas intimamente dentro de la misma vaina vascular.
-
-En el angulo entre arteria y vena se escalonan ganglios linfaticos de la cadena iliaca externa.
-
-## Relaciones externas y posteriores
-
-Por fuera y por detras, la arteria se relaciona con:
-
-- el borde interno del psoas;
-- la fosa iliaca.
-
-Cuando existe, el psoas menor cruza oblicuamente la cara posterior de los vasos iliacos.
-
-# Variedades de relaciones
-
-Ademas del tipo habitual, se describen dos disposiciones principales.
-
-## Tipo pelvico
-
-En el **[[Tipo Pelvico de la Iliaca Externa]]**, la arteria hace una inflexion hacia la cavidad pelvica.
-
-Se adosa a la arteria hipogastrica, desciende en la pelvis y se aplica a la pared lateropelvica.
-
-En ese trayecto cruza el ureter y el nervio obturador.
-
-## Tipo iliaco
-
-En el **[[Tipo Iliaco de la Iliaca Externa]]**, la arteria se situa sobre la cara anterior del psoas, en la fosa iliaca interna.
-
-# Distribucion
-
-La arteria iliaca externa emite tres ramas colaterales principales:
-
-- [[Arteria Ureteral Inferior]];
-- [[Arteria Epigastrica Inferior]];
-- [[Arteria Circunfleja Iliaca Profunda]].
-
-# Arteria ureteral inferior
-
-La **[[Arteria Ureteral Inferior]]** es casi constante.
-
-Nace del segmento inicial de la arteria iliaca externa.
-
-Se dirige hacia dentro y alcanza el ureter cerca del estrecho superior.
-
-Se divide en dos ramos:
-
-- uno ascendente;
-- uno descendente.
-
-# Arteria epigastrica inferior
-
-La **[[Arteria Epigastrica Inferior]]** nace del lado interno de la iliaca externa, poco por encima del arco femoral.
-
-Por sus relaciones con el conducto inguinal y el anillo crural, tiene gran importancia quirurgica.
-
-## Trayecto
-
-Puede nacer:
-
-- en su sitio habitual, apenas por encima del arco femoral;
-- mas alto, a mas de 4 cm del arco;
-- excepcionalmente por debajo del arco, ya en la femoral.
-
-Desde su origen se dirige primero hacia arriba y adentro, en sentido horizontal u oblicuo.
-
-Alcanza el borde externo de la vaina del recto mayor del abdomen.
-
-Luego entra en esa vaina, se hace vertical, asciende por la cara profunda del recto y finalmente penetra en su espesor.
-
-Cerca del ombligo se anastomosa con las divisiones terminales de la arteria mamaria interna.
+---
 
 ## Relaciones
 
-Por su direccion se distinguen tres porciones:
+### Por delante
 
-- porcion horizontal;
-- porcion oblicua;
-- porcion vertical.
+Al inicio, la arteria está cubierta por el **[[Peritoneo]]**; emerge por debajo de él progresivamente. Entre el peritoneo y la arteria, el *tejido celular subperitoneal* es laxo, facilitando el desprendimiento de la serosa y la ligadura extraperitoneal. Por detrás del arco de Falopio este tejido forma el **[[Espacio-de-Bogros]]**, plano quirúrgico de acceso.
 
-La porcion horizontal y la oblicua forman un asa de concavidad superior y externa.
+#### Segmento inicial
+- **[[Uréter]]** — lo cruza con lateralidad variable según la *ley de Luschka*:
+    - A la **derecha**: cruza la ilíaca externa ~1,5 cm por debajo de la bifurcación.
+    - A la **izquierda**: cruza la ilíaca primitiva por encima de su bifurcación.
+    - Nota: la ley de Luschka es orientativa; el cruzamiento varía con el tipo de bifurcación (Chalier, Muñard).
+- **Vasos ováricos** (mujer) — cruzan la arteria antes de penetrar en el ligamento ancho; siempre delante del uréter, se separan de él al descender.
 
-En el hombre, esa asa es abrazada por el conducto deferente.
+#### Segmento terminal
+- **Conducto deferente** (hombre) — cruza por delante, algo por encima del arco crural.
+- **Ramas circunflejas superficiales y pudendas** — siguen la porción terminal hacia la vena.
+- La arteria emite aquí la epigástrica y la circunfleja ilíaca; el tejido linfovascular periarticular obliga a ligar **4-5 cm por detrás del arco**, tras abrir el espacio de Bogros.
+- A través del peritoneo: a la **derecha** con el íleon terminal; a la **izquierda** con el colon ilíaco y la raíz del mesocolon pélvico.
 
-En la mujer, es abrazada por el ligamento redondo.
+### Por dentro
 
-Las dos primeras porciones corren en el tejido celular subperitoneal, entre:
+La arteria se adosa a su **[[Vena-Iliaca-Externa]]** satélite, compartiendo vaina vascular. En el ángulo de yuxtaposición se escalonan los **ganglios linfáticos** de la cadena ilíaca externa.
 
-- la fascia transversalis, por delante;
-- el peritoneo, por detras.
+### Por fuera y atrás
 
-La epigastrica separa la fosita inguinal externa de la fosita inguinal media.
+Corresponde al borde interno del **[[Psoas]]** y a la fosa ilíaca. El **psoas menor**, cuando existe, cruza oblicuamente la cara posterior de los vasos ilíacos.
 
-La porcion vertical se situa primero entre el recto mayor y la hoja posterior de su vaina.
+### Variedades de relaciones (Dubreuil-Chambardel)
 
-Despues penetra en el propio musculo recto.
+- **Tipo pélvico** — la arteria se inflexa hacia la cavidad pélvica, se adosa a la hipogástrica, sobremonta al uréter y cruza el nervio obturador por abajo.
+- **Tipo ilíaco** — la arteria se sitúa en la cara anterior del psoas, dentro de la fosa ilíaca interna.
 
-## Ramas colaterales
+---
 
-La arteria epigastrica inferior emite tres ramas colaterales principales cerca de su origen:
+## Distribución — Ramas colaterales
 
-- [[Arteria Funicular]];
-- [[Arteria Suprapubica]];
-- [[Rama Anastomotica de la Obturatriz]].
+La arteria ilíaca externa suministra **tres ramas colaterales**: la arteria ureteral inferior, la arteria epigástrica y la arteria circunfleja ilíaca.
 
-### Arteria funicular
+### Arteria ureteral inferior
 
-La **[[Arteria Funicular]]** es un ramo largo y delgado.
+Arteriola casi constante descrita por **Latarjet y Larouvene (1910)**. Parte del segmento inicial de la ilíaca externa, se dirige hacia dentro hasta el [[Uréter]] cerca del estrecho superior, dividiéndose en un ramo ascendente y otro descendente.
 
-En el hombre entra en el conducto inguinal con los elementos del cordon espermatico.
+### Arteria epigástrica
 
-Termina en las envolturas del testiculo.
+De calibre medio de **2,5 mm**, la **[[Arteria-Epigastrica]]** es la rama clínicamente más relevante por sus íntimas relaciones con el conducto inguinal y el anillo crural, vías de las hernias abdominales.
 
-En la mujer acompana al ligamento redondo y se distribuye en los labios mayores.
+#### Trayecto
 
-### Arteria suprapubica
+Nace en el lado **interno** de la ilíaca externa, a pocos milímetros por encima del arco femoral (puede nacer hasta 4 cm más alto o, excepcionalmente, por debajo del arco). Recorre tres porciones:
 
-La **[[Arteria Suprapubica]]** se dirige transversalmente hacia dentro, a lo largo del pubis.
+- **Porción horizontal** — asciende hacia el borde externo de la vaina del recto mayor.
+- **Porción oblicua** — penetra en la vaina y cambia de dirección.
+- **Porción vertical** — asciende por la cara profunda del recto mayor anastomosándose, cerca del ombligo, con las divisiones terminales de la **[[Arteria-Mamaria-Interna]]**.
 
-Se anastomosa en la linea media con la arteria homonima del lado opuesto.
+![FIG.270](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/04_ANGIOLOGIA/FIG.270_Arterias_epigastrica_y_mamaria_interna.png)
+> *Arterias epigástrica (D) y mamaria interna con su anastomosis umbilical (G). Se aprecia el asa que la epigástrica forma junto con el conducto deferente o ligamento redondo, delimitando las fositas inguinales; fundamental para comprender la patología herniaria.*
 
-De esta union resulta el **[[Arco Suprapubico]]**.
+#### Relaciones
 
-Desde el arco nacen ramos ascendentes para los musculos rectos mayores.
+Las porciones horizontal y oblicua forman, entre el anillo crural (abajo) y el conducto inguinal (arriba), un **asa de concavidad superior y externa** abrazada por el conducto deferente en el hombre (o el ligamento redondo en la mujer). Ambas porciones discurren en el tejido celular subperitoneal, entre la [[Fascia-Transversalis]] (anterior) y el peritoneo (posterior). La epigástrica separa la fosita inguinal externa de la fosita inguinal media. La porción vertical discurre primero entre el recto mayor y la hoja posterior de su vaina, luego en el espesor del músculo.
 
-Uno de ellos puede perforar el musculo y llegar delante de la sinfisis pubica.
+#### Ramas colaterales
 
-### Rama anastomotica de la obturatriz
+- **A. funicular** — penetra en el orificio interno del conducto inguinal; en el hombre termina en las envolturas del testículo; en la mujer acompaña al ligamento redondo hasta los labios mayores.
+- **A. suprapúbica** — se dirige transversalmente hacia dentro a lo largo del pubis y forma con la contralateral el **arco suprapúbico** (con frecuencia doble), origen de ramos ascendentes para los rectos mayores.
+- **A. anastomótica de la obturatriz** (**[[Corona-Mortis]]**) — desciende hacia la [[Arteria-Obturatriz]] describiendo una curva de concavidad externa; su calibre es muy variable y cuando es voluminosa puede representar el verdadero origen funcional de la obturatriz.
 
-La **[[Rama Anastomotica de la Obturatriz]]** desciende hacia la arteria obturatriz.
+![FIG.271](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/04_ANGIOLOGIA/FIG.271_Vasos_de_la_cara_pelviana_de_la_sinfisis_segun_Farabeuf.png)
+> *Vasos de la cara pelviana de la sínfisis (Farabeuf): la anastomosis entre la arteria obturatriz (3) y la epigástrica (10) — la corona mortis (6, seccionada) — y sus relaciones con la vena ilíaca externa (8) y la arteria circunfleja interna (11). Imprescindible en la cirugía de hernias crurales y femorales.*
 
-Puede hacerlo:
+#### Ramas terminales
 
-- verticalmente;
-- o describiendo una curva de concavidad externa.
+Se distribuyen en el recto mayor del abdomen, en la porción interna de los músculos anchos y en los tegumentos de la [[Linea-Alba]] entre la sínfisis púbica y el ombligo.
 
-Se une a la obturatriz.
+### Arteria circunfleja ilíaca
 
-Cuando es muy voluminosa, puede constituir el origen real de la arteria obturatriz.
+De **1,5 mm** de calibre, la **[[Arteria-Circunfleja-Iliaca]]** nace en el lado **externo** de la ilíaca externa al mismo nivel que la epigástrica. Asciende oblicuamente hacia la [[Espina-Iliaca-Anterosuperior]] siguiendo el borde posterior del arco femoral, discurriendo bajo el peritoneo en el ángulo diedro entre la fascia ilíaca y la pared abdominal anterior.
 
-## Ramas terminales
+En su trayecto emite ramos musculares para la pared abdominal y la *arteria epigástrica externa* de **Stieda** (constante): nace 4-6 cm por debajo de la espina ilíaca y asciende hasta el ombligo entre el transverso y el oblicuo menor.
 
-Las ramas terminales de la epigastrica se distribuyen en:
+#### Ramas terminales (a nivel de la espina ilíaca anterosuperior)
 
-- el recto mayor del abdomen;
-- la porcion interna de los musculos anchos;
-- los tegumentos proximos a la linea alba, entre la sinfisis pubica y el ombligo.
+- **Rama ascendente o abdominal** — sube entre el transverso y el oblicuo menor; irriga músculos y tegumentos de la pared lateral abdominal y se anastomosa con ramas anteriores de las [[Arterias-Lumbares]].
+- **Rama transversal o ilíaca** — rodea de delante atrás el labio anterior de la cresta ilíaca y emite:
+    - Ramos **externos** — para los tres músculos anchos del abdomen y sus tegumentos.
+    - Ramos **internos** — descienden sobre el músculo ilíaco interno anastomosándose con la [[Arteria-Iliolumbar]] (rama de la hipogástrica).
 
-# Arteria circunfleja iliaca profunda
+---
 
-La **[[Arteria Circunfleja Iliaca Profunda]]** nace del lado externo de la arteria iliaca externa, al mismo nivel que la epigastrica.
+## Resumen de ramas
 
-Se dirige oblicuamente hacia arriba y afuera.
+| Rama | Subramas principales |
+|---|---|
+| **A. ureteral inferior** | Ramo ascendente · Ramo descendente |
+| **A. epigástrica** | Funicular · Suprapúbica · Anastomótica de la obturatriz (corona mortis) · Terminales musculocutáneas |
+| **A. circunfleja ilíaca** | Ascendente (abdominal) · Transversal (ilíaca) |
 
-Sigue el borde posterior del arco femoral hasta la espina iliaca anterosuperior.
+---
 
-En este trayecto discurre por debajo del peritoneo, en el angulo formado por:
+## Variedades
 
-- la fascia iliaca;
-- la pared anterior del abdomen.
+### Tronco de la ilíaca externa
 
-## Ramas en el trayecto
+Testut observó un caso en que la ilíaca externa descendía a la excavación pélvica y remontaba al anillo crural describiendo una larga curva de concavidad superior. Accidentalmente puede suministrar: circunfleja ilíaca accesoria, subcutánea abdominal, circunfleja posterior, ramas para la femoral profunda o una pudenda externa.
 
-Antes de llegar a la espina iliaca anterosuperior, emite:
+### Arteria epigástrica
 
-- ramos musculares para la pared abdominal;
-- una arteriola ascendente descrita como **[[Arteria Epigastrica Externa]]**.
+La epigástrica puede originarse hasta **6 cm** por encima del arco femoral, o excepcionalmente nacer de la femoral y ascender de nuevo a través del anillo crural. La anastomótica de la obturatriz puede ser tan voluminosa que reemplaza funcionalmente a la obturatriz ([[Corona-Mortis]], relevante en cirugía de hernia crural). La *pudenda accesoria* de Quain puede proceder de la epigástrica (o de la obturatriz o ilíaca).
 
-La arteria epigastrica externa nace cerca de la espina iliaca anterosuperior y asciende hacia el ombligo entre el transverso y el oblicuo menor.
+### Arteria circunfleja ilíaca
 
-## Ramas terminales
-
-Al llegar a la espina iliaca anterosuperior, la circunfleja iliaca se divide en dos ramas:
-
-- rama ascendente o abdominal;
-- rama transversal o iliaca.
-
-### Rama ascendente o abdominal
-
-La rama ascendente sube entre el musculo transverso y el oblicuo menor.
-
-Se distribuye en:
-
-- los musculos de la pared lateral del abdomen;
-- los tegumentos correspondientes.
-
-Se anastomosa con ramas anteriores de las arterias lumbares.
-
-### Rama transversal o iliaca
-
-La rama transversal rodea de delante atras el labio anterior de la cresta iliaca.
-
-Emite:
-
-- ramos externos para los musculos anchos del abdomen y sus tegumentos;
-- ramos internos para el musculo iliaco interno.
-
-Los ramos internos se anastomosan con la arteria iliolumbar, rama de la hipogastrica.
-
-# Resumen de ramas
-
-La arteria iliaca externa da:
-
-- arteria ureteral inferior;
-- arteria epigastrica inferior;
-- arteria circunfleja iliaca profunda.
-
-La arteria epigastrica inferior da:
-
-- arteria funicular;
-- arteria suprapubica;
-- rama anastomotica de la obturatriz;
-- ramos musculares;
-- ramos cutaneos terminales.
-
-La arteria circunfleja iliaca profunda da:
-
-- rama ascendente o abdominal;
-- rama transversal o iliaca.
-
-# Variedades
-
-## Tronco de la iliaca externa
-
-La arteria iliaca externa puede presentar trayectos anormales.
-
-Puede descender hacia la excavacion pelvica y luego remontar hacia el anillo crural, describiendo una curva amplia.
-
-En algunos casos puede estar suplida parcialmente por ramas de la iliaca interna, como la obturatriz.
-
-Tambien puede emitir ramas accidentales:
-
-- obturatriz;
-- subcutanea abdominal;
-- circunfleja posterior;
-- femoral profunda;
-- pudenda externa.
-
-## Arteria epigastrica inferior
-
-La epigastrica puede nacer mas arriba de lo habitual, incluso varios centimetros por encima del arco femoral.
-
-Tambien puede nacer mas abajo, desde la femoral, y ascender hacia la pelvis a traves del anillo crural.
-
-Excepcionalmente puede nacer:
-
-- de la obturatriz;
-- de un tronco comun con la circunfleja iliaca;
-- por dos raices, una de la iliaca externa y otra de la iliaca interna.
-
-Puede emitir ramas accidentales:
-
-- dorsal del pene o del clitoris;
-- subcutanea abdominal;
-- circunfleja interna;
-- pudenda externa accesoria.
-
-Las ramas funicular y suprapubica pueden faltar.
-
-### Relacion con la obturatriz
-
-Las variedades mas importantes de la epigastrica son las relacionadas con la arteria obturatriz.
-
-La obturatriz normal nace de la hipogastrica.
-
-Cuando nace de la epigastrica, puede llegar al agujero obturador por dos trayectos:
-
-- desciende verticalmente por fuera de la vena femoral;
-- cruza oblicuamente la vena por detras, con una curva de concavidad superior y externa.
-
-El primer trayecto tiene poca importancia quirurgica.
-
-El segundo puede relacionarse con el cuello del saco de una hernia crural y constituye la posicion peligrosa.
-
-Segun la estadistica citada por Quain, cuando la obturatriz procede de la epigastrica puede:
-
-- descender por fuera de la vena;
-- cruzar oblicuamente la vena por detras;
-- cruzar cerca del ligamento de Gimbernat.
-
-La posicion peligrosa corresponde al lado interno de la vena femoral.
-
-## Arteria circunfleja iliaca profunda
-
-La circunfleja iliaca puede nacer por un tronco comun con la epigastrica.
-
-Puede nacer mas arriba o mas abajo de lo habitual.
-
-Puede ser doble.
-
-Puede emitir accidentalmente:
-
-- obturatriz;
-- circunfleja posterior del muslo;
-- pudenda externa anterior.
+En algunos casos la obturatriz o ramas de la ilíaca interna suplen los territorios de la circunfleja ilíaca; excepcionalmente la circunfleja no emite ramo anastomótico hacia la obturatriz.

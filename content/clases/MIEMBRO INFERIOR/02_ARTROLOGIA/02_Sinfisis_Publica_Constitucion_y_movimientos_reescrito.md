@@ -1,306 +1,151 @@
 ---
-subtema: "Sínfisis púbica - Constitución y movimientos"
-seccion: "02_ARTROLOGIA"
-fuente: "Testut & Latarjet - Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, artrologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
-# Sínfisis púbica - Constitución y movimientos
+# Sínfisis Púbica — Constitución y Movimientos
 
-#### B. Sínfisis púbica
+## Generalidades
 
-- La **[[Sínfisis púbica]]** une los dos huesos coxales en la línea media.
-- Se establece entre las partes internas de los cuerpos del pubis.
-- También se denomina **[[Articulación interpúbica]]** o sínfisis del pubis.
-- Según su cavidad central, puede comportarse como:
-  - anfiartrosis;
-  - diartroanfiartrosis.
+La **[[Sinfisis-Pubica|sínfisis del pubis]]** (también denominada *articulación interpúbica*; inglés *Symphysis pubis* de QUAIN, alemán *Schambeinsynchondrose* de HENLE) une los dos [[Hueso-Coxal|huesos coxales]] en la línea media, a nivel de la parte interna del cuerpo del pubis. Pertenece, según los casos, al grupo de las **[[Anfiartrosis|anfiartrosis]]** o al de las **[[Diartroanfiartrosis|diartroanfiartrosis]]**, dependiendo de la presencia y tamaño de la cavidad central del fibrocartílago.
 
-#### 1. Superficies articulares
+---
 
-- Cada **[[Cuerpo del pubis]]** presenta, en su parte interna, una carilla articular.
-- La carilla pubiana:
-  - es elíptica u oval;
-  - tiene eje mayor oblicuo hacia abajo y atrás;
-  - es plana o ligeramente excavada;
-  - puede estar limitada por un borde saliente.
-- Sus dimensiones medias son:
-  - 30 a 35 mm de longitud;
-  - 10 a 12 mm de anchura.
-- La carilla no es exactamente paralela al plano medio.
-- Mira hacia dentro y algo hacia delante.
-- Por esta orientación, ambas carillas pubianas quedan más próximas por detrás que por delante.
-- El intervalo interpúbico tiene forma de cuña de base anterior.
-- En el esqueleto seco, las superficies pubianas son rugosas e irregulares.
-- En sujetos jóvenes pueden presentar seis o siete crestas rectilíneas.
-- Estas crestas:
-  - se dirigen de atrás adelante;
-  - son paralelas entre sí;
-  - están separadas por surcos de la misma dirección.
-- Esta disposición aparece antes de la soldadura completa de la cresta ilíaca.
-- Desaparece en el adulto.
-- En cerca de un tercio de los casos, la parte anterior de la carilla presenta el **[[Surco presinfisiano]]**.
-- El surco presinfisiano:
-  - es rugoso;
-  - suele ser más marcado en sus extremos;
-  - recibe el ligamento anterior.
-- En estado fresco, las carillas están cubiertas por cartílago hialino.
-- El espesor del cartílago varía con la edad.
-- En el adulto alcanza 1 a 2 mm, y a veces más.
+### 1. Superficies articulares
 
-#### 2. Medios de unión
+- **Carilla articular** de cada cuerpo del pubis:
+    - Forma elíptica u oval; eje mayor oblicuo hacia abajo y atrás
+    - Plana o ligeramente excavada; puede estar limitada por un borde saliente
+    - Dimensiones: 30–35 mm de longitud × 10–12 mm de anchura
+    - Orientación: mira hacia dentro y levemente hacia adelante → intervalo entre ambas carillas tiene forma de **cuña de base anterior**
+    - Textura en seco: rugosa, con asperezas irregulares; en sujetos < 25 años pueden verse 6–7 crestas rectilíneas anteroposterior (desaparecen en el adulto)
+- **[[Surco-Presinfisiano|Surco presinfisiano]]**: surco rugoso en la parte anterior de la carilla, presente en ~1/3 de los casos (12/38 según Testut & Latarjet); sitio de inserción del ligamento anterior
+- Revestimiento en fresco: **cartílago hialino** de 1–2 mm de espesor en el adulto
 
-- Los pubis están unidos por:
-  - fibrocartílago interarticular o ligamento interóseo;
-  - ligamentos periféricos.
+![FIG.658](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.658_Carilla_del_pubis_vista_de_frente_mujer_adulta_lado_derecho.png)
+> *Carilla articular del pubis derecho vista de frente (mujer adulta). Muestra la forma elíptica de la carilla (1), el surco presinfisiano (2), la espina del pubis (3) y las ramas horizontal y descendente (4–4'). Útil para reconocer la variabilidad individual de la superficie articular.*
 
-#### A. Ligamento interóseo
+---
 
-- El **[[Ligamento interóseo de la sínfisis púbica]]** es un fibrocartílago interpubiano.
-- Llena el intervalo entre ambos pubis.
-- Tiene forma de cuña.
-- Su base mira hacia el perineo.
-- Su vértice mira hacia la excavación pélvica.
-- En cortes horizontales tiene aspecto triangular de base anterior.
-- Su altura coincide con la de las superficies articulares.
-- Mide en promedio 30 a 35 mm de alto.
-- Su anchura media en la base es de unos 3 cm.
-- Lateralmente cubre las carillas articulares pubianas.
-- Se adhiere fuertemente a ellas.
-- Por ello constituye uno de los principales medios de unión de ambos pubis.
-- En el resto de su superficie se continúa con los ligamentos periféricos.
-- El disco interpubiano se parece a los discos intervertebrales.
-- Presenta dos porciones:
-  - porción periférica;
-  - porción central.
-- La **[[Porción periférica del disco interpubiano]]** es dura, densa y resistente.
-- La **[[Porción central del disco interpubiano]]** es más blanda y friable.
-- En su centro existe una cavidad irregular.
-- La **[[Cavidad interpúbica]]** varía mucho:
-  - puede ser mínima;
-  - puede ocupar toda la altura del fibrocartílago;
-  - puede ocupar gran parte del diámetro anteroposterior.
-- La cavidad se dispone como una hendidura de bordes irregulares.
-- Se sitúa más cerca de la parte posterior que de la anterior del fibrocartílago.
-- En cortes frontales es vertical y media.
-- En cortes horizontales es anteroposterior.
-- Es estrecha, anfractuosa y virtual.
-- Sus paredes son desiguales, rugosas y con prolongaciones vellosas.
-- No se parece a una superficie lisa de cartílago diartrodial.
-- El fibrocartílago interpúbico presenta diferencias sexuales:
-  - en la mujer es menos alto;
-  - en la mujer es más ancho;
-  - en la mujer la cavidad central es más frecuente y más amplia.
-- Durante el embarazo, la cavidad se agranda.
-- El fibrocartílago modifica profundamente su estructura.
-- Si no existe cavidad central, la articulación es una anfiartrosis típica.
-- Si existe cavidad central, se aproxima a la diartrosis sin convertirse en diartrosis verdadera.
-- En ese caso corresponde a una **[[Diartroanfiartrosis]]**.
-- Cuanto mayor es la cavidad central, menor es la distancia morfológica respecto de la diartrosis.
+### 2. Medios de unión
+
+#### A. Ligamento interóseo (fibrocartílago interpúbico)
+
+- **[[Ligamento-Interoseo-Sinfisis|Fibrocartílago interpúbico]]**: llena por completo el intervalo entre los dos pubis
+- Forma de cuña: **base** hacia el perineo (anterior), **vértice** hacia la excavación pélvica; en cortes horizontales → triángulo de base anterior
+- Dimensiones: altura 30–35 mm; anchura media en la base ~3 cm
+- Constitución interna:
+    - **Porción periférica**: densa, dura, muy resistente
+    - **Porción central**: más blanda y friable; contiene la **[[Cavidad-Interpubica|cavidad central]]** (hendidura sagital, virtual, paredes rugosas y vellosas)
+        - Tamaño muy variable: desde minúscula (pocos mm) hasta ocupar toda la altura del fibrocartílago y gran parte del diámetro AP
+        - Más frecuente y de mayor tamaño en la mujer; se agranda durante el embarazo
+- Diferencias por sexo: más bajo en el hombre, más ancho en la mujer
+- La presencia/ausencia de cavidad determina el tipo articular:
+    - Sin cavidad → **anfiartrosis** típica
+    - Con cavidad → **diartroanfiartrosis** (grado intermedio hacia la diartrosis)
+
+![FIG.659](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.659_Sinfisis_pubica_en_la_mujer_vista_en_un_corte_frontal_cadaver_congelado_segmento.png)
+> *Corte frontal de la sínfisis púbica femenina (cadáver congelado, segmento posterior). Muestra la porción cartilaginosa y fibrocartilaginosa del ligamento interóseo (1a–1b), la cavidad articular (2), el ligamento superior (3) y el ligamento inferior o triangular (4). Evidencia la variabilidad morfológica que determina el tipo articular.*
+
+![FIG.660](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.660_Sinfisis_pubica_de_la_mujer_en_un_corte_horizontal_cadaver_congelado_segmento_in.png)
+> *Corte horizontal de la sínfisis púbica femenina (cadáver congelado, segmento inferior). Muestra la forma triangular de base anterior del fibrocartílago (1) y la orientación anteroposterior de la hendidura central (2). Complementa la visión del corte frontal.*
 
 #### B. Ligamentos periféricos
 
-- Los **[[Ligamentos periféricos de la sínfisis púbica]]** refuerzan el fibrocartílago por sus caras y bordes.
-- Se distinguen:
-  - ligamento anterior;
-  - ligamento posterior;
-  - ligamento superior;
-  - ligamento inferior.
+- **[[Ligamento-Anterior-Pubico|Ligamento anterior]]**:
+    - Lámina fibrosa gruesa (hasta 10 mm de espesor), con fibras transversales y oblicuas
+    - Se inserta en las superficies anteriores del pubis y en el surco presinfisiano cuando existe
+    - Se continúa con la línea alba y recibe fascículos verticales del [[Musculo-Recto-Mayor|recto mayor]] y del [[Musculo-Piramidal|piramidal]]
+- **[[Ligamento-Posterior-Pubico|Ligamento posterior]]**:
+    - Lámina delgada aplicada sobre la cara convexa posterior de la sínfisis
+    - Íntimamente unido al periostio de la cara posterior de ambos pubis
+- **[[Ligamento-Superior-Pubico|Ligamento superior]]**:
+    - Cinta fibrosa amarillenta horizontal entre ambos pubis, por encima de la interlínea
+    - Se funde inferiormente con el fibrocartílago; superiormente con la [[Linea-Alba|línea blanca]] abdominal
+- **[[Ligamento-Inferior-Pubico|Ligamento inferior]]** = *ligamento subpúbico / triangular / arqueado (arcuatum)*:
+    - Lámina fibrosa muy resistente, 10–12 mm de altura en su parte media; forma de media luna de concavidad posteroinferior
+    - Sus extremos se insertan en la rama descendente del pubis a cada lado
+    - Borde superior convexo: adherido íntimamente al fibrocartílago interóseo
+    - Borde inferior cóncavo = **[[Arco-Pubiano|arco pubiano]]** de los tocólogos → zona de deflexión cefálica en el parto
+        - Cuerda del arco: 30–35 mm en la mujer, 20–25 mm en el hombre (arco más abierto en la mujer)
 
-#### Ligamento anterior
+![FIG.661](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.661_Sinfisis_del_pubis_parte_anterior_o_exopelviana.png)
+> *Cara anterior (exopelviana) de la sínfisis del pubis. Muestra el ligamento anterior (3) con sus fascículos verticales de inserción muscular (3'), el ligamento inferior o triangular (6), el músculo recto mayor (7) y el piramidal (8). Identifica las inserciones musculares y la topografía de la cara anterior.*
 
-- El **[[Ligamento anterior de la sínfisis púbica]]** cubre la cara anterior de la articulación.
-- Es el refuerzo periférico más desarrollado.
-- Su espesor puede alcanzar 10 mm.
-- Presenta fascículos fibrosos de varias direcciones.
-- Algunos fascículos verticales se relacionan con inserciones musculares vecinas.
-- Se fija en las superficies anteriores del pubis y en el surco presinfisiano cuando existe.
-- Se continúa con fibras aponeuróticas y tendinosas de la región suprapúbica.
+![FIG.662](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.662_Sinfisis_del_pubis_parte_posterior_o_endopelviana.png)
+> *Cara posterior (endopelviana) de la sínfisis del pubis. Identifica el ligamento posterior (4), el superior (5), el triangular (6) y los ligamentos pubiovesicales (10). Fundamental para la topografía quirúrgica en la sinfisiotomía.*
 
-#### Ligamento posterior
+---
 
-- El **[[Ligamento posterior de la sínfisis púbica]]** tapiza la cara posterior o endopelviana de la articulación.
-- Es más delgado que el ligamento anterior.
-- Se aplica sobre la parte convexa posterior de la sínfisis.
-- Se relaciona con la vejiga por intermedio del tejido celular prevesical.
+### 3. Relaciones
 
-#### Ligamento superior
+Las relaciones de la sínfisis adquieren considerable importancia práctica en la mujer, principalmente por la sinfisiotomía.
 
-- El **[[Ligamento superior de la sínfisis púbica]]** es una cinta fibrosa amarillenta.
-- Se extiende horizontalmente de un pubis al otro.
-- Pasa por encima de la interlínea articular.
-- Inferiormente se confunde con la parte superior del fibrocartílago interóseo.
-- Superiormente se continúa en la línea media con la línea blanca abdominal.
+Por delante, la sínfisis —cubierta por el ligamento anterior (hasta 10 mm de espesor)— se relaciona con los cuerpos cavernosos del [[Clitoris|clítoris]] y su ligamento suspensorio, un paquete venoso posterior que drena hacia las venas pudendas o la red del bulbo, la capa celuloadiposa del monte de Venus, y la piel con la comisura superior de la vulva. En el hombre encontramos los órganos homólogos: cuerpos cavernosos del pene, ligamento suspensorio, vena dorsal profunda y venas cavernosas posteriores.
 
-#### Ligamento inferior
+Por detrás, la sínfisis está en relación con la **[[Vejiga-Urinaria|vejiga]]**, separada por el **[[Tejido-Celular-Prevesical|tejido celular prevesical]]**, por el que discurren las venas vesicales anteriores (habitualmente voluminosas). La parte inferior de este tejido celular está interrumpida por los **[[Ligamentos-Pubiovesicales|ligamentos pubiovesicales]]**, que atraviesan las venas descritas. Asimismo, en la pared pelviana posterior a la sínfisis se encuentran vasos de pequeño calibre (arcos retropubianos) de escasa relevancia operatoria.
 
-- El **[[Ligamento inferior de la sínfisis púbica]]** también se denomina:
-  - ligamento subpúbico;
-  - ligamento triangular;
-  - ligamento arqueado;
-  - arcuatum.
-- Es una lámina fibrosa muy resistente.
-- Mide 10 a 12 mm de altura en su parte media.
-- Se sitúa inmediatamente debajo de la sínfisis.
-- Prolonga la sínfisis hacia abajo y atrás.
-- En conjunto tiene forma de media luna de concavidad posteroinferior.
-- Sus extremos se implantan en la parte interna de las ramas descendentes del pubis.
-- Su borde superior:
-  - es convexo;
-  - mira hacia la articulación;
-  - se adhiere íntimamente al fibrocartílago interóseo.
-- Su borde inferior:
-  - es cóncavo;
-  - suaviza el ángulo de unión de los pubis;
-  - forma el **[[Arco pubiano]]**.
-- El arco pubiano mira hacia los isquiones.
-- En obstetricia, la cabeza fetal se deflexiona alrededor de este arco al salir por el anillo vulvar.
-- El arco es más abierto en la mujer que en el hombre.
-- La cuerda del arco mide:
-  - 30 a 35 mm en la mujer;
-  - 20 a 25 mm en el hombre.
+Por arriba, el labio anterior se relaciona con los tendones del piramidal y del recto mayor; el labio posterior, con el **[[Adminiculum-Lineae-Albae|adminiculum lineæ albæ]]** (contrafuerte inferior de la línea blanca), una lámina fibrosa triangular cuyo vértice asciende hacia la línea alba. Entre ambos queda el *cavum suprapubicum* de LEUSSER, relleno celuloadiposo.
 
-#### 3. Relaciones
+Por abajo, el borde cortante del arcuátum se continúa con la **aponeurosis perineal media** (ligamento de Carcassonne). Un poco más abajo, en la línea media, cruza la **[[Uretra|uretra]]** al pasar de la pelvis al perineo.
 
-- Las relaciones de la sínfisis pubiana son importantes en la mujer por la sinfisiotomía.
-- Se describen relaciones:
-  - anteriores;
-  - posteriores;
-  - superiores;
-  - inferiores.
+---
 
-#### A. Relaciones anteriores
+### 4. Vascularización
 
-- Por delante, la sínfisis está cubierta por el ligamento anterior.
-- En la mujer se relaciona con:
-  - codo de los cuerpos cavernosos del clítoris;
-  - ligamento suspensorio del clítoris;
-  - paquete venoso posterior del clítoris hacia venas pudendas o red venosa del bulbo;
-  - tejido celuloadiposo del monte de Venus;
-  - piel y comisura superior de la vulva.
-- En el hombre se relaciona con órganos homólogos:
-  - cuerpos cavernosos del pene;
-  - ligamento suspensorio del pene;
-  - vena dorsal profunda;
-  - venas cavernosas posteriores;
-  - tejido celuloadiposo del pene;
-  - piel.
+En cuanto a su vascularización, la sínfisis recibe aportes de múltiples fuentes, todas de pequeño calibre.
 
-#### B. Relaciones posteriores
+- **[[Rama-Suprapubiana|Rama suprapubiana]]** de la epigástrica: corre transversalmente 1–2 mm sobre el pubis; se anastomosa con la contralateral formando el **arco suprapubiano** (simple o doble; grosor de aguja de coser según FARABEUF). Sin relevancia operatoria.
+- **[[Rama-Retropubiana|Rama retropubiana]]** de la obturatriz: irriga la cara posterior; nace de la obturatriz al entrar en el conducto subpubiano y se divide en múltiples ramitas que convergen hacia la sínfisis, anastomosándose en la línea media y formando los **arcos retropubianos** (aún más pequeños que el arco suprapubiano).
+- Cara anterior: arteriolas de la pudenda externa superior y de la circunfleja anterior → ligamento anterior.
+- Parte inferior preperineal: rama ascendente de la **pudenda interna** → ligamento arqueado.
 
-- Por detrás, la sínfisis se relaciona con la **[[Vejiga]]**.
-- Entre la vejiga y la sínfisis se interpone el **[[Tejido celular prevesical]]**.
-- En este tejido corren venas vesicales anteriores, generalmente voluminosas.
-- La parte inferior del tejido prevesical está interrumpida por los ligamentos pubiovesicales.
-- Los ligamentos pubiovesicales atraviesan de arriba abajo las venas vesicales anteriores.
-- La pared pélvica posterior a la sínfisis contiene vasos destinados a la articulación.
-- Estos vasos son de pequeño calibre y tienen escasa importancia operatoria.
+![FIG.663](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.663_Vasos_de_la_cara_pelviana_de_la_sinfisis_segun_Farabeuf.png)
+> *Vasos de la cara pelviana de la sínfisis (según FARABEUF). Izquierda: solo arterias. Derecha: arterias y venas con arcos venosos cortados en la línea media. Muestra la arteria epigástrica (6) con su ramo suprapubiano (7), la arteria obturatriz (8) con el ramo retropubiano (9), su anastomosis (10) y las venas vesicales anteriores (11). Imprescindible para planificar la sinfisiotomía.*
 
-#### C. Relaciones superiores
+---
 
-- Por arriba, la sínfisis pubiana se relaciona:
-  - por el labio anterior, con los tendones inferiores del piramidal y del recto anterior mayor del abdomen;
-  - por el labio posterior, con el adminiculum lineae albae.
-- El **[[Adminiculum lineae albae]]** es una lámina fibrosa triangular.
-- Se inserta por su base en el labio posterior de la sínfisis.
-- Su vértice asciende hacia la línea blanca.
-- También se denomina **[[Contrafuerte inferior de la línea blanca]]**.
-- Entre los músculos y el adminiculum queda el **[[Cavum suprapubicum]]** de Leusser.
-- Este espacio contiene un paquete celuloadiposo.
+### 5. Inervación
 
-#### D. Relaciones inferiores
+Los nervios de la sínfisis son poco conocidos. Probablemente emanan, en parte, del **[[Nervio-Pudendo-Interno|pudendo interno]]** (rama del plexo sacro) y, en parte, de los **[[Nervios-Abdominogenitales|abdominogenitales]]** (ramas del plexo lumbar).
 
-- Por abajo, el borde cortante del ligamento arqueado se continúa con la aponeurosis perineal media.
-- Esta aponeurosis también se denomina ligamento de Carcassonne.
-- Algo por debajo, en la línea media, se encuentra la uretra.
-- La uretra atraviesa de arriba abajo la aponeurosis perineal media al pasar de la pelvis al perineo.
+---
 
-#### 4. Arterias
+## Movimientos de Nutación y Contranutación
 
-- Las arterias de la sínfisis del pubis proceden de varios orígenes.
-- En la parte superior llega la **[[Rama suprapubiana de la epigástrica]]**.
-- Esta rama:
-  - corre transversalmente 1 a 2 mm por encima del pubis;
-  - se anastomosa en la línea media con la rama contralateral;
-  - forma el **[[Arco suprapubiano]]**.
-- El arco suprapubiano puede ser simple o doble.
-- Es de pequeño calibre.
-- En la sinfisiotomía suele carecer de importancia práctica.
-- La cara posterior está irrigada por la **[[Rama retropubiana de la obturatriz]]**.
-- Esta arteria nace de la obturatriz cuando entra en el conducto subpubiano.
-- Se divide en varias ramas divergentes hacia la sínfisis.
-- La mayoría se distribuye en el pubis y el periostio pélvico.
-- Otras ramas alcanzan la línea media y se anastomosan con las contralaterales.
-- Estas anastomosis forman los **[[Arcos retropubianos]]**.
-- Los arcos retropubianos son más pequeños que el arco suprapubiano.
-- En la cara anterior llegan arteriolas de:
-  - pudenda externa superior;
-  - circunfleja anterior.
-- Estas arteriolas se distribuyen por el ligamento anterior.
-- En la parte inferior o preperineal, la pudenda interna envía una rama ascendente al ligamento arqueado.
+La [[Articulacion-Sacroiliaca|articulación sacroilíaca]] permite dos movimientos de escasa amplitud: la **[[Nutacion|nutación]]** y la **[[Contranutacion|contranutación]]**, cuyo eje de rotación pasa por el **[[Ligamento-Axil|ligamento axil]]** (también llamado *ligamento vago*).
 
-#### 5. Nervios
+En la **nutación**, el sacro gira sobre los coxales fijos: la base del sacro desciende y avanza (acercándose al pubis), mientras la punta del cóccix se aleja. El rodillo ilíaco en el canal sacro permanece fijo. En la **contranutación** ocurre lo inverso. Asimismo, el movimiento puede ser recíproco: los dos coxales (solidarizados por la sínfisis) se mueven sobre un sacro inmóvil, siendo el **[[Rodete-Iliaco|rodete ilíaco]]** quien rueda sobre el canal sacro.
 
-- Los nervios de la sínfisis púbica son poco conocidos.
-- Probablemente proceden:
-  - del pudendo interno, rama del plexo sacro;
-  - de los abdominogenitales, ramas del plexo lumbar.
+![FIG.657](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.657_Trayecto_que_recorre_el_sacro_en_el_movimiento_de_nutacion.png)
+> *Trayecto del sacro en el movimiento de nutación. Muestra la variación del diámetro AP del estrecho superior (ab → ab') antes y después del movimiento. Ilustra cómo la nutación reduce el diámetro del estrecho superior y amplía el inferior, con directa implicancia obstétrica.*
 
-#### Modificaciones durante el embarazo y el parto
+Cabe destacar que la amplitud es muy limitada: la base del sacro avanza apenas **2 mm**, mientras la punta recorre **4–5 mm** (brazo de palanca mayor). En la mujer embarazada estas cifras aumentan considerablemente.
 
-- Durante la gestación se modifican las articulaciones de la pelvis.
-- En animales, como la hembra del cobayo, los ligamentos interpubianos:
-  - se reblandecen;
-  - se relajan;
-  - se distienden.
-- En el parto, los pubis pueden separarse aunque fuera de la gestación estén estrechamente unidos.
-- En la vaca, Barlow observó modificaciones análogas en las articulaciones sacroilíacas.
-- En ellas:
-  - aumenta el espesor del fibrocartílago interóseo;
-  - los ligamentos periféricos se vuelven más blandos, dúctiles y laxos;
-  - aumenta la movilidad ósea;
-  - aumenta proporcionalmente el diámetro del conducto genital.
-- En la especie humana ocurren fenómenos semejantes.
-- Durante el embarazo, por congestión pélvica, las partes blandas de las articulaciones interpúbicas y sacroilíacas:
-  - se hinchan;
-  - se reblandecen;
-  - se vuelven más extensibles.
-- Esta modificación permite desplazamientos más fáciles y extensos entre las piezas esqueléticas contiguas.
-- Los tocólogos describen pubis:
-  - más separados de lo ordinario;
-  - móviles;
-  - capaces de cabalgar uno sobre otro.
-- Boyer observó un espacio de 12 mm entre superficies óseas de la articulación sacroilíaca.
-- Mme. Boivin observó a veces 25 mm entre ambos pubis.
-- Giraud y Ansiaux señalaron que la relajación ligamentosa del embarazo es más notable en mujeres con pelvis estrecha.
+#### Implicancia obstétrica
 
-#### Movilidad de la pelvis durante el embarazo
+- **Nutación** → disminuye el diámetro AP del estrecho superior, aumenta el del estrecho inferior
+- **Contranutación** → efecto contrario
 
-- La movilidad pélvica puede comprobarse en vivo por el procedimiento de Budin.
-- Con la mujer de pie, se aplica un dedo en la vagina sobre el borde inferior de la sínfisis.
-- Si la mujer simula la marcha sin desplazarse, se palpa el movimiento alterno de los pubis.
-- Un pubis desciende mientras el otro se eleva.
-- Luego el movimiento se invierte.
-- Las modificaciones ligamentarias del embarazo agrandan la excavación pelviana.
-- Esta ampliación favorece el descenso del feto hacia la vulva.
-- Depende de tres factores:
-  - mayor extensibilidad de los ligamentos, que permite separación entre piezas óseas;
-  - acción excéntrica del globo uterino sobre las paredes pelvianas;
-  - mayor movilidad sacroilíaca, que permite una nutación más amplia del sacro.
-- La nutación sacra aumenta proporcionalmente las dimensiones anteroposteriores del estrecho inferior.
+Ejemplo de nutación: mozo de cuerda bajo gran peso axial. Ejemplo de contranutación: sujeto apoyado en la región lumbar sobre una barra horizontal (el tronco tira la base del sacro hacia atrás mientras los **[[Ligamentos-de-Bertin|ligamentos de Bertin]]** traccionan los coxales hacia adelante).
 
-#### Sínfisis púbica y sinfisiotomía
+---
 
-- La sinfisiotomía secciona los ligamentos interpubianos en casos de pelvis estrecha.
-- Desde el punto de vista mecánico, exagera el trabajo natural iniciado durante el embarazo.
-- Tras la sección de la sínfisis, los huesos coxales se vuelven más móviles.
-- Se separan del sacro por un movimiento de charnela en la parte posterior de la articulación sacroilíaca.
-- Este movimiento sigue una línea oblicua que coincide con los extremos superior e inferior de la carilla articular sacroilíaca.
-- Al separarse los pubis:
-  - se relajan los ligamentos posteriores de la articulación sacroilíaca;
-  - se despegan o pueden desgarrarse los ligamentos anteriores.
-- Farabeuf estableció que, sin gran peligro para las sacroilíacas, cada pubis puede separarse hasta 3,5 cm de la línea media.
-- Con separación simétrica, la distancia interpubiana puede llegar a 7 cm.
-- No se recomienda sobrepasar esa separación.
-- Con 7 cm de separación, el diámetro anteroposterior aumenta por propulsión de los pubis solo 10 a 12 mm.
-- El beneficio práctico mayor depende del enclavamiento de la cabeza fetal en el espacio interpubiano.
-- Si el segmento enclavado mide unos 20 mm, el aumento real del diámetro anteroposterior llega a unos 30 mm.
+## Modificaciones durante el Embarazo y el Parto
+
+Desde el punto de vista clínico, las articulaciones pélvicas sufren modificaciones estructurales importantes durante la gestación. Por efecto de las congestiones pelvianas propias del embarazo, los ligamentos interpúbicos y sacroilíacos se hinchan, se reblandecen y se vuelven mucho más extensibles, permitiendo desplazamientos entre piezas esqueléticas más fáciles y más amplios.
+
+Si bien estos cambios se conocen mejor en animales (en la hembra del cobayo los pubis pueden separarse hasta 25 mm en el parto; BARLOW describió el mismo fenómeno en las articulaciones sacroilíacas de la vaca), también se observan en la especie humana. BOYER encontró 12 mm entre superficies sacroilíacas; Mme. BOVIN, hasta 25 mm entre los pubis. GIRAUD y ANSIAUX señalaron que esta relajación es más pronunciada en mujeres con pelvis estrecha.
+
+La movilidad puede comprobarse en vivo mediante la **maniobra de BUDIN**: con un dedo vaginal apoyado sobre el borde inferior de la sínfisis mientras la mujer simula andar, se palpa el movimiento alterno de ascenso y descenso de los pubis. No obstante, el beneficio real en la **[[Sinfisiotomia|sinfisiotomía]]** combina dos elementos: el aumento de la distancia sacropubiana (rápido pero limitado) y el enclavamiento progresivo de la cabeza fetal en el espacio interpubiano (el factor de mayor ganancia). Una separación de **7 cm** entre los pubis aumenta el diámetro AP en más de **30 mm** (10 mm por la separación ósea + 20 mm por el enclavamiento cefálico).
+
+![FIG.664](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.664_Separacion_simetrica_de_los_dos_pubis_despues_de_la_sinfisiotomia_segun_Farabeuf.png)
+> *Separación simétrica de los pubis tras sinfisiotomía (según FARABEUF). El beneficio total suma el aumento de la distancia sacropubiana (crecimiento rápido pero limitado) y el enclavamiento de la cabeza fetal (en gris, de crecimiento tardío pero mayor). Ilustra por qué el beneficio práctico mayor proviene del enclavamiento y no de la separación ósea aislada.*
+
+#### Tres factores de ampliación pélvica durante el embarazo
+
+1. **Mayor extensibilidad de los ligamentos** → permite separación mutua de las piezas óseas
+2. **Acción excéntrica del globo uterino** → las paredes pelvianas, menos sujetas, se alejan del eje de la excavación
+3. **Mayor movilidad sacroilíaca** → permite nutación más extensa del sacro → aumento de los diámetros AP del estrecho inferior

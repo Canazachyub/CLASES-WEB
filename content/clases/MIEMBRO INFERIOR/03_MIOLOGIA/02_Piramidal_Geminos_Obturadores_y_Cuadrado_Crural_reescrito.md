@@ -1,475 +1,213 @@
 ---
-subtema: "Piramidal, Géminos, Obturadores y Cuadrado Crural"
-seccion: "03_MIOLOGIA"
-fuente: "Testut & Latarjet — Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, miologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
 # Piramidal, Géminos, Obturadores y Cuadrado Crural
 
-<!-- meta: tipo=texto | seccion=MIOLOGIA | figura=no -->
+> Grupo de **rotadores externos profundos de la cadera**: piramidal, géminos superior e inferior, obturador interno, obturador externo y cuadrado crural. Todos comparten la acción de rotar el muslo hacia fuera.
 
-# 4. Piramidal de la pelvis
+---
 
-El **[[Piramidal de la Pelvis]]** es un músculo aplanado y triangular.
+## Músculo Piramidal (Piriformis)
 
-Se extiende desde el sacro hasta el trocánter mayor.
+El [[Músculo-Piramidal]] ocupa una posición *intermedia* entre el [[Glúteo-Mediano]] y el [[Gémino-Superior]], cubre la cápsula fibrosa de la [[Articulación-de-la-Cadera]] y está cubierto en toda su extensión por el [[Glúteo-Mayor]]. Su disposición respecto a la escotadura ciática mayor lo convierte en referencia vasculonervosa clave de la región glútea profunda.
 
-## Inserciones
+### Relaciones con la escotadura ciática mayor
 
-El piramidal se inserta en la cara anterior del sacro mediante tres o cuatro fascículos.
+El piramidal divide la [[Escotadura-Ciática-Mayor]] en dos espacios que comunican la pelvis con la nalga:
 
-Estos fascículos se sitúan alrededor de los agujeros sacros anteriores y de los canales que los continúan hacia fuera.
+- **Por encima del piramidal** (espacio suprapiramidal)
+    - [[Nervio-Glúteo-Superior]] y [[Vasos-Glúteos-Superiores]]
+- **Por debajo del piramidal** (espacio infrapiramidal)
+    - [[Nervio-Ciático-Mayor]] y [[Nervio-Ciático-Menor]]
+    - [[Vasos-Isquiáticos]]
+    - [[Vasos-Pudendos-Internos]] y [[Nervio-Pudendo-Interno]]
 
-Corresponden principalmente a las vértebras sacras segunda, tercera y cuarta.
+### Vascularización
 
-Además toma inserciones:
+En cuanto a su vascularización, la **porción intrapélvica** recibe ramos de la [[Arteria-Sacra-Lateral]], la **[[Arteria-Glútea]]** e **[[Arteria-Isquiática]]**; la **porción extrapélvica** es irrigada por arteriolas de la arteria glútea y de la **[[Pudenda-Interna]]** (rama gémina superior de **SALMON**).
 
-- en la cara anterior del [[Ligamento Sacrotuberoso]];
-- en la parte superior de la [[Escotadura Ciática Mayor]].
+### Inervación
 
-Desde el sacro, el músculo se dirige hacia fuera.
+El piramidal está inervado por el *[[Nervio-del-Piramidal]]*, ramo especial del [[Plexo-Sacro]], que penetra por la cara anterior del músculo al salir éste por la escotadura ciática mayor.
 
-Sale de la pelvis por la escotadura ciática mayor y termina por un tendón redondeado en la parte media del borde superior del [[Trocánter Mayor]].
+### Acción
 
-## Relaciones
+Con la pelvis fija, el piramidal imprime al fémur un **movimiento de rotación hacia fuera**. Cuando el fémur está previamente en flexión (posición sentada), su contracción produce **abducción**.
 
-El piramidal presenta una porción intrapélvica y una porción extrapélvica.
+### Variaciones
 
-### Porción intrapélvica
+El piramidal puede fusionarse con el glúteo mediano o el [[Glúteo-Menor]], perder uno o varios fascículos de origen, o presentar fascículos supernumerarios desde el sacro o el cóccix. Cabe destacar que, según **CALORI**, en el 25% de los casos el tronco del ciático lo atraviesa (o bien cada una de sus ramas de forma independiente); véase *[[Ciático-Mayor]]*. **ROSENMÜLLER** afirmó que la bifurcación alta del ciático es más frecuente en pueblos del norte, aseveración que exige verificación empírica.
 
-La porción intrapélvica cubre el sacro por su cara posterior.
+---
 
-Por su cara anterior se relaciona con:
+## Músculos Géminos
 
-- el recto;
-- los vasos hipogástricos;
-- los nervios del [[Plexo Sacro]].
+Los [[Géminos]] son dos músculos pequeños, ligeramente aplanados de delante atrás, de trayecto **transversal** desde el contorno de la [[Escotadura-Ciática-Menor]] hasta la cara interna del [[Trocánter-Mayor]].
 
-### Porción extrapélvica
+### Inserciones
 
-La porción extrapélvica está situada entre el [[Glúteo Mediano]] y el [[Gémino Superior]].
+- **[[Gémino-Superior]]** — cara externa y borde inferior de la [[Espina-Ciática]]
+- **[[Gémino-Inferior]]** — tuberosidad del isquion, algo más inferior
+- Ambos se dirigen horizontalmente hacia fuera, se adosan por sus bordes y forman un **canal transversal de concavidad posterior** por cuyo fondo se desliza el tendón del [[Obturador-Interno]]; finalmente se fusionan con él y alcanzan juntos la **cavidad digital del trocánter mayor**
 
-Cubre la cápsula fibrosa de la articulación coxofemoral.
+> Las relaciones de los géminos con el obturador interno son tan íntimas y constantes que pueden considerarse simples fascículos extrapélvicos de dicho músculo.
 
-Está cubierta por el [[Glúteo Mayor]].
+![FIG.1002](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1002_Musculos_geminos_y_obturadores_vistos_por_detras._1._musculo_obturador_interno._.png)
+> *Vista posterior de los músculos géminos y obturadores: muestra cómo el tendón del obturador interno emerge por la escotadura ciática menor flanqueado por el gémino superior e inferior antes de alcanzar la cavidad digital del trocánter mayor.*
 
-### Relaciones en la escotadura ciática mayor
+### Relaciones
 
-El piramidal divide la escotadura ciática mayor en dos espacios:
+Entre la pelvis y el fémur, ambos géminos descansan sobre la **cápsula articular de la cadera**. Los cubre el glúteo mayor, del que los separan el nervio ciático mayor, el nervio ciático menor y los vasos isquiáticos.
 
-- un espacio suprapiramidal;
-- un espacio infrapiramidal.
+### Vascularización
 
-Por encima del piramidal pasan:
+En cuanto a su vascularización, el **gémino superior** está irrigado por las *dos arterias géminas* (ramas de la pudenda interna, SALMON), con eventual aporte de la arteria glútea o la isquiática; el **gémino inferior** recibe el ramo superior de la **[[Arteria-Circunfleja-Interna]]**.
 
-- el [[Nervio Glúteo Superior]];
-- los vasos glúteos superiores.
+### Inervación
 
-Por debajo del piramidal pasan:
+El **gémino superior** está inervado por un ramo que se desprende del nervio del obturador interno al rodear la espina ciática. El **gémino inferior** recibe un ramo del plexo sacro compartido con el cuadrado crural.
 
-- el [[Nervio Ciático Mayor]];
-- el [[Nervio Ciático Menor]];
-- los vasos isquiáticos;
-- los vasos pudendos internos;
-- el [[Nervio Pudendo Interno]].
+### Acción y Variaciones
 
-Esta disposición establece una comunicación amplia entre la pelvis y la nalga.
+Ambos géminos son, como el obturador interno, **rotatorios del muslo hacia fuera**. No obstante, el gémino superior puede faltar (8% en raza blanca, 6% en negros; ausencia no documentada en japoneses ni chinos). Se han descrito: (1) unión del gémino superior con el piramidal o el glúteo menor; (2) unión del gémino inferior con el cuadrado crural; (3) enrollamiento de ambos géminos alrededor del tendón del obturador, formando un conducto completo.
 
-## Vascularización
+---
 
-La porción intrapélvica recibe ramos de:
+## Músculo Obturador Interno
 
-- la [[Arteria Sacra Lateral]];
-- la [[Arteria Glútea Superior]];
-- la [[Arteria Glútea Inferior]] o isquiática.
+El **[[Obturador-Interno]]** es un músculo aplanado y radiado que cubre la cara **endopélvica** de la [[Membrana-Obturatriz]], extendiéndose hasta la parte superointerna del trocánter mayor. Se sitúa en parte dentro de la pelvis (*porción intrapélvica*) y en parte en la región de la nalga (*porción extrapélvica*).
 
-La porción extrapélvica recibe ramos de:
+### Inserciones
 
-- la arteria glútea superior;
-- la [[Arteria Pudenda Interna]].
+#### Inserción medial (cinco superficies)
 
-## Inervación
+- **Cara interna de la membrana obturatriz**
+- **Cara interna del cuerpo y rama descendente del pubis**
+- **Cara interna del cuerpo y rama ascendente del isquion**
+- **Superficie cuadrilátera** entre el agujero obturador y la espina ciática (bajo la línea innominada)
+- **Cara profunda de la aponeurosis** de cubierta
 
-El piramidal está inervado por el **[[Nervio del Piramidal]]**, ramo especial del plexo sacro.
+#### Inserción lateral (tendinosa)
 
-Este nervio penetra en el músculo por su cara anterior, cuando el músculo sale por la escotadura ciática mayor.
+Los fascículos convergen hacia la [[Escotadura-Ciática-Menor]], donde se acoda en ángulo casi recto — 40° en los fascículos posteriores, 60° en los medios, 90° en los anteriores — y se dirige hacia afuera. El **tendón redondeado** (formado por 5-6 lengüetas divergentes, cada una labrando su propia ranura en la escotadura) se inserta en la parte más elevada de la cavidad digital del trocánter mayor.
 
-## Acción
+![FIG.1003](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1003_Musculo_obturador_interno_y_su_inervacion_en_parte_segun_Hovelacque_._I._bueso_I.png)
+> *Obturador interno e inervación (según HOVELACQUE): ilustra la trayectoria del nervio del obturador interno —rama del plexo sacro— que sale por la escotadura ciática mayor, rodea la espina ciática y vuelve a la pelvis por la escotadura ciática menor, distribuyéndose por la cara interna del músculo.*
 
-Con la pelvis fija, el piramidal rota el muslo hacia fuera.
+### Relaciones
 
-Cuando el fémur está flexionado, como en la posición sentada, conduce el muslo a la abducción.
+#### Porción intrapélvica
 
-## Variedades
+- **Cara anterior** — descansa sobre la membrana obturatriz y el perímetro óseo del agujero obturador
+- **Cara posterior** — cubierta por la aponeurosis del obturador interno (que se une por arriba a la aponeurosis pelviana y presta inserción a fibras del [[Elevador-del-Ano]]); forma la **pared lateral de la fosa isquiorrectal**
 
-El piramidal puede fusionarse con el glúteo mediano o con el glúteo menor.
+#### Zona de reflexión (escotadura ciática menor)
 
-Puede perder fascículos de origen o presentar fascículos supernumerarios originados en el sacro o en el cóccix.
+El orificio osteofibro está delimitado por:
 
-El nervio ciático puede atravesarlo o dividirse en relación con él.
+- **Arriba** — espina ciática y [[Ligamento-Sacrocíático-Menor]]
+- **Adentro-abajo** — [[Ligamento-Sacrocíático-Mayor]]
+- **Afuera** — isquion (actúa como **polea de reflexión**, tapizado de cartílago)
 
-También puede pasar una rama del ciático por encima del músculo.
+En este punto existe la **[[Bolsa-Serosa-del-Obturador-Interno]]**, que facilita el deslizamiento del tendón.
 
-# 5. Géminos
+#### Porción extrapélvica
 
-Los **[[Géminos]]** son dos músculos pequeños, algo aplanados de delante atrás.
+El tendón queda alojado entre los dos géminos, cubre la cápsula fibrosa articular y está cubierto a su vez por la masa del glúteo mayor.
 
-Se dirigen transversalmente desde el contorno de la escotadura ciática menor hasta la cara interna del trocánter mayor.
+![FIG.1004](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1004_.png)
+> *Corte horizontal a través de la cadera que muestra simultáneamente el obturador interno y el obturador externo en relación con la cápsula articular, el trocánter mayor y los músculos vecinos (géminos, piramidal, glúteos).*
 
-Se distinguen:
+### Vascularización e Inervación
 
-- [[Gémino Superior]];
-- [[Gémino Inferior]].
+La porción intrapélvica está irrigada por la **[[Arteria-Obturatriz]]**; la extrapélvica, por la *arteria gémina inferior* (rama de la pudenda interna, SALMON). Por su parte, la inervación corre a cargo del *[[Nervio-del-Obturador-Interno]]*, rama colateral de la parte superior del plexo sacro (tronco lumbosacro + S1): sale por la escotadura ciática mayor, rodea la espina ciática, entra de nuevo por la escotadura ciática menor —discurriendo en el [[Conducto-Anquiglúteo]] bajo la aponeurosis— y se distribuye en la cara interna del músculo por varios ramos divergentes. Este mismo nervio inerva también el gémino superior.
 
-## Inserciones
+### Acción y Variaciones
 
-El gémino superior se inserta en la cara externa y el borde inferior de la [[Espina Ciática]].
+El obturador interno actúa sobre el fémur como si arrancara del isquion (su polea de reflexión): es **rotatorio del muslo hacia fuera**, congénere de los géminos. Las variaciones se limitan al aislamiento o adición de fascículos supernumerarios provenientes del tendón del [[Psoas-Menor]], la tuberosidad isquiática, la aponeurosis pelviana, el borde inferior de la [[Línea-Iliopectínea]], los ligamentos sacrociáticos o la rama ascendente del pubis. **GRUBER** describió la separación en porción pubioisquiática y porción ilíaca.
 
-El gémino inferior se inserta más abajo, en la [[Tuberosidad Isquiática]].
+---
 
-Ambos se dirigen horizontalmente hacia fuera.
+## Músculo Obturador Externo
 
-Se adosan por sus bordes y forman un canal transversal abierto hacia atrás.
+El **[[Obturador-Externo]]** es igualmente un músculo aplanado y radiado, extendido sobre la superficie **exopelviana** de la membrana obturatriz. A diferencia del obturador interno —intrapélvico en su origen— el obturador externo está situado **por completo fuera de la pelvis**.
 
-Por el fondo de este canal se desliza el tendón del [[Obturador Interno]].
+### Inserciones
 
-Finalmente, los géminos se confunden con este tendón y alcanzan con él la cavidad digital del trocánter mayor.
+#### Inserción medial
 
-Por su relación íntima y constante con el obturador interno, pueden considerarse fascículos extrapélvicos de este músculo.
+- **Tirilla subpubiana** (cinta subpubiana)
+- **Cara anterior del cuerpo del pubis**
+- **Cara anterior de la rama descendente del pubis**
+- **Rama ascendente del isquion** — principalmente cara anterior; algunos fascículos en la cara posterior
 
-## Relaciones
+#### Inserción lateral
 
-Los géminos descansan sobre la cápsula de la articulación coxofemoral.
+Las fibras convergen, ascienden oblicuamente por la cara posterior de la articulación de la cadera y terminan por un **tendón redondo** (que imprime su surco en el cuello femoral) en el **fondo de la cavidad digital del trocánter mayor**.
 
-Están cubiertos por el glúteo mayor.
+### Relaciones
 
-Entre ellos y el glúteo mayor pasan:
+#### Dos tercios internos
 
-- el nervio ciático mayor;
-- el nervio ciático menor;
-- los vasos isquiáticos.
+- **Cara posterior** — sobre la membrana obturatriz y la semicircunferencia interna del agujero obturador; capa celuloadiposa interpuesta, más desarrollada posteroinferiormente
+- **Cara anterior** — cubierta sucesivamente por el **[[Pectíneo]]**, el psoasilíaco, los [[Aductor-Mayor]] y [[Aductor-Menor]], y el [[Recto-Interno]]
+- **Borde inferior** — sigue la cara anterior del cuadrado crural
+- **Borde superior** — en relación con el **conducto subpubiano** y los vasos y nervios obturadores
 
-## Vascularización
+#### Tercio externo
 
-El gémino superior recibe las arterias géminas, ramas de la pudenda interna.
+- **Por detrás** — cuadrado crural
+- **Por delante** — cuello del fémur y cápsula fibrosa articular
 
-Puede recibir también ramos de la arteria glútea superior o de la glútea inferior.
+### Vascularización e Inervación
 
-El gémino inferior recibe el ramo superior de la [[Arteria Circunfleja Femoral Interna]].
+Está irrigado por ramos de la arteria obturatriz y de la **[[Circunfleja-Interna]]**. Asimismo, la inervación proviene del **[[Nervio-Obturador]]**, rama del [[Plexo-Lumbar]]; el ramo nace en el conducto subpúbico y se divide en ramas anterior y posterior que alcanzan ambas caras del músculo.
 
-## Inervación
+### Acción y Variaciones
 
-El gémino superior está inervado por un ramo del [[Nervio del Obturador Interno]].
+Como el obturador interno, es **rotatorio del muslo hacia fuera**. **WOOD** describió un fascículo supernumerario procedente del aductor menor; **MECKEL** documentó el aislamiento de un fascículo púbico separado por el nervio obturador.
 
-El gémino inferior recibe un ramo del plexo sacro, común con el [[Cuadrado Crural]].
+---
 
-## Acción
+## Músculo Cuadrado Crural (Quadratus Femoris)
 
-Los dos géminos, como el obturador interno, son **rotadores laterales del muslo**.
+Situado en la parte posterior de la articulación de la cadera, el **[[Cuadrado-Crural]]** es un músculo cuadrilátero formado por fascículos paralelos de trayecto **transversal** del isquion al fémur.
 
-## Variedades
+### Inserciones
 
-Puede faltar uno de los dos géminos.
+- **Medial** — borde externo de la [[Tuberosidad-Isquiática]], ligeramente anterior al [[Semimembranoso]]
+- **Lateral** — extremidad superior del fémur, en una línea casi vertical algo por fuera de la cresta intertrocantérea, continuándose con el borde posterior del trocánter mayor
 
-El gémino superior falta con mayor frecuencia que el inferior.
+### Relaciones
 
-Uno u otro pueden dividirse en dos fascículos.
+- **Por detrás** — glúteo mayor (que lo cubre); el nervio ciático mayor, el nervio ciático menor y los vasos isquiáticos lo cruzan verticalmente
+- **Por delante** — cápsula articular, trocánter menor y tendón del obturador externo
+- **Por arriba** — gémino inferior
+- **Por abajo** — **[[Aductor-Mayor-del-Muslo]]**
 
-El gémino superior puede unirse con el piramidal o con el glúteo menor.
+### Vascularización e Inervación
 
-El gémino inferior puede unirse con el cuadrado crural.
+Superficialmente está irrigado por ramos de la arteria isquiática y de la rama superior de la circunfleja interna; profundamente recibe arteriolas adicionales de la circunfleja interna. La inervación proviene del plexo sacro a través del *[[Nervio-del-Gémino-Inferior-y-Cuadrado-Crural]]*, ramo compartido con el gémino inferior.
 
-Ambos pueden rodear el tendón del obturador interno y formar alrededor de él un conducto completo.
+### Acción y Variaciones
 
-# 6. Obturador interno
+Es **rotatorio del muslo hacia fuera**. Puede faltar (en ese caso los géminos adquieren mayor volumen), dividirse en fascículos distintos, o unirse con el gémino inferior o con el aductor mayor.
 
-El **[[Obturador Interno]]** es un músculo aplanado y radiado.
+![FIG.1006](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1006_Corte_transversal_de_la_region_glutea_siguiendo_un_plano_perpendicular_a_las_fib.png)
+> *Corte transversal de la región glútea perpendicular a las fibras del glúteo mayor: permite ver la disposición en capas de todos los rotadores profundos (piramidal, géminos, obturador) y su relación con el paquete vasculonervioso glúteo superior y el nervio ciático mayor.*
 
-Cubre la cara endopélvica de la membrana obturatriz.
+---
 
-Se extiende desde esa región hasta la parte superointerna del trocánter mayor.
+## Aponeurosis de la Nalga (Aponeurosis Glútea)
 
-Está situado en parte dentro de la pelvis y en parte en la región glútea.
+La **[[Aponeurosis-Glútea]]** es una amplia lámina que cubre las masas musculares de la región. Se desprende del labio externo de la [[Cresta-Ilíaca]] y del borde posterior del [[Tensor-de-la-Fascia-Lata]], y cubre inicialmente el glúteo mediano con espesor considerable. Al alcanzar el borde anterosuperior del glúteo mayor se divide en tres hojas:
 
-## Inserciones
+- **Hoja profunda** — continúa sobre el glúteo mediano, adelgazándose; a nivel del piramidal y músculos siguientes se reduce a una simple capa celular difícilmente aislable
+- **Hoja media** — tapiza la cara profunda del glúteo mayor hasta su borde posteroinferior, o se une a la hoja superficial formando una vaina completa
+- **Hoja superficial** — cubre la cara superficial del glúteo mayor; se inserta en la cresta sacra, el cóccix y el ligamento sacrocíático, y se continúa inferiormente con la aponeurosis femoral
 
-El obturador interno nace:
-
-- en la cara interna de la [[Membrana Obturatriz]];
-- en la cara interna del cuerpo y de la rama descendente del pubis;
-- en la cara interna del cuerpo y de la rama ascendente del isquion;
-- en la superficie cuadrilátera situada bajo la línea innominada, entre el agujero obturador y la espina ciática;
-- en la cara profunda de la aponeurosis que lo cubre.
-
-Desde esta superficie amplia, sus fascículos convergen hacia la escotadura ciática menor.
-
-Allí cambian bruscamente de dirección y se reflejan casi en ángulo recto hacia fuera.
-
-El tendón terminal es fuerte y redondeado.
-
-Nace en la cara profunda del músculo por cinco o seis lengüetas tendinosas divergentes.
-
-Estas lengüetas sobresalen del plano muscular y labran ranuras en la escotadura ciática menor.
-
-El tendón termina en la parte más elevada de la cavidad digital del trocánter mayor.
-
-## Relaciones
-
-El obturador interno presenta una porción intrapélvica y una porción extrapélvica.
-
-### Dentro de la pelvis
-
-Por su cara anterior descansa sobre:
-
-- la membrana obturatriz;
-- el perímetro óseo del agujero obturador.
-
-Su cara posterior está cubierta por una aponeurosis especial.
-
-Esta aponeurosis se continúa por arriba con la aponeurosis pelviana y presta inserción a fibras del [[Elevador del Ano]].
-
-Por abajo contribuye a formar la pared externa de la fosa isquiorrectal.
-
-### Salida de la pelvis
-
-El músculo atraviesa la escotadura ciática menor.
-
-Este orificio osteofibroso está limitado por:
-
-- arriba, la espina ciática y el [[Ligamento Sacroespinoso]];
-- dentro y abajo, el [[Ligamento Sacrotuberoso]];
-- fuera, el isquion.
-
-El isquion actúa como polea de reflexión.
-
-En este punto presenta una capa cartilaginosa y la **[[Bolsa del Obturador Interno]]**, que facilita el deslizamiento del tendón.
-
-### Fuera de la pelvis
-
-El tendón del obturador interno pasa entre los dos géminos.
-
-Cubre la cápsula fibrosa de la articulación coxofemoral y queda cubierto por el glúteo mayor.
-
-## Vascularización
-
-La porción intrapélvica recibe ramas de la [[Arteria Obturatriz]].
-
-La porción extrapélvica recibe ramas de la pudenda interna, especialmente la arteria gémina inferior.
-
-## Inervación
-
-El **[[Nervio del Obturador Interno]]** inerva también el gémino superior.
-
-Es una rama colateral de la parte superior del plexo sacro.
-
-Sale de la pelvis por la escotadura ciática mayor y vuelve a entrar por la escotadura ciática menor.
-
-Luego se distribuye por la cara interna del músculo mediante varios ramos divergentes.
-
-## Acción
-
-El obturador interno actúa sobre el fémur como si tomara origen en el isquion, punto donde se refleja.
-
-Es rotador lateral del muslo.
-
-## Variedades
-
-Sus variedades son poco importantes.
-
-Consisten en:
-
-- aislamiento parcial de fascículos de origen;
-- fascículos supernumerarios procedentes del psoas menor, la tuberosidad isquiática, la aponeurosis pelviana, la línea iliopectínea, los ligamentos sacrociáticos o la rama ascendente del pubis.
-
-Puede separarse en una porción pubioisquiática y una porción ilíaca.
-
-# 7. Obturador externo
-
-El **[[Obturador Externo]]** es un músculo aplanado y radiado.
-
-Se extiende sobre la superficie exopélvica de la membrana obturatriz.
-
-Va desde el perímetro del agujero obturador hasta el trocánter mayor.
-
-## Inserciones
-
-El obturador externo nace:
-
-- en la cinta subpubiana;
-- en la cara anterior del cuerpo del pubis;
-- en la cara anterior de la rama descendente del pubis;
-- en la rama ascendente del isquion, sobre todo por su cara anterior.
-
-Algunos fascículos pueden nacer también en la cara posterior de la rama ascendente del isquion.
-
-Sus fibras convergen hacia fuera y ascienden oblicuamente por detrás de la articulación coxofemoral.
-
-Termina por un tendón redondo en el fondo de la cavidad digital del trocánter mayor.
-
-## Relaciones
-
-El obturador externo está situado por completo fuera de la pelvis.
-
-### Dos tercios internos
-
-Por su cara posterior cubre:
-
-- la membrana obturatriz;
-- la semicircunferencia interna del agujero obturador.
-
-Entre el músculo y la membrana obturatriz se interpone una capa celuloadiposa.
-
-Su cara anterior está cubierta por:
-
-- el [[Pectíneo]];
-- los aductores mayor y menor;
-- el [[Recto Interno]].
-
-El borde inferior sigue la cara anterior del cuadrado crural.
-
-El borde superior se relaciona con el conducto subpubiano y con los vasos y nervios obturadores.
-
-### Tercio externo
-
-Por detrás se relaciona con el cuadrado crural.
-
-Por delante se relaciona con:
-
-- el cuello del fémur;
-- la cápsula fibrosa de la cadera.
-
-## Vascularización
-
-Está irrigado por ramos de:
-
-- la [[Arteria Obturatriz]];
-- la [[Arteria Circunfleja Femoral Interna]].
-
-## Inervación
-
-Está inervado por el [[Nervio Obturador]], rama del plexo lumbar.
-
-El ramo destinado al músculo nace en el conducto subpubiano y se divide en ramas para sus caras superficial y profunda.
-
-## Acción
-
-El obturador externo es rotador lateral del muslo.
-
-## Variedades
-
-Puede recibir fascículos supernumerarios del aductor menor.
-
-También puede presentar aislamiento de un fascículo púbico por el nervio obturador.
-
-# 8. Cuadrado crural
-
-El **[[Cuadrado Crural]]** está situado detrás de la articulación de la cadera.
-
-Es un músculo cuadrilátero formado por fascículos paralelos.
-
-Se dirige transversalmente desde el isquion hasta el fémur.
-
-## Inserciones
-
-Los fascículos nacen en el borde externo de la tuberosidad isquiática, por delante del semimembranoso.
-
-Se dirigen hacia fuera y terminan en la extremidad superior del fémur.
-
-Su inserción femoral no está en la cresta intertrocantérea, sino algo por fuera de ella, sobre una línea casi vertical continua con el borde posterior del trocánter mayor.
-
-## Relaciones
-
-Por detrás se relaciona con:
-
-- el glúteo mayor, que lo cubre;
-- los nervios ciático mayor y ciático menor;
-- los vasos isquiáticos.
-
-Por delante se relaciona con:
-
-- la cápsula articular;
-- el trocánter menor;
-- el tendón del obturador externo.
-
-Por arriba se relaciona con el gémino inferior.
-
-Por abajo se relaciona con el aductor mayor.
-
-## Vascularización
-
-Superficialmente recibe ramos de:
-
-- la arteria glútea inferior o isquiática;
-- la rama superior de la arteria circunfleja femoral interna.
-
-Profundamente recibe arteriolas de la circunfleja femoral interna.
-
-## Inervación
-
-Está inervado por el **[[Nervio del Gémino Inferior y del Cuadrado Crural]]**, ramo del plexo sacro.
-
-## Acción
-
-El cuadrado crural es rotador lateral del muslo.
-
-## Variedades
-
-Puede faltar.
-
-En ese caso, los géminos pueden aumentar de volumen.
-
-También puede dividirse en varios fascículos o unirse con el gémino inferior o con el aductor mayor.
-
-# 9. Aponeurosis de la nalga
-
-La **[[Aponeurosis Glútea]]** cubre las masas musculares de la región glútea.
-
-Nace del labio externo de la cresta ilíaca y del borde posterior del tensor de la fascia lata.
-
-Cubre primero el glúteo mediano, donde alcanza un espesor considerable.
-
-Por delante se desdobla para envolver al [[Tensor de la Fascia Lata]].
-
-Por abajo alcanza el borde anterosuperior del glúteo mayor y se divide en tres hojas:
-
-- profunda;
-- media;
-- superficial.
-
-## Hoja profunda
-
-La hoja profunda continúa cubriendo el glúteo mediano.
-
-Se adelgaza gradualmente.
-
-A nivel del piramidal y de los músculos siguientes se reduce a una capa celular difícil de aislar por disección.
-
-## Hoja media
-
-La hoja media tapiza la cara profunda del glúteo mayor hasta su borde posteroinferior.
-
-Puede unirse con la hoja superficial y formar una vaina completa para el glúteo mayor.
-
-## Hoja superficial
-
-La hoja superficial cubre la cara superficial del glúteo mayor.
-
-En el contorno del músculo se inserta sucesivamente:
-
-- en la cresta sacra;
-- en el cóccix;
-- en los ligamentos sacrociáticos.
-
-Hacia abajo y afuera se continúa con la aponeurosis femoral.
-
-## Comunicaciones del tejido celular profundo
-
-Por delante del glúteo mayor existe una capa celuloadiposa frecuentemente desarrollada.
-
-Esta capa comunica:
-
-- con la pelvis, por la escotadura ciática mayor;
-- con la fosa isquiorrectal, por la escotadura ciática menor;
-- con el tejido celular subaponeurótico del muslo, a lo largo del nervio ciático mayor.
-
-Estas comunicaciones tienen importancia en la propagación de procesos patológicos.
+Por delante del glúteo mayor existe una capa celuloadiposa frecuentemente voluminosa que comunica: (1) con la pelvis, a través de la escotadura ciática mayor; (2) con la [[Fosa-Isquiorrectal]], a través de la escotadura ciática menor; (3) con el tejido subaponeurótico del muslo, a lo largo del nervio ciático mayor. Desde el punto de vista clínico, estas comunicaciones tienen importancia capital en la diseminación de procesos infecciosos (véanse los *Tratados de Anatomía Topográfica*).

@@ -1,50 +1,58 @@
 ---
-subtema: "Región Femoral Posterior — Topografía"
-seccion: "06_TOPOGRAFIA"
-fuente: "Testut & Latarjet — Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, topografia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
 # Región Femoral Posterior — Topografía
 
-La **región femoral posterior** comprende todas las partes blandas situadas detrás del cuerpo del fémur — corresponde al plano de flexión del miembro.
+La **[[Region-Femoral-Posterior]]** comprende todas las partes blandas situadas detrás del cuerpo del fémur, correspondiendo al plano de flexión del miembro.
 
 ## Límites
 
-Los mismos que la región anterior:
-- Por arriba: pliegue glúteo.
-- Por abajo: línea horizontal a 2 traveses de dedo por encima de la base de la rótula.
-- Externo: línea vertical del trocánter mayor al cóndilo externo.
-- Interno: línea vertical del pubis al cóndilo interno.
-- En profundidad: hasta el fémur (línea áspera); por fuera, tabique intermuscular externo; por dentro, borde posterior del aductor mayor.
+- **Superior** — pliegue glúteo
+- **Inferior** — línea horizontal a 2 traveses de dedo por encima de la base de la [[Rotula]]
+- **Externo** — línea vertical del [[Trocanter-Mayor]] al cóndilo externo
+- **Interno** — línea vertical del pubis al cóndilo interno
+- **En profundidad** — hasta el fémur (línea áspera); lateralmente, [[Tabique-Intermuscular-Externo]] e [[Tabique-Intermuscular-Interno]]
 
-## Planos Constitutivos
+---
+
+## Planos constitutivos
 
 ### Piel y tejido celular subcutáneo
 
-- Piel: algo más gruesa que en la región anterior; muy móvil; pelos cortos y escasos.
-- Tejido celular subcutáneo: se continúa por arriba con la capa celular glútea y perineal; por abajo con la del hueco poplíteo. Contiene los vasos y nervios superficiales.
+La piel es algo más gruesa que en la región anterior y muy móvil. El tejido celular subcutáneo se continúa por arriba con la capa celular glútea y perineal, y por abajo con la del [[Hueco-Popliteo]]; contiene los vasos y nervios superficiales.
 
 ### Aponeurosis
 
-La misma fascia lata ya descrita en la región anterior, que envuelve el muslo por completo.
+La [[Fascia-Lata]] envuelve el muslo por completo; es la misma ya descrita en la región femoral anterior.
 
-### Plano Muscular
+### Planos musculares
 
-**Plano superficial**:
-- **[[Semitendinoso]]** (por dentro) y **[[Porción Larga del Bíceps Crural]]** (por fuera): ambos desde la tuberosidad isquiática hacia la cara posterior de la rodilla. Aplanados anteroposterioramente, yuxtapuestos por sus bordes; forman en su cara profunda un canal longitudinal por el que transcurre el nervio ciático mayor.
-- Parte inferior y externa del [[Glúteo Mayor]], que ocupa el ángulo superoexterno de la región (inserción en la rama de bifurcación externa de la línea áspera y en la aponeurosis femoral).
+#### Plano superficial
 
-**Plano profundo**:
-- **[[Semimembranoso]]**: por dentro; músculo ancho y carnoso inferiormente, membranoso superiormente; desde la tuberosidad isquiática hacia la cara posterior de la rodilla, bajo el semitendinoso.
-- **[[Porción Corta del Bíceps Crural]]**: por fuera; nace del tabique intermuscular externo y de la cara posterior del fémur (línea áspera); se dirige oblicuamente abajo y afuera, uniéndose al tendón de la porción larga en la cabeza del peroné.
+- **[[Semitendinoso]]** — por dentro; desde la [[Tuberosidad-Isquiatica]] hacia la cara posterior de la rodilla
+- **[[Biceps-Femoral]]** (porción larga) — por fuera; mismo origen; ambos músculos, aplanados y yuxtapuestos por sus bordes, forman en su cara profunda el **canal longitudinal** por donde transcurre el nervio ciático mayor
+- **[[Gluteo-Mayor]]** — ocupa el ángulo superoexterno de la región con su inserción en la rama de bifurcación externa de la [[Linea-Aspera]] y en la [[Aponeurosis-Femoral]]
 
-Los músculos posteriores del muslo no tienen inserción en el cuerpo del fémur → se retraen considerablemente al ser seccionados en la amputación.
+![FIG.696](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/06_TOPOGRAFIA/FIG.696_Region_femoral_posterior_plano_muscular_superficial.png)
+> *Plano muscular superficial de la región femoral posterior: semitendinoso (interno) y porción larga del bíceps (externo) yuxtapuestos, con el nervio femorocutáneo posterior (ciático menor) corriendo bajo la aponeurosis.*
 
-Una capa celuloliposa envuelve estos músculos, más gruesa en la línea media (canal del nervio ciático); comunica por arriba con la región glútea, por abajo con el hueco poplíteo, y por los orificios de las perforantes con la región femoral anterior.
+#### Plano profundo
 
-### Plano Esquelético
+- **[[Semimembranoso]]** — por dentro; ancho y carnoso en su porción inferior, membranoso superiormente; situado bajo el semitendinoso
+- **[[Biceps-Femoral]]** (porción corta) — por fuera; nace del tabique intermuscular externo y de la cara posterior del fémur (línea áspera); se dirige oblicuamente abajo y afuera para unirse al tendón de la porción larga en la [[Cabeza-Del-Perone]]
 
-La línea áspera — cresta posterior del fémur, rugosa y resistente, muy estrecha. Por abajo se bifurca en dos ramas hacia los cóndilos. Por arriba se divide en tres ramas: externa (hacia la línea rugosa del trocánter mayor), media (cresta pectínea) e interna (para las inserciones de los aductores).
+![FIG.697](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/06_TOPOGRAFIA/FIG.697_Region_semoral_posterior_plano_muscular_prosundo.png)
+> *Plano muscular profundo de la región femoral posterior: semimembranoso (interno) y porción corta del bíceps (externo), junto con el nervio ciático mayor ocupando el canal entre ambos planos.*
+
+Cabe destacar que los músculos posteriores del muslo carecen de inserción en el cuerpo del fémur, por lo que se retraen considerablemente al ser seccionados en una amputación. Una capa celuloliposa los envuelve, más gruesa en la línea media (canal del nervio ciático); comunica por arriba con la región glútea, por abajo con el hueco poplíteo, y lateralmente — a través de los orificios de las arterias perforantes — con la región femoral anterior.
+
+### Plano esquelético
+
+El plano profundo lo constituye la **[[Linea-Aspera]]**, cresta posterior del fémur, rugosa y estrecha. Por abajo se bifurca hacia los cóndilos; por arriba se trifurca en: rama externa (línea rugosa del trocánter mayor), rama media (cresta pectínea) y rama interna (inserciones de los aductores).
 
 ---
 
@@ -52,33 +60,59 @@ La línea áspera — cresta posterior del fémur, rugosa y resistente, muy estr
 
 ### Arterias
 
-- **[[Arteria Isquiática]]** (rama descendente): se distribuye en la parte superior; uno de sus ramos acompaña al nervio ciático mayor hasta cerca del hueco poplíteo.
-- **[[Arteria Femoral Profunda]]**: al llegar a la región posterior (tras perforar el aductor mayor), se distribuye en la parte superior.
-- **[[Arterias Perforantes]]** (3, ramas de la femoral profunda): perforan de adelante atrás las inserciones del aductor mayor. Se anastomosan entre sí y también: por arriba con la isquiática y las circunflejas; por abajo con la femoral profunda terminal y la poplítea. Este sistema anastomótico vertical es la vía de restablecimiento de la circulación tras la ligadura de la arteria femoral.
+- **[[Arteria-Isquiatica]]** — rama descendente; se distribuye en la parte superior; uno de sus ramos acompaña al nervio ciático mayor hasta el hueco poplíteo
+- **[[Arteria-Femoral-Profunda]]** — tras perforar el aductor mayor, termina distribuyéndose en la parte superior de la región
+- **[[Arterias-Perforantes]]** (3 ramas de la femoral profunda) — perforan de adelante atrás las inserciones del [[Aductor-Mayor]]; se anastomosan entre sí y con la isquiática, las circunflejas, la femoral profunda terminal y la poplítea → forman el sistema anastomótico vertical que restablece la circulación tras ligadura de la arteria femoral
 
 ### Venas
 
-- Superficiales: se dirigen hacia arriba y adentro siguiendo la safena interna. Un vaso anastomótico casi constante nace a mitad del muslo, sube a la cara anterointerna y se abre en la safena interna (anastomosis entre las dos safenas).
-- Profundas: satélites de las arterias, dos por cada una.
+Las venas **superficiales** se dirigen hacia arriba y adentro, en torno a la [[Safena-Interna]]. Asimismo, existe un vaso anastomótico casi constante que nace a mitad del muslo y conecta ambas safenas (anastomosis entre la safena interna y la externa). Las venas **profundas** son satélites de las arterias, a razón de dos por cada una.
 
 ### Linfáticos
 
-- Superficiales: siguen el trayecto de la safena interna → ganglios superficiales de la ingle.
-- Profundos: siguen los vasos isquiáticos y glúteos → ganglios pélvicos.
+- **Superficiales** — siguen la safena interna → [[Ganglios-Inguinales-Superficiales]]
+- **Profundos** — siguen los vasos isquiáticos y glúteos → ganglios pélvicos
 
 ### Nervios superficiales
 
-- **[[Nervio Femorocutáneo]]**: parte más externa.
-- **[[Nervio Obturador]]**: parte interna.
-- **[[Nervio Ciático Menor]]**: parte media; el más importante — desciende verticalmente siguiendo el eje del miembro, inmediatamente bajo la aponeurosis, sobre los músculos del primer plano; emite ramos cutáneos hacia dentro y hacia fuera que perforan la aponeurosis.
+Los nervios subcutáneos de la región proceden de tres fuentes:
 
-### Nervio Ciático Mayor (profundo)
+- **[[Nervio-Femorocutaneo-Lateral]]** — parte **externa** de la región
+- **[[Nervio-Obturador]]** — parte **interna**
+- **[[Nervio-Ciatico-Menor]]** (nervio femorocutáneo posterior) — parte **media**; el más importante de los tres
 
-El [[Nervio Ciático Mayor]], tras abandonar el canal isquiotrocantéreo (donde lo cubrió el glúteo mayor), desciende verticalmente a lo largo de la línea áspera. Dirección topográfica: desde 1 través de dedo por fuera del borde externo de la tuberosidad isquiática hasta el punto medio del pliegue de flexión de la rodilla (MONET y YANVERTIS).
+El [[Nervio-Ciatico-Menor]] desciende verticalmente siguiendo la línea axil del miembro, inmediatamente bajo la aponeurosis femoral, descansando sobre los músculos del primer plano. En su trayecto emite ramos colaterales hacia dentro y hacia fuera que perforan casi de inmediato la aponeurosis para distribuirse en la piel de la región.
 
-- Por delante: en relación con los fascículos de origen del aductor mayor y la porción corta del bíceps.
-- Por detrás: cubierto primero por la porción larga del bíceps; luego transcurre en el canal formado por la porción larga del bíceps (por fuera) y el semitendinoso-semimembranoso (por dentro). En este punto es fácilmente accesible (incisión en la cara posterior del muslo en la línea media, cortar la aponeurosis entre bíceps y semitendinoso).
+### Nervio ciático mayor (plano profundo)
 
-Ramas colaterales en el muslo: ramos para la porción larga del bíceps, la porción corta del bíceps, el semitendinoso, el semimembranoso y el aductor mayor (porción no insertada, hacia el poplíteo).
+El **[[Nervio-Ciatico-Mayor]]**, tras abandonar la [[Canal-Isquiotrocanterea]] donde había sido cubierto por el glúteo mayor, desciende verticalmente a lo largo de la línea áspera. Su proyección topográfica sigue la línea que une un punto situado a un través de dedo por fuera del borde externo de la tuberosidad isquiática con el punto medio del pliegue de flexión de la rodilla (MONET y YANVERTIS).
 
-Al llegar a la parte inferior del muslo se divide en sus dos ramas terminales: **[[Ciático Poplíteo Interno]]** y **[[Ciático Poplíteo Externo]]** — punto de entrada a la región poplítea.
+#### Relaciones del ciático mayor en su trayecto
+
+- **Por delante** — fascículos de origen del aductor mayor y porción corta del bíceps
+- **Por detrás** — cubierto inicialmente por la porción larga del bíceps; en el sector medio discurre en el canal longitudinal formado por:
+    - la porción larga del **[[Biceps-Femoral]]** por fuera
+    - el **[[Semitendinoso]]** y el **[[Semimembranoso]]** por dentro
+
+![FIG.698](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/06_TOPOGRAFIA/FIG.698_Corte_transversal_del_muslo_derecho_pasando_por_la_parte_media_cadaver_congelado.png)
+> *Corte transversal del muslo derecho a nivel medio (cadáver congelado, segmento inferior). Muestra el nervio ciático mayor (13) en el canal entre el bíceps (10) y el complejo semitendinoso-semimembranoso (9, 8), las ramas perforantes de la arteria femoral profunda (12), y la vía de acceso quirúrgica (17) por el borde externo.*
+
+#### Vía de acceso quirúrgica al ciático mayor
+
+En el sector medio del muslo el nervio es fácilmente accesible. Se inciden la piel y el tejido celular subcutáneo mediante una incisión longitudinal en la cara posterior del muslo, se secciona la aponeurosis femoral entre el bíceps y el semitendinoso y se penetra en el intersticio entre ambos músculos.
+
+#### Ramos colaterales en el muslo
+
+- **Para el [[Biceps-Femoral]]** — uno o varios ramos: uno para la porción larga y otro para la porción corta
+- **Para el [[Semitendinoso]]** — un ramo
+- **Para el [[Semimembranoso]]** — un ramo
+- **Para el [[Aductor-Mayor]]** — un ramo para la porción que mira al hueco poplíteo (porción no insertada)
+
+#### Divisiones terminales
+
+Al alcanzar la parte inferior de la región, el ciático mayor se divide en sus dos ramas terminales:
+
+- **[[Ciatico-Popliteo-Interno]]** (nervio tibial)
+- **[[Ciatico-Popliteo-Externo]]** (nervio peroneo común)
+
+Desde este punto se penetra en la región subyacente: la **[[Region-Del-Hueco-Popliteo]]**.

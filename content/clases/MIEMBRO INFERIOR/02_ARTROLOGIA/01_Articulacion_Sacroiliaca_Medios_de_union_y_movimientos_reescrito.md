@@ -1,357 +1,170 @@
 ---
-subtema: "Articulación Sacroilíaca - Medios de unión y movimientos"
-seccion: "02_ARTROLOGIA"
-fuente: "Testut & Latarjet — Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, artrologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
-# Articulación Sacroilíaca - Medios de unión y movimientos
+# Articulación Sacroilíaca — Medios de unión y movimientos
 
-#### A. Articulación sacroilíaca
+## Clasificación y generalidades
 
-- La **[[Articulación sacroilíaca]]** se considera habitualmente una **[[Anfiartrosis]]** o **[[Sínfisis]]** por su escasa movilidad y por el fibrocartílago interpuesto entre sus superficies articulares.
-- También puede incluirse entre las **[[Diartrosis]]**, porque presenta cavidad central y una sinovial que reviste sus ligamentos.
-- Por esta doble condición, puede considerarse una **[[Diartroanfiartrosis]]**.
+La [[Articulacion-Sacroiliaca|articulación sacroilíaca]] ocupa una posición intermedia entre las **anfiartrosis** y las **diartrosis**, por lo que se la denomina *[[Diartroanfiartrosis]]*. Posee escasa movilidad y una capa de [[Fibrocartilago|fibrocartílago]] interpuesto entre las superficies articulares (criterio de anfiartrosis), pero también presenta una cavidad articular central y una [[Sinovial|sinovial]] que tapiza sus ligamentos (criterio de diartrosis).
 
-#### 1. Superficies articulares
+---
 
-- Las superficies articulares corresponden al **[[Sacro]]** y al **[[Hueso coxal]]**.
-- Por parte del sacro:
-  - Presenta la **[[Carilla auricular del sacro]]**.
-  - Su forma se ha comparado con un cuadrante, un cartabón o un arco de concavidad dirigida hacia atrás y arriba.
-  - Corresponde a las dos primeras piezas sacras y a la parte superior de la tercera.
-- Por parte del hueso coxal:
-  - Presenta la **[[Carilla auricular del hueso coxal]]**.
-  - Ocupa la porción más posterior de la cara interna del coxal.
-  - Corresponde exactamente, por forma y dimensiones, a la carilla auricular del sacro.
-- Las carillas auriculares presentan variaciones individuales amplias.
-  - Dimensiones medias: 55 mm de longitud por 26 mm de anchura.
-  - En el feto y en el niño son casi planas.
-  - En el adulto se cubren de rugosidades irregulares, a menudo muy marcadas.
-- En el adulto:
-  - La carilla auricular del coxal es convexa desde su borde pélvico hasta su borde dorsal.
-  - La carilla auricular del sacro es cóncava en el mismo sentido.
-  - Ambas superficies encajan regularmente.
-- La superficie de contacto sacroilíaca adopta la forma de un arco cóncavo hacia arriba y atrás:
-  - Forma un hueco por parte del sacro.
-  - Forma un relieve por parte del hueso coxal.
-- En la mayoría de los coxales, la porción más declive de la carilla auricular, correspondiente a la **[[Línea innominada]]** o situada algo por debajo de ella, es cóncava.
-  - Su borde inferior se proyecta hacia dentro.
-  - Por encima de este borde se forma una pequeña carilla horizontal.
-  - Esta carilla sirve de punto de apoyo a la porción correspondiente del sacro.
-  - La disposición tiene importancia en el mecanismo de las articulaciones pélvicas durante la estación vertical.
-- La **[[Interlínea sacroilíaca]]**, vista por la cara anterior o endopélvica, tiene forma de S itálica.
-  - En su mitad superior, por encima de la línea innominada, es cóncava hacia dentro; el sacro avanza hacia el coxal.
-  - En su mitad inferior, por debajo de la línea innominada, es cóncava hacia fuera; el coxal avanza hacia el sacro.
-  - La curva inferior puede ser poco marcada y quedar representada por una línea recta.
-- Las superficies de contacto entre sacro y coxal no son simples.
-  - Ambos huesos se penetran en diversos puntos.
-  - Se yuxtaponen y engranan recíprocamente.
+## 1. Superficies articulares
 
-#### Revestimiento fibrocartilaginoso
+### Carillas auriculares
 
-- En estado fresco, las superficies auriculares del sacro y del coxal están cubiertas por una lámina de fibrocartílago.
-- En cortes de cadáver congelado se distinguen claramente dos capas:
-  - una capa cartilaginosa;
-  - una capa fibrocartilaginosa.
-- La capa fibrocartilaginosa es mucho más gruesa en el sacro que en el hueso coxal.
-  - En el sacro, ambas capas reunidas miden de 1 a 1,5 mm.
-  - En el coxal, miden solo de 0,4 a 0,5 mm.
-- El revestimiento cartilaginoso y fibrocartilaginoso modifica poco la configuración general de las carillas.
-  - No regulariza la superficie.
-  - La irregularidad es incluso más marcada en el cadáver que en el hueso seco.
-- SAPPEY describe prolongaciones vellosas irregulares, desiguales en volumen y distribución.
-  - Por su poca consistencia, BICHAT y BLANDIN las confundieron con sinovia concreta.
-  - Sumergidas en agua, flotan como franjas sinoviales.
-- Los cartílagos del sacro y del coxal muestran aspecto diferente.
-  - El del sacro es casi liso.
-  - El del hueso ilíaco es granuloso, formado por pequeños glóbulos semitransparentes y yuxtapuestos.
-- Histológicamente, estas láminas no se diferencian de los cartílagos articulares.
+- **[[Carilla-Auricular-Del-Sacro|Carilla auricular del sacro]]** — corresponde a las dos primeras piezas sacras y la parte superior de la tercera; forma comparada a un cuadrante o arco con concavidad posterior y superior; es *cóncava* en sentido anteroposterior (forma un canal o semicilindro hueco).
+- **[[Carilla-Auricular-Del-Coxal|Carilla auricular del hueso coxal]]** — ocupa la parte más posterior de la cara interna del hueso ilíaco; es *convexa* en el mismo sentido (forma un rodete o semicilindro macizo).
+- **Dimensiones medias:** 55 mm de longitud × 26 mm de anchura; casi planas en el feto y el niño, muy rugosas en el adulto.
 
-#### Cuña sacra
+Las dos superficies se yuxtaponen y engranan recíprocamente, de modo que la superficie de contacto reviste la forma de un arco cóncavo hacia arriba y atrás, con **hueco** por el lado del sacro y **relieve** por el del coxal.
 
-- En la estación de pie, el peso del tronco descansa sobre la base del sacro.
-- El sacro transmite ese peso a los miembros inferiores por medio de los huesos coxales.
-- Para esta función, el sacro debe estar firmemente unido a la pelvis.
-  - Favorecen esta unión el engranaje sacroilíaco.
-  - También la favorecen los ligamentos robustos.
-  - La movilidad articular es muy escasa.
-- El sacro se hunde entre los dos huesos coxales como una cuña.
-- Esta disposición se analiza en dos sentidos:
-  - sentido longitudinal del hueso;
-  - sentido anteroposterior o dorsopélvico.
+![FIG.651](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.651_Corte_de_la_articulacion_sacroiliaca_siguiendo_un_plano_que_pasa_por_la_linea_in.png)
+> *Corte por la línea innominada: muestra cómo el borde inferior de la carilla coxal forma un punto de apoyo para el sacro, elemento clave de la estabilidad en estación vertical.*
 
-#### a) Cuña en sentido longitudinal
+### Interlínea articular
 
-- En sentido longitudinal, la disposición en cuña es evidente.
-- La distancia entre las dos carillas auriculares es menor en la extremidad inferior que en la superior.
-- En diez sacros examinados:
-  - distancia superior media: 116,5 mm;
-  - distancia inferior media: 93,3 mm;
-  - diferencia: 23,2 mm a favor de la distancia superior.
-- Las dos carillas auriculares del sacro son convergentes.
-- En este sentido, el sacro representa una verdadera cuña.
+La [[Interlinea-Sacroiliaca|interlínea sacroilíaca]], vista por su cara anterior (endopelviana), tiene forma de **S itálica**:
+- **Mitad superior** (sobre la línea innominada): cóncava hacia dentro; el sacro avanza hacia el coxal.
+- **Mitad inferior** (bajo la [[Linea-Innominada|línea innominada]]): cóncava hacia fuera; el coxal avanza hacia el sacro (a veces reducida a una línea recta).
 
-#### b) Cuña en sentido dorsopélvico
+### Revestimiento fibrocartilaginoso
 
-- Algunos autores sostuvieron que el sacro sería más ancho por la cara pelviana que por la dorsal.
-  - Según esa interpretación, sería una cuña invertida, de base pelviana.
-  - Toda presión de arriba abajo sobre la cara dorsal tendería a proyectarlo hacia la pelvis.
-  - En ese caso, los ligamentos de la tuberosidad ilíaca funcionarían como ligamentos suspensorios.
-- Testut rechaza esta interpretación.
-- Los cortes verticotransversales de la pelvis, incluidos los de LESSHAFT, ALLEN THOMPSON y los propios, muestran que las carillas auriculares del sacro están más próximas por la cara pelviana que por la dorsal.
-- Las mediciones directas en sacros aislados confirman esta disposición.
+En estado fresco, ambas carillas están cubiertas por láminas de fibrocartílago que se distinguen claramente en cortes de cadáver congelado:
+- **En el sacro:** capa más gruesa (hasta 1–1,5 mm); superficie casi lisa.
+- **En el coxal:** capa más delgada (0,4–0,5 mm); superficie granulosa, con prolongaciones vellosas irregulares (BICHAT y BLANDIN las confundieron con sinovia concreta; SAPPEY precisó su naturaleza cartilaginosa).
 
-| Medición | Cara dorsal | Cara mediana | Diferencia a favor de la cara dorsal |
+Histológicamente, estas láminas no se diferencian de los cartílagos articulares ordinarios.
+
+![FIG.653](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.653_Corte_transversal_de_la_articulacion_sacroiliaca_que_pasa_por_el_primer_agujero_.png)
+> *Corte transversal a nivel del primer agujero sacro (cadáver congelado): distingue los dos planos cartilaginosos, el ligamento sacroilíaco anterior (cara pelviana) y los dos planos del ligamento sacroilíaco posterior — superficial e interóseo.*
+
+---
+
+## 2. El sacro como cuña
+
+En estación de pie, el peso del tronco descansa sobre la base del [[Sacro|sacro]], el cual lo transmite a los miembros inferiores a través de los coxales. Para ello el sacro se hunde entre ambos coxales a manera de cuña, actuando como **clave de bóveda**, en dos planos:
+
+### En sentido longitudinal (craneocaudal)
+
+Las dos carillas auriculares del sacro son convergentes hacia abajo: la distancia interauricular es ~116,5 mm en el extremo superior y solo ~93,3 mm en el inferior (diferencia de 23,2 mm). El sacro es, pues, una **cuña de base superior**.
+
+### En sentido dorsopelviano
+
+Las medidas de TESTUT y BERT en 10 sacros demuestran que el borde dorsal de la carilla auricular sobresale del borde pelviano, especialmente en el tercio medio, confirmando la cuña con base dorsal:
+
+| Nivel de la carilla | Cara dorsal | Cara pelviana | Diferencia (dorsal mayor) |
 |---|---:|---:|---:|
-| Distancia interauricular en el tercio superior de la carilla | 108,7 mm | 108,2 mm | 0,5 mm |
-| Distancia interauricular en el tercio medio de la carilla | 100,4 mm | 95,1 mm | 5,3 mm |
-| Distancia interauricular en el tercio inferior de la carilla | 92,8 mm | 91,8 mm | 0,8 mm |
+| Tercio superior | 108,7 mm | 108,2 mm | 0,5 mm |
+| Tercio medio | 100,4 mm | 95,1 mm | 5,3 mm |
+| Tercio inferior | 92,8 mm | 91,8 mm | 0,8 mm |
 
-- El borde dorsal de la carilla auricular sobresale, en la mayoría de los casos, respecto del borde pelviano.
-- Esta disposición es más marcada en el tercio medio de la carilla.
-- También en el plano dorsopélvico el sacro representa una cuña de base dorsal.
-- El sacro penetra entre los dos coxales como una verdadera cuña.
-- Resiste las presiones superiores como la **[[Clave de una bóveda]]**.
+Asimismo, los cortes congelados de LESSHAFT, ALLEN THOMPSON y TESTUT confirman que las carillas auriculares del sacro están más próximas por la cara pelviana que por la dorsal. La opinión contraria (cuña invertida de base pelviana, que exigiría ligamentos suspensorios para sostener el sacro) es considerada errónea por los autores.
 
-#### 2. Medios de unión
+---
 
-- Las piezas esqueléticas de la articulación sacroilíaca se mantienen unidas por una **[[Cápsula fibrosa]]**.
-- La cápsula:
-  - forma un manguito corto;
-  - se inserta en el contorno de la carilla auricular del coxal;
-  - se inserta también en el contorno de la carilla auricular del sacro.
-- La cápsula se refuerza por fascículos fibrosos anteriores y posteriores.
-- Desde el punto de vista descriptivo se distinguen:
-  - **[[Ligamento sacroilíaco anterior]]**;
-  - **[[Ligamento sacroilíaco posterior]]**;
-  - **[[Ligamento iliolumbar]]**.
-- Los dos primeros son ligamentos intrínsecos.
-- El ligamento iliolumbar es una formación extrínseca extendida del ilion a la columna lumbar inferior.
+## 3. Medios de unión
 
-#### A. Ligamento sacroilíaco anterior
+La articulación sacroilíaca cuenta con una **[[Capsula-Fibrosa|cápsula fibrosa]]** en forma de manguito muy corto que se inserta en los contornos de ambas carillas auriculares. Esta cápsula está reforzada por fascículos fibrosos anteriores y posteriores que configuran tres ligamentos.
 
-- El **[[Ligamento sacroilíaco anterior]]** es ancho y delgado.
-- Está formado por fascículos radiados que van del sacro al hueso coxal.
-- Sus fascículos disminuyen de importancia de arriba abajo.
-- Inserción medial:
-  - base del sacro;
-  - cara anterior del sacro;
-  - región lateral a los dos primeros agujeros sacros anteriores.
-- Trayecto:
-  - algunos fascículos son transversales;
-  - otros son oblicuos.
-- Inserción lateral:
-  - partes próximas del hueso coxal;
-  - fosa ilíaca interna;
-  - parte posterior de la línea innominada;
-  - región ósea situada por encima de la escotadura ciática mayor.
-- Es un ligamento débil.
-  - En algunos puntos se reduce casi al periostio que pasa de un hueso al otro.
-  - Puede desprenderse, distenderse o desgarrarse cuando se separa el coxal del sacro después de la sinfisiotomía.
+### A. Ligamento sacroilíaco anterior (intrínseco)
 
-#### B. Ligamento sacroilíaco posterior
+El **[[Ligamento-Sacroiliaco-Anterior|ligamento sacroilíaco anterior]]** es ancho pero muy delgado; en ciertos puntos equivale al periostio que pasa de un hueso al otro, lo que explica su escasa resistencia.
 
-- El **[[Ligamento sacroilíaco posterior]]** comprende numerosos fascículos de direcciones diversas.
-- Todos pasan del hueso ilíaco al sacro.
-- Los fascículos iliosacros forman una masa continua.
-- La división en planos responde a la descripción anatómica.
-- Se distinguen:
-  - plano superficial;
-  - plano profundo.
+- **Inserciones mediales:** base y cara anterior del sacro, por fuera de los dos primeros agujeros sacros.
+- **Trayecto:** fascículos radiados, unos transversales y otros oblicuos.
+- **Inserciones laterales:** fosa ilíaca interna, parte posterior de la línea innominada y región ósea sobre la escotadura ciática mayor.
+- **Clínica:** puede desprenderse, distenderse o desgarrarse con facilidad en la [[Sinfisiotomia|sinfisiotomía]] al separar el coxal del sacro.
 
-#### a) Plano superficial
+![FIG.654](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.654_Articulaciones_de_la_pelvis_vistas_por_delante.png)
+> *Vista anterior de las articulaciones de la pelvis: identifica el ligamento sacroilíaco anterior (7), el ligamento iliolumbar (6/6') y los ligamentos sacrociáticos mayor (8) y menor (9); ofrece el contexto topográfico completo de los medios de unión anteriores.*
 
-- El plano superficial está situado debajo de los músculos espinales.
-- Está formado por fascículos de fuerza y longitud desiguales.
-  - Algunos son transversales.
-  - Otros son oblicuos.
-  - Otros son casi verticales.
-- Inserción ilíaca:
-  - parte posterior de la cresta ilíaca;
-  - espinas ilíacas posteriores.
-- Inserción sacra:
-  - tubérculos situados por fuera de los agujeros sacros posteriores;
-  - zonas próximas a dichos tubérculos.
+### B. Ligamento sacroilíaco posterior (intrínseco)
 
-#### Tubérculos conjugados
+El **[[Ligamento-Sacroiliaco-Posterior|ligamento sacroilíaco posterior]]** cubre la cara dorsal de la articulación y comprende una masa continua de fascículos iliosacros dividida, para su descripción, en dos planos.
 
-- Los tubérculos laterales del sacro representan morfológicamente las apófisis transversas de las vértebras sacras.
-- Cada apófisis transversa se divide en dos semitransversas:
-  - una ascendente;
-  - una descendente.
-- La semitransversa ascendente se une con la semitransversa descendente de la vértebra situada por encima.
-- De esta unión resulta cada **[[Tubérculo conjugado]]**.
-- Datos topográficos importantes:
-  - la parte ascendente de la primera transversa, o **[[Apófisis transversa del sacro]]**, está en la base del sacro, por encima de la extremidad superior de la carilla auricular;
-  - el **[[Primer tubérculo conjugado]]** está lateral al primer agujero sacro posterior y corresponde a la concavidad de la carilla auricular;
-  - el **[[Segundo tubérculo conjugado]]** está lateral al segundo agujero sacro y enfrente de la extremidad inferior de la carilla auricular;
-  - el **[[Tercer tubérculo conjugado]]** corresponde al tercer agujero y queda bastante por debajo de la carilla auricular.
+#### b.1 Plano superficial (iliotransverso)
 
-#### Fascículos del plano superficial
+Situado bajo los músculos espinales, está formado por fascículos de fuerza y longitud desiguales. Sus inserciones ilíacas son la cresta ilíaca y las espinas ilíacas posteriores; sus inserciones sacras son los **tubérculos conjugados**.
 
-- FARABEUF distingue cuatro fascículos superpuestos verticalmente.
-- Primer fascículo:
-  - va de la cresta ilíaca a la apófisis transversa del sacro;
-  - está situado bajo el ligamento iliolumbar;
-  - continúa dicho ligamento.
-- Segundo fascículo:
-  - desciende desde el vértice y contorno de la pirámide ilíaca hasta el primer tubérculo conjugado;
-  - por la dirección variada de sus fibras recibe el nombre de **[[Ligamento vago]]**;
-  - FARABEUF lo denomina también **[[Ligamento axil]]**, porque lo atraviesa el eje ficticio de los movimientos de nutación.
-- Tercer fascículo:
-  - se llama a veces **[[Ligamento de Zaglas]]**;
-  - es grueso y corto;
-  - va de la espina ilíaca posterosuperior al segundo tubérculo conjugado.
-- Cuarto fascículo:
-  - es una cinta vertical;
-  - se inserta arriba en la espina ilíaca posterosuperior y en la escotadura subyacente;
-  - se inserta abajo en el tercer tubérculo conjugado, y a menudo también en el cuarto;
-  - se denomina **[[Ligamento sacroespinoso de Bichat]]**;
-  - mide, en promedio, 4 a 5 cm de longitud por 8 a 10 mm de anchura;
-  - medialmente se continúa con la aponeurosis de los músculos espinales;
-  - lateralmente se continúa con fascículos del ligamento sacroilíaco mayor.
-- Los fascículos superficiales del ligamento sacroilíaco posterior son fascículos iliotransversos.
+> Nota sobre los **[[Tuberculoconjugado|tubérculos conjugados]]**: cada uno resulta de la unión de dos semitransversas sacras contiguas (semitransversa ascendente + descendente de la vértebra suprayacente), denominación de FARABEUF y PINARD. El **primer tubérculo conjugado** corresponde a la concavidad de la carilla auricular; el **segundo**, a su extremo inferior; el **tercero** queda bastante por debajo de ella.
 
-#### b) Plano profundo
+FARABEUF distingue cuatro fascículos superpuestos:
 
-- El plano profundo se sitúa por delante y debajo del plano superficial.
-- Está formado por fascículos fibrosos cortos y resistentes.
-- Llena la excavación profunda situada detrás de la articulación.
-- Inserción lateral:
-  - toda la extensión de la tuberosidad ilíaca.
-- Inserción medial:
-  - parte correspondiente del sacro;
-  - fosa rugosa situada por fuera y por delante del primer tubérculo conjugado.
-- El conjunto de estos fascículos fue llamado **[[Ligamento interóseo]]**.
-- Testut considera inadecuada esta denominación:
-  - el ligamento está fuera de la articulación;
-  - el término interóseo sugiere un fibrocartílago interarticular, como en las articulaciones vertebrales, lo cual no ocurre aquí.
-- Los fascículos del ligamento sacroilíaco posterior se superponen y entrecruzan en casi todos los sentidos.
-- Entre ellos quedan intersticios ocupados por pelotones adiposos, arteriolas y venas voluminosas.
+- **Fascículo a (superior):** cresta ilíaca → apófisis transversa del sacro; continuación caudal del ligamento iliolumbar.
+- **Fascículo b ([[Ligamento-Vago|ligamento vago]] o **[[Ligamento-Axil|ligamento axil]]** de FARABEUF):** pirámide ilíaca → primer tubérculo conjugado; fibras de dirección muy variada. Lo atraviesa el **eje transversal ficticio** de los movimientos de nutación, de ahí su epónimo de axil.
+- **Fascículo c ([[Ligamento-De-Zaglas|ligamento de Zaglas]]):** espina ilíaca posterosuperior → segundo tubérculo conjugado; grueso y corto.
+- **Fascículo d ([[Ligamento-Sacroespinoso-De-Bichat|ligamento sacroespinoso de Bichat]]):** espina ilíaca posterosuperior (y escotadura subyacente) → tercer y cuarto tubérculos conjugados; cinta vertical de ~4–5 cm de longitud × 8–10 mm de anchura; medialmente continúa con la aponeurosis de los músculos espinales.
 
-#### C. Ligamento iliolumbar
+![FIG.655](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.655_Sacro_parte_lateral_derecha.png)
+> *Vista lateral derecha del sacro: señala la carilla auricular (1), la cresta sacra (2) y los tres tubérculos conjugados (4, 4', 4'') con sus agujeros sacros posteriores correspondientes (5, 5', 5''). La cruz (+) marca el eje de rotación de la nutación; las flechas ab y cd indican la dirección del movimiento en nutación y contranutación respectivamente.*
 
-- El **[[Ligamento iliolumbar]]** es un ligamento iliotransverso.
-- Representa la continuación superior de los fascículos iliotransversos del sacro.
-- Inserción medial:
-  - vértice de la apófisis transversa de la quinta vértebra lumbar;
-  - borde inferior de dicha apófisis.
-- Desde la quinta lumbar se irradia hacia el hueso ilíaco.
-- Fibras superiores:
-  - nacen del vértice de la apófisis transversa;
-  - forman un cordón grueso;
-  - siguen un trayecto ligeramente ascendente;
-  - terminan en la cresta ilíaca, en la unión de su tercio posterior con sus dos tercios anteriores.
-- Fibras inferiores:
-  - nacen del tercio inferior de la apófisis transversa;
-  - se dirigen hacia abajo y afuera;
-  - pueden formar un plano continuo o fascículos aplanados;
-  - terminan en la pared posterosuperior de la tuberosidad ilíaca.
-- Fibras descendentes:
-  - existen en la mayoría de los sujetos;
-  - nacen de la parte anterior de la apófisis transversa de la primera lumbar;
-  - cruzan la cara anterior de la articulación sacroilíaca;
-  - terminan cerca de la parte posterior de la línea innominada.
-- El ligamento iliolumbar ocupa el ángulo entre columna lumbar y cresta ilíaca.
-- Completa la pared posterosuperior de la pelvis mayor.
+#### b.2 Plano profundo (ligamento interóseo)
 
-#### 3. Sinovial
+Por delante y debajo del plano superficial, rellena la excavación anfractuosa posterior a la articulación.
 
-- La articulación sacroilíaca posee una verdadera sinovial.
-- La sinovial es poco extensa.
-- Reviste la cara interna de la cápsula articular.
-- Sus dimensiones transversales quedan reducidas a las de la interlínea articular.
-- Emite repliegues o franjas hacia la cavidad articular.
-- Estas franjas llenan huecos próximos al contorno de las superficies cartilaginosas.
+- **Inserciones:** tuberosidad ilíaca (lateral) → fosa rugosa del sacro por fuera y delante del primer tubérculo conjugado (medial).
+- **Morfología:** fascículos muy cortos y resistentes; intersticios ocupados por pelotones adiposos y vasos gruesos.
+- Llamado tradicionalmente *ligamento interóseo*, denominación que TESTUT rechaza por dos razones: el fascículo está fuera de la articulación y no es un fibrocartílago interarticular como en las anfiartrosis vertebrales.
 
-#### 4. Relaciones
+![FIG.656](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.656_Articulaciones_de_la_pelvis_vistas_por_detras.png)
+> *Vista posterior de la pelvis: muestra los cuatro fascículos del ligamento sacroilíaco posterior (5a–d) con sus epónimos, el ligamento iliolumbar (4) y los ligamentos sacrociáticos mayor y menor (6–7); imprescindible para orientar los planos superficial y profundo.*
 
-- Cara dorsal:
-  - cubierta por la masa sacrolumbar.
-- Cara pelviana:
-  - relacionada con el psoasilíaco;
-  - vasos ilíacos externos e internos;
-  - músculo piramidal de la pelvis;
-  - plexo lumbar;
-  - plexo sacro.
-- Extremidad superior:
-  - relacionada con el músculo cuadrado lumbar.
-- Extremidad inferior:
-  - relacionada con la parte más alta de la escotadura ciática mayor;
-  - próxima al paquete vasculonervioso glúteo superior.
+### C. Ligamento iliolumbar (extrínseco)
 
-#### 5. Arterias
+El **[[Ligamento-Iliolumbar|ligamento iliolumbar]]** es la continuación craneal de la serie iliotransversa y completa la pared posterosuperior de la pelvis mayor, ocupando el ángulo entre la columna lumbar y la cresta ilíaca.
 
-- Las arterias de la articulación sacroilíaca proceden de:
-  - arteria iliolumbar, para la parte anterior y superior;
-  - arteria sacra lateral, para la parte anterior e inferior;
-  - arteria glútea, para la parte inferior;
-  - ramas emergentes de los dos o tres primeros agujeros sacros posteriores, para la parte posterior.
+- **Inserción medial:** vértice y borde inferior de la apófisis transversa de L5.
+- **Fibras transversales (superiores):** cordón grueso con trayecto ligeramente ascendente → cresta ilíaca, en la unión de su tercio posterior con los dos tercios anteriores.
+- **Fibras oblicuas (inferiores):** del tercio inferior de la apófisis transversa, oblicuas hacia abajo y afuera → pared posterosuperior de la tuberosidad ilíaca.
+- **Fibras descendentes** (presentes en la mayoría de sujetos): de la cara anterior de la apófisis transversa de L1, cruzan la cara anterior de la articulación sacroilíaca → parte posterior de la línea innominada.
 
-#### 6. Nervios
+---
 
-- La inervación procede de:
-  - ramas posteriores de los dos primeros nervios sacros;
-  - nervio glúteo superior, al salir por la escotadura ciática mayor;
-  - plexo sacro;
-  - posiblemente nervio obturador, según HILTON.
+## 4. Sinovial
 
-#### Movimientos: nutación y contranutación
+La [[Sinovial-Sacroiliaca|sinovial]] es verdadera pero poco extensa. Tapiza la cara interna de la cápsula y emite repliegues o franjas hacia la cavidad articular para rellenar los huecos periféricos entre las dos superficies cartilaginosas. Algunos autores la niegan, pero su existencia está confirmada.
 
-- En una pelvis normal, con sínfisis pubiana intacta, la movilidad sacroilíaca es muy escasa.
-- Los únicos movimientos apreciables son:
-  - **[[Nutación]]**;
-  - **[[Contranutación]]**.
-- Ambos son movimientos de báscula del sacro alrededor de un eje transversal.
-- En la nutación:
-  - la base del sacro desciende;
-  - la punta del sacro asciende.
-- En la contranutación:
-  - la base del sacro asciende;
-  - la punta del sacro desciende.
+---
 
-#### Mecanismo articular
+## 5. Relaciones topográficas
 
-- Las carillas del sacro actúan como canales arqueados.
-- Las carillas del coxal actúan como rodetes arqueados.
-- En la nutación, las carillas sacras ruedan de arriba abajo sobre las carillas coxales.
-- En la contranutación, ruedan de abajo arriba.
-- El eje transversal del movimiento no corresponde a la articulación misma.
-  - Pasa algo por detrás de ella.
-  - Atraviesa la tuberosidad ilíaca.
-  - Pasa por el primer tubérculo conjugado.
-  - Queda incluido en el espesor del ligamento vago o ligamento axil.
-- El ligamento vago se denomina axil porque lo atraviesa el eje de los movimientos de nutación y contranutación.
-- También puede ocurrir el mecanismo inverso:
-  - el sacro permanece fijo;
-  - los dos coxales, solidarizados por la sínfisis pubiana, se mueven sobre él.
-- En este caso:
-  - el movimiento de los coxales de abajo arriba equivale a la nutación;
-  - el movimiento de arriba abajo equivale a la contranutación;
-  - el rodete ilíaco rueda sobre el canal sacro.
+- **Cara dorsal:** cubierta por la masa [[Musculo-Sacrolumbar|sacrolumbar]].
+- **Cara pelviana:** en relación con el [[Musculo-Psoasiliaco|psoasiliaco]], vasos ilíacos externos e internos, [[Musculo-Piramidal-De-La-Pelvis|músculo piramidal de la pelvis]] y los plexos **lumbar** y **sacro**.
+- **Extremidad superior:** en relación con el [[Musculo-Cuadrado-Lumbar|músculo cuadrado lumbar]].
+- **Extremidad inferior:** en relación con la parte más elevada de la [[Escotadura-Ciatica-Mayor|escotadura ciática mayor]] y el paquete vasculonervioso de vasos y nervios glúteos superiores (que pasan de la pelvis a la región glútea a través de dicha escotadura).
 
-#### Ejemplos funcionales
+---
 
-- Ejemplo de nutación:
-  - sujeto de pie que soporta gran peso sobre los hombros;
-  - el peso se transmite por la columna a la base del sacro;
-  - la base sacra se inclina hacia abajo.
-- Ejemplo de contranutación:
-  - sujeto acostado con apoyo lumbar sobre una barra transversal;
-  - el peso de cabeza y tronco tira de la base del sacro hacia atrás;
-  - el peso de los miembros inferiores tira de los coxales hacia delante mediante los ligamentos de Bertin;
-  - resulta una contranutación típica por movimiento simultáneo e inverso de sacro y coxales.
+## 6. Vascularización e inervación
 
-#### Importancia obstétrica
+### Arterias
 
-- La nutación y la contranutación modifican los diámetros anteroposteriores de la pelvis.
-- En la nutación:
-  - el promontorio se aproxima a la sínfisis pubiana;
-  - la punta del cóccix se aleja;
-  - disminuye el diámetro anteroposterior del estrecho superior;
-  - aumenta el diámetro anteroposterior del estrecho inferior.
-- En la contranutación ocurre lo contrario.
-- En condiciones ordinarias, estas modificaciones son escasas.
-  - La base del sacro avanza unos 2 mm en la nutación.
-  - La punta del sacro recorre 4 a 5 mm por su mayor brazo de palanca.
-- En la mujer embarazada, y especialmente en la parturienta, estas modificaciones son más pronunciadas.
+- **Parte anterior y superior:** arteria iliolumbar.
+- **Parte anterior e inferior:** arteria sacra lateral.
+- **Parte inferior:** arteria glútea.
+- **Parte posterior:** ramas emergentes de los dos o tres primeros agujeros sacros posteriores.
+
+### Nervios
+
+- Ramas posteriores de los **dos primeros nervios sacros**.
+- **Nervio glúteo superior** (a su salida por la escotadura ciática mayor).
+- Ramas del **plexo sacro**.
+- Posiblemente el **nervio obturador** (según HILTON).
+
+---
+
+## 7. Movimientos: nutación y contranutación
+
+En condiciones normales (pelvis íntegra con sínfisis pubiana intacta), la articulación sacroilíaca tiene una movilidad mínima, casi inapreciable. Los únicos movimientos son la **báscula del sacro** alrededor de un eje transversal:
+
+- **[[Nutacion|Nutación]]:** la base del sacro desciende; la punta sube. Las carillas del sacro (canal arqueado) ruedan *de arriba abajo* sobre las carillas del coxal (rodete arqueado).
+- **[[Contranutacion|Contranutación]]:** la base del sacro sube; la punta baja. Las carillas ruedan *de abajo arriba*.
+
+El **eje transversal de rotación** no coincide con la articulación misma sino que se sitúa ligeramente por detrás de ella, pasando por la **tuberosidad ilíaca** y el **primer tubérculo conjugado**. Este eje atraviesa el espesor del fascículo b del ligamento sacroilíaco posterior, razón por la que FARABEUF lo denominó *ligamento axil*.
+
+Cabe destacar que el mecanismo puede invertirse: el sacro permanece fijo y los dos coxales (solidarizados por la sínfisis) se mueven sobre él, lo que desde el punto de vista del coxal equivale al mismo desplazamiento articular.

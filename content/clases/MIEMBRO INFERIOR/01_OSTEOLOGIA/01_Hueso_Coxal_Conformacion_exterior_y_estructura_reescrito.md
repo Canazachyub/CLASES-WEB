@@ -1,454 +1,315 @@
 ---
-subtema: "Hueso Coxal - Conformación exterior y estructura"
-seccion: "01_OSTEOLOGIA"
-fuente: "Testut & Latarjet - Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, osteologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
-# Hueso Coxal - Conformación exterior y estructura
+# Hueso Coxal — Conformación exterior y estructura
 
-#### 1. Hueso de la cadera y pelvis
+## Generalidades
 
-- La **[[Cinturón pelviano]]** o cadera está formado, a cada lado, por un solo hueso: el **[[Hueso coxal]]**.
-- Los dos huesos coxales:
-  - se unen por delante mediante la **[[Sínfisis pubiana]]**;
-  - se separan por detrás por el **[[Sacro]]**, con el cual se articulan.
-- Los dos coxales y el sacro forman la **[[Pelvis]]**, cinturón óseo de gran importancia anatómica y obstétrica.
+El **[[Hueso-Coxal]]** es el único hueso que compone el *[[Cinturon-Pelviano]]*. Ambos coxales se unen por delante en la **[[Sinfisis-Pubiana]]** y están separados por detrás por el **[[Sacro]]**, con el que se articulan. Estas tres piezas conforman la **[[Pelvis]]**, cinturón óseo de enorme importancia anatómica y obstétrica.
 
-#### A. Hueso coxal
+Primitivamente el coxal está formado por tres piezas: el **[[Ilion]]** (arriba y afuera), el **[[Pubis]]** (adelante) y el **[[Isquion]]** (abajo). No son huesos independientes sino centros de osificación diferenciados de una única pieza esquelética. Además, todos convergen en el centro de la **[[Cavidad-Cotiloidea]]** (acetábulo), situada en la cara externa del hueso y destinada a recibir la cabeza del **[[Femur]]**.
 
-- El **[[Hueso coxal]]** se forma primitivamente por tres piezas:
-  - **[[Ilion]]**, situado arriba y afuera;
-  - **[[Pubis]]**, situado por delante;
-  - **[[Isquion]]**, situado por abajo.
-- Estas tres piezas se unen en el centro de la **[[Cavidad cotiloidea]]**, situada en la cara externa del hueso y destinada a recibir la cabeza del fémur.
-- Ilion, pubis e isquion se consideran aquí como centros de osificación de una sola pieza esquelética, no como huesos independientes en la descripción del adulto.
-- Por su configuración exterior, el hueso coxal es un hueso plano, irregularmente cuadrilátero, profundamente escotado y estrechado en su parte media.
-- En el hueso coxal se describen:
-  - dos caras: externa e interna;
-  - cuatro bordes: superior, inferior, anterior y posterior;
-  - cuatro ángulos, situados en la convergencia de los bordes.
+Desde el punto de vista morfológico es un **hueso plano** de contorno irregularmente cuadrilátero, profundamente escotado y estrechado en su parte media. Presenta dos caras, cuatro bordes y cuatro ángulos.
 
-#### 1. Cara externa
+---
 
-- La cara externa presenta tres elementos principales:
-  - la **[[Cavidad cotiloidea]]**, en la parte media;
-  - la **[[Fosa ilíaca externa]]**, por encima;
-  - el **[[Agujero obturador]]** o **[[Agujero isquiopubiano]]**, por debajo.
+## Cara externa
 
-#### a) Cavidad cotiloidea
+### Cavidad cotiloidea (acetábulo)
 
-- La **[[Cavidad cotiloidea]]**, también llamada **[[Cotilo]]** o **[[Acetábulo]]**, recibe la cabeza del fémur.
-- Tiene forma de esferoide hueco y está limitada por un reborde circular más o menos cortante: la **[[Ceja cotiloidea]]**.
-- La ceja cotiloidea participa de las tres piezas del coxal:
-  - ilion;
-  - pubis;
-  - isquion.
-- Las líneas de soldadura de estas piezas atraviesan la ceja cotiloidea y determinan tres escotaduras:
-  - **[[Escotadura iliopubiana]]**, anterior, entre ilion y pubis;
-  - **[[Escotadura ilioisquiática]]**, posterior, entre ilion e isquion;
-  - **[[Escotadura isquiopubiana]]**, inferior, entre isquion y pubis.
-- Las escotaduras iliopubiana e ilioisquiática suelen ser poco marcadas.
-- La escotadura isquiopubiana es ancha y profunda; en estado fresco se transforma en agujero por un ligamento y da paso a los vasos nutricios de la cabeza femoral.
-- La superficie interna de la cavidad cotiloidea se divide en dos porciones:
-  - una porción lisa y articular;
-  - una porción rugosa, no articular, que participa solo indirectamente en la articulación.
-- La **[[Porción no articular de la cavidad cotiloidea]]** o **[[Trasfondo de la cavidad cotiloidea]]** corresponde a la **[[Fossa acetabuli]]**.
-- El trasfondo cotiloideo:
-  - tiene forma aproximadamente cuadrada;
-  - mide cerca de 35 mm por lado;
-  - presenta su borde inferior en relación con la escotadura isquiopubiana.
-- La **[[Porción articular de la cavidad cotiloidea]]** rodea el trasfondo en forma de media luna.
-- Sus extremidades o **[[Astas de la cavidad cotiloidea]]** terminan en la escotadura isquiopubiana.
-- El **[[Asta anterior de la cavidad cotiloidea]]**:
-  - se atenúa progresivamente;
-  - termina en la parte más elevada de la escotadura.
-- El **[[Asta posterior de la cavidad cotiloidea]]**:
-  - es más desarrollado;
-  - termina, junto a la escotadura, en una eminencia fuerte;
-  - presenta por debajo un verdadero canal.
+La **[[Cavidad-Cotiloidea]]** (cotilo o acetábulo) recibe la cabeza del fémur en forma de esferoide hueco, limitado por un reborde circular más o menos cortante: la **[[Ceja-Cotiloidea]]**, cuya formación es compartida por ilion, pubis e isquion. Las tres líneas de soldadura entre estas piezas atraviesan la ceja y generan tres escotaduras:
 
-#### b) Fosa ilíaca externa
+- **[[Escotadura-Iliopubiana]]** (anterior, entre ilion y pubis): a menudo poco marcada.
+- **[[Escotadura-Ilioisquiatica]]** (posterior, entre ilion e isquion): también poco marcada.
+- **[[Escotadura-Isquiopubiana]]** (inferior, entre isquion y pubis): *ancha y profunda en todos los sujetos*; en fresco un ligamento la convierte en agujero y da paso a los vasos nutricios de la cabeza femoral.
 
-- La **[[Fosa ilíaca externa]]** se sitúa por encima de la cavidad cotiloidea.
-- Está recorrida por dos líneas rugosas: las **[[Líneas semicirculares del ilion]]**.
-- La **[[Línea semicircular anterior]]**:
-  - nace a nivel de la escotadura ciática mayor;
-  - se dirige hacia arriba y adelante;
-  - termina en el ángulo anterosuperior del hueso coxal.
-- La **[[Línea semicircular posterior]]**:
-  - nace también de la escotadura ciática mayor, 1 a 2 cm por detrás de la línea anterior;
-  - asciende casi verticalmente;
-  - termina en el borde superior del hueso.
-- Estas dos líneas dividen la fosa ilíaca externa en tres zonas:
-  - **[[Zona posterior de la fosa ilíaca externa]]**, poco extensa, para inserción superior del glúteo mayor;
-  - **[[Zona media de la fosa ilíaca externa]]**, para el glúteo medio;
-  - **[[Zona anterior de la fosa ilíaca externa]]**, la más extensa, para el glúteo menor.
-- En la parte media de la fosa ilíaca externa se encuentra el **[[Agujero nutricio principal del hueso coxal]]**.
-- Este agujero suele situarse a nivel de la línea semicircular anterior o algo por delante de ella, y se dirige oblicuamente hacia abajo y atrás.
-- Por delante, la fosa ilíaca externa se separa de la ceja cotiloidea mediante el **[[Canal supracotiloideo]]**.
-- El canal supracotiloideo:
-  - es una depresión rugosa, a veces excavada en forma de canal;
-  - recibe el tendón reflejo del músculo recto anterior del muslo;
-  - presenta numerosos agujeros vasculares para vasos nutricios.
+La superficie interna de la cavidad cotiloidea se divide en dos porciones:
 
-#### c) Agujero obturador o isquiopubiano
+- **Trasfondo** (*fossa acetabuli*): porción no articular, de forma aproximadamente cuadrada (~35 mm de lado); su borde inferior corresponde a la escotadura isquiopubiana.
+- **Porción articular**: rodea al trasfondo en forma de media luna con dos *astas* que terminan en la escotadura isquiopubiana:
+  - *Asta anterior*: se atenúa progresivamente hasta la parte más alta de la escotadura.
+  - *Asta posterior*: más desarrollada; termina en fuerte eminencia con un canal inferior.
 
-- El **[[Agujero obturador]]** o **[[Agujero isquiopubiano]]** se sitúa por debajo de la cavidad cotiloidea.
-- Su perímetro está formado, de arriba abajo, por:
-  - la rama horizontal del pubis;
-  - el cuerpo del pubis;
-  - la rama ascendente del isquion;
-  - el cuerpo del isquion.
-- Su borde superior se relaciona con la escotadura isquiopubiana de la cavidad cotiloidea.
-- El agujero obturador es triangular en ambos sexos.
-- Presenta tres ángulos:
-  - superior;
-  - interno;
-  - posterior.
-- En el hombre, el ángulo externo suele ser más abierto; por ello el agujero puede aproximarse a una forma oval, con eje mayor oblicuo hacia abajo y atrás.
-- El agujero obturador presenta dos semicircunferencias:
-  - una interna;
-  - una externa.
-- Ambas semicircunferencias se continúan en la parte inferior del agujero y se separan en su parte superior.
-- Entre ellas queda el **[[Canal obturador]]** o **[[Canal subpubiano]]**.
-- El canal obturador:
-  - se dirige oblicuamente de arriba abajo, de fuera adentro y de atrás adelante;
-  - contiene, en estado fresco, el nervio obturador y los vasos obturadores.
-- El canal obturador está limitado por dos labios:
-  - **[[Labio posterior del canal obturador]]**, unido a la semicircunferencia interna;
-  - **[[Labio anterior del canal obturador]]**, formado por la parte superior de la semicircunferencia externa.
-- La distancia entre ambos labios mide aproximadamente 5 a 6 mm.
-- En la semicircunferencia externa, por debajo de la escotadura isquiopubiana, se encuentra el **[[Tubérculo cotiloideo]]** o **[[Tubérculo isquiopubiano externo]]**.
-- En la semicircunferencia interna, por delante de este tubérculo, se encuentra el **[[Tubérculo isquiopubiano interno]]**.
-- Ambos tubérculos prestan inserción a fascículos fibrosos de la **[[Membrana obturatriz]]**, que cierra más o menos por completo el agujero isquiopubiano en el sujeto fresco.
+### Fosa ilíaca externa
 
-#### 2. Cara interna
+La **[[Fosa-Iliaca-Externa]]** se sitúa por encima de la cavidad cotiloidea y está destinada a la inserción de los músculos glúteos. Dos líneas rugosas —las **[[Lineas-Semicirculares]]**— la recorren de atrás a adelante:
 
-- La cara interna presenta la **[[Línea innominada]]**, oblicua hacia abajo y adelante.
-- La línea innominada:
-  - es redondeada y obtusa en su parte media;
-  - suele ser prominente en sus extremidades;
-  - divide la cara interna en una parte superior y otra inferior.
-- La parte superior pertenece a la **[[Pelvis mayor]]**.
-- La parte inferior pertenece a la **[[Pelvis menor]]**.
-- La línea innominada forma gran parte del contorno del **[[Estrecho superior de la pelvis]]**, por lo que tiene especial importancia obstétrica.
+- **[[Linea-Semicircular-Anterior]]**: nace en la escotadura ciática mayor y asciende hasta el ángulo anterosuperior.
+- **[[Linea-Semicircular-Posterior]]**: nace 1–2 cm por detrás de la anterior con trayecto casi vertical hasta el borde superior.
 
-#### 3. Borde anterior
+Estas líneas delimitan tres zonas de inserción muscular:
 
-- El **[[Borde anterior del hueso coxal]]** se dirige primero hacia delante y adentro.
-- Su porción vertical forma con su porción horizontal un ángulo obtuso muy abierto, cercano a 140 grados.
-- De arriba abajo, el borde anterior presenta:
-  - **[[Espina ilíaca anterior superior]]**;
-  - una escotadura sin nombre;
-  - **[[Espina ilíaca anterior inferior]]**;
-  - una escotadura canalicular para el psoasilíaco;
-  - **[[Eminencia iliopectínea]]**;
-  - **[[Superficie pectínea]]**.
-- La **[[Espina ilíaca anterior superior]]**:
-  - presta inserción al arco femoral;
-  - recibe los músculos sartorio y tensor de la fascia lata.
-- La escotadura situada por debajo de la espina ilíaca anterior superior da paso al nervio femorocutáneo.
-- La **[[Espina ilíaca anterior inferior]]** recibe el tendón del músculo recto anterior.
-- La escotadura siguiente:
-  - tiene forma de canal;
-  - mide cerca de 25 a 30 mm de diámetro;
-  - sirve de corredera al músculo psoasilíaco.
-- La **[[Eminencia iliopectínea]]** es una eminencia ancha, redondeada y obtusa.
-- La **[[Superficie pectínea]]**:
-  - es triangular y lisa;
-  - corresponde al músculo pectíneo;
-  - está limitada por detrás por la **[[Cresta pectínea]]**.
-- La cresta pectínea continúa la cresta innominada.
-- Cerca de la extremidad externa de la cresta pectínea puede existir el **[[Tubérculo del psoas menor]]**, destinado a la inserción de este músculo.
+- **Zona posterior** (más pequeña): [[Gluteo-Mayor]] (porción superior).
+- **Zona media**: [[Gluteo-Mediano]].
+- **Zona anterior** (la más extensa): [[Gluteo-Menor]].
 
-#### 4. Borde posterior
+En la zona media, a nivel o ligeramente por delante de la línea semicircular anterior, se abre el **agujero nutricio principal** del coxal, con trayecto oblicuo hacia abajo y atrás. Por delante, la fosa se separa de la ceja cotiloidea mediante el **[[Canal-Supracotiloideo]]**: depresión rugosa donde se inserta el tendón reflejo del [[Recto-Anterior-Del-Muslo]], con numerosos agujeros vasculares.
 
-- El **[[Borde posterior del hueso coxal]]** tiene dirección casi vertical.
-- Es tan accidentado como el borde anterior.
-- De arriba abajo, presenta:
-  - **[[Espina ilíaca posterior superior]]**;
-  - una pequeña escotadura sin nombre;
-  - **[[Espina ilíaca posterior inferior]]**;
-  - **[[Escotadura ciática mayor]]**;
-  - **[[Espina ciática]]**;
-  - **[[Escotadura ciática menor]]**;
-  - **[[Cuerpo del isquion]]**.
-- La **[[Espina ilíaca posterior superior]]** recibe inserciones ligamentosas y musculares.
-- La **[[Espina ilíaca posterior inferior]]** también recibe inserciones ligamentosas y musculares.
-- La **[[Escotadura ciática mayor]]** es extensa y profunda.
-- En estado fresco, la escotadura ciática mayor es atravesada por:
-  - músculo piramidal;
-  - vasos y nervios glúteos superiores;
-  - nervio ciático mayor y nervio ciático menor;
-  - vasos isquiáticos;
-  - vasos y nervio pudendos internos.
-- Estos elementos salen de la pelvis y se distribuyen hacia el muslo, el periné y la región glútea.
-- La **[[Espina ciática]]**:
-  - es una eminencia triangular y aplanada transversalmente;
-  - recibe en su vértice el ligamento sacrociático menor;
-  - recibe en su cara externa el músculo gémino superior;
-  - recibe en su cara interna los fascículos posteriores del elevador del ano.
-- La **[[Escotadura ciática menor]]** se sitúa por debajo de la espina ciática.
-- Por ella pasan:
-  - músculo obturador interno;
-  - vasos pudendos internos;
-  - nervio pudendo interno.
-- Los vasos y el nervio pudendos internos salen por la escotadura ciática mayor, rodean la espina ciática y reingresan por la escotadura ciática menor.
-- El **[[Cuerpo del isquion]]** se sitúa por debajo de la escotadura ciática menor y forma el ángulo inferior del hueso.
+### Agujero obturador (isquiopubiano)
 
-#### 5. Borde superior
+El **[[Agujero-Obturador]]** se sitúa inferiormente a la cavidad cotiloidea. Su contorno está formado de arriba abajo por: rama horizontal del pubis, cuerpo del pubis, rama ascendente del isquion y cuerpo del isquion. Por arriba se relaciona con la escotadura isquiopubiana.
 
-- El **[[Borde superior del hueso coxal]]** corresponde a la **[[Cresta ilíaca]]**.
-- La cresta ilíaca se incurva en S itálica:
-  - su mitad posterior es cóncava hacia fuera;
-  - su mitad anterior es cóncava hacia dentro.
-- El tercio anterior y el tercio posterior son gruesos.
-- El tercio medio es relativamente delgado.
-- El máximo espesor suele situarse 5 a 6 cm por detrás de la espina ilíaca anterior superior.
-- En ese punto puede existir el **[[Tubérculo del glúteo mediano]]**, eminencia variable proyectada hacia fuera sobre la fosa ilíaca externa.
-- En la cresta ilíaca se insertan siete músculos.
-- Las inserciones principales corresponden a los músculos anchos del abdomen:
-  - oblicuo mayor, en el labio externo;
-  - oblicuo menor, en el intersticio;
-  - transverso del abdomen, en el labio interno.
+Es **triangular en ambos sexos** (ángulos superior, interno y posterior), aunque en el varón el ángulo externo más abierto lo aproxima a forma oval con eje mayor oblicuo hacia abajo y atrás. Presenta dos semicircunferencias (interna y externa) que en la parte superior se separan dejando el **[[Canal-Obturador]]** (subpubiano), de 5–6 mm de anchura, ocupado en fresco por el nervio y los vasos obturadores, limitado por un labio posterior y un labio anterior.
 
-#### 6. Borde inferior
+En la semicircunferencia externa, bajo la escotadura isquiopubiana, se proyecta el **[[Tuberculo-Isquiopubiano-Externo]]** (cotiloideo); por delante, en la semicircunferencia interna, existe el **[[Tuberculo-Isquiopubiano-Interno]]**. Ambos dan inserción a manojos fibrosos de la **[[Membrana-Obturatriz]]**.
 
-- El **[[Borde inferior del hueso coxal]]** se extiende desde el ángulo del pubis hasta el cuerpo del isquion.
-- Está formado por:
-  - la rama ascendente del isquion;
-  - la rama descendente del pubis.
-- Su dirección cambia en dos porciones:
-  - primero desciende hacia abajo y atrás, cercano al plano medio;
-  - luego se dirige hacia fuera, separándose de la línea media.
-- La porción superior presenta la **[[Carilla pubiana]]**.
-- La carilla pubiana:
-  - es oval;
-  - tiene eje mayor paralelo al borde;
-  - se articula con la carilla del coxal opuesto para formar la sínfisis del pubis.
-- Por debajo de la carilla pubiana, el borde inferior se vuelve rugoso.
-- En esta porción se insertan:
-  - aponeurosis perineal media;
-  - cuerpos cavernosos del pene;
-  - músculo recto interno;
-  - músculo aductor mayor.
-- Este borde constituye la parte esencial del **[[Arco púbico]]**.
-- La forma del arco púbico depende de la oblicuidad del borde inferior respecto del plano medio.
+---
 
-#### 7. Ángulos
+## Cara interna
 
-- El hueso coxal presenta cuatro ángulos:
-  - **[[Ángulo anterosuperior del hueso coxal]]**;
-  - **[[Ángulo anteroinferior del hueso coxal]]**;
-  - **[[Ángulo posterosuperior del hueso coxal]]**;
-  - **[[Ángulo posteroinferior del hueso coxal]]**.
-- El ángulo anterosuperior está formado por la espina ilíaca anterior superior.
-- El ángulo posterosuperior está formado por la espina ilíaca posterior superior.
-- El ángulo anteroinferior, o interno, está formado por el ángulo del pubis.
-- El ángulo posteroinferior, o inferior, está formado por el cuerpo del isquion.
-- El cuerpo del isquion forma la **[[Tuberosidad isquiática]]**.
-- La tuberosidad isquiática es la porción más gruesa del hueso coxal y soporta el peso del cuerpo en posición sentada.
-- En la parte interna de la tuberosidad isquiática nacen:
-  - músculos isquiocavernosos;
-  - músculo transverso del periné.
-- En la parte externa se inserta el músculo aductor mayor.
-- La parte anterior se continúa con la rama ascendente del isquion y con el borde inferior del hueso.
-- La parte posterior es convexa, ancha e irregular.
-- En la parte posterior se insertan:
-  - gémino inferior;
-  - cuadrado crural;
-  - semitendinoso;
-  - semimembranoso;
-  - bíceps femoral.
+![FIG.371](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.371_Hueso_coxal_visto_por_su_cara_interna.png)
+> *Cara interna del coxal con la línea innominada, la carilla auricular sacroilíaca, la tuberosidad ilíaca y el agujero obturador; permite comprender los límites de la pelvis mayor y menor y la articulación sacroilíaca.*
 
-#### 8. Conformación interior y arquitectura
+Una línea oblicua descendente de atrás a adelante —la **[[Linea-Innominada]]**— divide esta cara en dos partes: la superior pertenece a la **[[Pelvis-Mayor]]** y la inferior a la **[[Pelvis-Menor]]**. Cabe destacar que la línea innominada constituye la mayor parte del contorno del estrecho superior de la pelvis, por lo que tiene gran importancia obstétrica.
 
-- El hueso coxal está constituido como hueso plano:
-  - tejido esponjoso central;
-  - dos láminas de tejido compacto.
-- Su arquitectura responde a dos funciones mecánicas:
-  - estación de pie;
-  - posición sentada.
-- Las trabéculas óseas se disponen según las presiones que el coxal soporta y transmite.
-- Según Latarjet, Gallois y Delmas, el ala ilíaca es delgada y bordeada por un margen grueso.
-- El ala ilíaca actúa como amplia apófisis de inserción y queda fuera del trayecto principal de transmisión de cargas hacia el fémur o hacia el isquion.
-- En la arquitectura del coxal se distinguen dos sistemas fundamentales:
-  - **[[Sistema sacrocotiloideo]]**, adaptado a la estación de pie y a la marcha;
-  - **[[Sistema sacroisquiático]]**, adaptado a la posición sentada.
+### Por encima y por fuera de la línea innominada
 
-#### a) Sistema sacrocotiloideo
+- **[[Fosa-Iliaca-Interna]]**: excavación triangular, lisa y uniforme, orientada hacia arriba-adelante-adentro; aloja al **[[Iliaco]]** (principal inserción). En su parte posterior se abre un agujero nutricio con trayecto oblicuo hacia fuera y abajo.
 
-- El **[[Sistema sacrocotiloideo]]** se extiende desde la región de la carilla auricular hasta la cavidad cotiloidea.
-- Está constituido por las **[[Trabéculas sacrocotiloideas]]**.
-- Este sistema es doble.
-- El primer grupo de trabéculas sacrocotiloideas:
-  - nace en la superficie sacra;
-  - se condensa en una lámina compacta correspondiente al borde de la superficie ciática;
-  - forma el **[[Espolón ciático]]**.
-- Más allá del espolón ciático, las trabéculas se abren como cimbras de una cúpula y terminan en la cavidad cotiloidea.
-- Estas trabéculas se continúan en el fémur por las trabéculas de tracción.
-- El segundo grupo de trabéculas sacrocotiloideas:
-  - nace también en la superficie sacra;
-  - se entrecruza normalmente con el primer grupo;
-  - forma un sistema ojival;
-  - se condensa en el estrecho superior en el **[[Espolón innominado]]**.
-- Desde el espolón innominado, las trabéculas vuelven a irradiar hacia la cavidad cotiloidea y se entrecruzan con las del primer grupo.
-- Este segundo grupo se continúa con las trabéculas de presión.
-- Ambos grupos están unidos por trabéculas concéntricas a la cavidad cotiloidea.
-- Desde el punto de vista arquitectónico, el sistema sacrocotiloideo simula un hueso largo:
-  - su diáfisis corta corresponde a los espolones ciático e innominado;
-  - entre ambos queda una zona neutra comparable al conducto medular;
-  - sus epífisis corresponden a los abanicos trabeculares situados a ambos lados de los espolones.
+### Por abajo y por detrás de la línea innominada
 
-#### b) Sistema sacroisquiático
+![FIG.372](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.372_Hueso_coxal_corte_verticotransversal_por_el_isquion_segun_Dudin_y_Crouzat.png)
+> *Corte verticotransversal por el isquion (Dudin y Crouzat) que muestra la cresta del caballete y las dos superficies en escarpa que corresponden al estrecho medio de la pelvis, de importancia tocológica.*
 
-- El **[[Sistema sacroisquiático]]** está formado por trabéculas destinadas a la posición sentada.
-- Presenta dos fascículos.
-- El **[[Fascículo isquiático]]**:
-  - nace en la cara auricular del sacro;
-  - desciende por la rama descendente del isquion;
-  - termina en el isquion.
-- El segundo fascículo:
-  - nace en el borde cotiloideo;
-  - se cruza con el fascículo isquiático en la tuberosidad del isquion;
-  - actúa, en la estación de pie, como arbotante de la cavidad cotiloidea.
-- Los dos huesos coxales se solidarizan por delante mediante trabéculas horizontales que pasan de un pubis al otro.
-- Estas trabéculas pasan por detrás de la masa interna del sacro y distribuyen a derecha e izquierda las presiones transmitidas por la columna vertebral.
+De arriba hacia abajo se suceden cuatro superficies:
 
-#### Conexiones
+- **[[Tuberosidad-Iliaca]]** (1.ª): rugosa e irregularmente cuadrilátera; para los robustos ligamentos sacroilíacos.
+- **[[Carilla-Auricular]]** (2.ª): articular, incrustada de cartílago; se aplica contra la carilla auricular del sacro. Por su parte, en su límite inferior presenta un tubérculo saliente que encaja en el sacro y sirve de eje de los movimientos de **nutación** en el parto.
+- **3.ª superficie**: plana y cuadrilátera, relacionada con la cavidad cotiloidea; da inserción superior al **[[Obturador-Interno]]**.
+- **4.ª superficie**: orientada hacia adentro y abajo; junto con la 3.ª forma una *escarpa* que corresponde al **estrecho medio de la pelvis** (interés tocológico).
+- Agujero obturador y sus elementos óseos (ya descritos).
 
-- El hueso coxal se articula con tres huesos:
-  - por detrás y por dentro, con el **[[Sacro]]**;
-  - por delante y por dentro, con el **[[Hueso coxal opuesto]]**, en la línea media;
-  - por fuera y por abajo, con el **[[Fémur]]**.
+---
 
-#### Inserciones musculares
+## Borde anterior
 
-- El hueso coxal presta inserción a treinta y seis músculos.
-- En la **[[Fosa ilíaca externa]]** se insertan:
-  - glúteo mayor;
-  - glúteo mediano;
-  - glúteo menor;
-  - recto anterior del muslo por su tendón reflejo.
-- En la **[[Fosa ilíaca interna]]** se insertan:
-  - ilíaco;
-  - obturador interno.
-- En la **[[Cresta ilíaca]]** y en la **[[Tuberosidad de la cresta ilíaca]]** se insertan:
-  - sacrolumbar;
-  - dorsal largo y transverso espinoso;
-  - dorsal ancho;
-  - cuadrado lumbar;
-  - transverso del abdomen;
-  - oblicuo menor;
-  - oblicuo mayor;
-  - tensor de la fascia lata.
-- En la **[[Espina ilíaca anterior superior]]** se insertan:
-  - sartorio;
-  - transverso del abdomen;
-  - oblicuo menor;
-  - oblicuo mayor;
-  - tensor de la fascia lata.
-- En la **[[Espina ilíaca anterior inferior]]** se insertan:
-  - recto anterior del muslo por su tendón directo;
-  - ilíaco, por su manojo extrapélvico.
-- En la **[[Escotadura ciática mayor]]** se inserta el piramidal de la pelvis.
-- En la **[[Espina ciática]]** y en la región de la **[[Escotadura ciática menor]]** se insertan:
-  - gémino superior;
-  - gémino inferior;
-  - isquiococcígeo;
-  - elevador del ano;
-  - semimembranoso;
-  - semitendinoso;
-  - bíceps;
-  - cuadrado crural;
-  - aductor mayor;
-  - obturador externo;
-  - primer aductor;
-  - segundo aductor.
-- En el **[[Isquion]]** y la **[[Rama isquiopubiana]]**, por su cara superficial, se insertan:
-  - recto interno;
-  - transverso superficial del periné.
-- En el **[[Borde inferior del hueso coxal]]** se inserta el obturador externo.
-- En el **[[Isquion]]** y la **[[Rama isquiopubiana]]**, por su cara profunda, se insertan:
-  - obturador interno;
-  - isquiocavernoso;
-  - transverso profundo del periné o músculo de Guthrie.
-- En el **[[Pubis]]**, incluyendo cuerpo y rama horizontal, se insertan:
-  - psoas menor;
-  - pectíneo;
-  - recto anterior del abdomen;
-  - piramidal del abdomen;
-  - primer aductor;
-  - segundo aductor;
-  - obturador interno;
-  - obturador externo;
-  - elevador del ano.
+![FIG.373](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.373_Hueso_coxal_borde_anterior.png)
+> *Borde anterior del coxal con sus accidentes prominentes: espinas ilíacas, eminencia iliopectínea, cresta pectínea y canal obturador; referencia esencial para la localización de inserciones musculares del compartimento anterior.*
 
-#### Desarrollo
+El borde anterior forma un ángulo obtuso de ~140° entre su porción vertical y su porción horizontal. Es muy accidentado e importante. De arriba abajo:
 
-- El hueso coxal se desarrolla por tres **[[Puntos primitivos de osificación del hueso coxal]]**, completados después por numerosos puntos secundarios.
-- Los puntos primitivos corresponden a:
-  - ilion, mediante el **[[Punto ilíaco]]**;
-  - pubis, mediante el **[[Punto pubiano]]**;
-  - isquion, mediante el **[[Punto isquiático]]**.
-- El punto ilíaco aparece primero, entre los días 45 y 50 de la vida intrauterina.
-- El punto isquiático aparece hacia el final del tercer mes.
-- El punto pubiano aparece hacia el final del cuarto mes.
-- Según Obata:
-  - las zonas de osificación son manifiestas en fetos de 35 cm;
-  - el punto ilíaco aparece como hilera ósea horizontal en fetos de 3 a 6 cm;
-  - el punto isquiático aparece en fetos de 18 cm, a veces más tarde;
-  - el punto púbico aparece en fetos de 25 a 33 cm;
-  - el sexo no modifica estos datos.
-- Los tres centros de osificación invaden rápidamente la cavidad cotiloidea.
-- Al nacimiento quedan separados en la cavidad cotiloidea por tres hojas cartilaginosas que irradian desde un centro común.
-- Este conjunto forma la **[[Estrella cotiloidea]]**.
-- La estrella cotiloidea presenta tres radios:
-  - radio anterior o **[[Radio iliopubiano]]**;
-  - radio inferior o **[[Radio isquiopubiano]]**;
-  - radio posterior o **[[Radio ilioisquiático]]**.
-- El conjunto adopta una forma de Y horizontal, por lo que se denomina también **[[Cartílago en Y del coxal]]**.
-- Esta disposición fetal puede persistir en la edad adulta en ciertas pelvis de enanas, especialmente en las distiroideas.
-- En estos casos pueden observarse:
-  - vértebras sacras aún distintas;
-  - piezas del hueso ilíaco separadas por el cartílago en Y;
-  - verticalidad del ala ilíaca;
-  - verticalidad del agujero obturador.
+#### Accidentes del borde anterior
 
-#### Variedades
+- **[[Espina-Iliaca-Anterior-Superior]]** (EIAS): eminencia mamelonada; inserciones del [[Arco-Femoral]], [[Sartorio]] y [[Tensor-De-La-Fascia-Lata]].
+- **Escotadura innominada**: da paso al **nervio femorocutáneo**.
+- **[[Espina-Iliaca-Anterior-Inferior]]** (EIAI): segunda eminencia; inserción del tendón directo del [[Recto-Anterior-Del-Muslo]].
+- **Canal del psoasilíaco**: escotadura-canal de 25–30 mm de diámetro por la que discurre el [[Psoasilíaco]].
+- **[[Eminencia-Iliopectinea]]**: eminencia ancha, redondeada y obtusa; inserción de la cintilla iliopectínea.
+- **[[Superficie-Pectinea]]** y **[[Cresta-Pectinea]]**: superficie triangular lisa para el [[Pectíneo]]; limitada por detrás por la cresta pectínea (continuación de la línea innominada). No es raro encontrar en la extremidad externa de la cresta el **tubérculo del psoas menor**.
+- **[[Espina-Del-Pubis]]**: tubérculo redondeado en el vértice del triángulo pectíneo; inserción del arco femoral.
+- **Superficie retropubiana**: 1–2 cm de extensión; inserciones del [[Piramidal-Del-Abdomen]] y [[Recto-Mayor-Del-Abdomen]]; conduce al **[[Angulo-Del-Pubis]]**.
 
-- Verneau describió prolongaciones apofisarias delante de la sínfisis sacroilíaca.
-- Estas prolongaciones pueden formar pequeñas articulaciones accesorias entre el sacro y el hueso coxal.
-- También puede existir un espolón óseo soldado al sacro y al coxal, probablemente por osificación de los ligamentos sacroilíacos anteriores.
-- Por dentro de la espina ilíaca anterior superior puede aparecer una pequeña eminencia originada en el labio interno de la cresta ilíaca, destinada a la inserción del arco femoral.
-- Por encima de la cavidad cotiloidea puede encontrarse el **[[Tubérculo supracotiloideo]]**, en lugar del canal supracotiloideo, para la inserción del tendón reflejo del recto anterior.
-- Por debajo de la cavidad cotiloidea puede existir el **[[Canal subcotiloideo]]**, destinado al paso del obturador externo.
-- El canal subcotiloideo es casi constante; solo su profundidad exagerada constituye anomalía.
-- La espina ciática puede terminar truncada en lugar de hacerlo en punta.
-- Cuando la espina ciática es truncada, presenta tres caras:
-  - superior;
-  - inferior;
-  - posterior.
-- En la fosa ilíaca externa puede existir una tercera línea curva: la **[[Línea espinocotiloidea]]**.
-- La línea espinocotiloidea:
-  - se sitúa en la parte más anterior e inferior de la fosa;
-  - nace cerca de la espina ilíaca anterior inferior;
-  - termina en el rodete de la ceja cotiloidea.
-- La rama descendente del pubis puede no soldarse con la rama ascendente del isquion.
-- La soldadura entre ambas ramas puede manifestarse por rugosidades irregulares, formando la **[[Cresta pecteal]]** o **[[Cresta clitorídea]]**.
-- Hyrtl describió una lengüeta ósea nacida de la porción anterior de la cavidad cotiloidea y dirigida hacia el agujero obturador.
-- Hyrtl también citó una pelvis cuyo rodete cotiloideo no presentaba escotaduras.
+---
 
-#### Surco preauricular del hueso coxal
+## Borde posterior
 
-- El **[[Surco preauricular del hueso coxal]]** rodea el borde inferior de la carilla auricular del coxal.
-- Se dispone paralelo a ese borde y termina por detrás debajo de la espina ilíaca posterior inferior.
-- Zaaijer lo describió como superficie de inserción del ligamento sacroilíaco anterior.
-- En sus observaciones:
-  - apareció en 10 de 40 ilíacos europeos;
-  - faltó solo en 3 de 26 pelvis javanesas.
-- Verneau lo encontró en todas las razas y observó dimensiones considerables en sujetos peruanos e indios.
-- Para Verneau, el surco correspondería al trayecto de la arteria hipogástrica, no solo a inserciones ligamentosas.
-- Hennig lo interpretó como zona de inserción muscular.
-- Zaaijer, tras nuevas investigaciones, negó su valor como carácter racial y reafirmó su relación con el ligamento sacroilíaco anterior.
-- Lehr llegó a la misma conclusión que Zaaijer.
+El borde posterior tiene dirección casi vertical y es tan accidentado como el anterior. De arriba abajo:
+
+#### Accidentes del borde posterior
+
+- **[[Espina-Iliaca-Posterior-Superior]]** (EIPS): eminencia redondeada y obtusa; inserciones ligamentosas y musculares.
+- **Escotadura pequeña sin nombre**.
+- **[[Espina-Iliaca-Posterior-Inferior]]** (EIPI): inserciones ligamentosas y musculares.
+- **[[Escotadura-Ciatica-Mayor]]**: extensa y profunda; en fresco da paso al músculo [[Piramidal-De-La-Pelvis]], vasos y nervios glúteos superiores, nervios ciáticos mayor y menor, vasos isquiáticos, vasos y nervio pudendos internos —que salen hacia el muslo, el periné y la región glútea.
+- **[[Espina-Ciatica]]**: eminencia triangular aplanada transversalmente; inserciones: ligamento sacrociático menor (vértice), [[Gemino-Superior]] (cara externa), fascículos posteriores del [[Elevador-Del-Ano]] (cara interna).
+- **[[Escotadura-Ciatica-Menor]]**: por ella pasan el [[Obturador-Interno]] y los vasos y nervio pudendos internos, que ya salieron por la escotadura mayor, rodean la espina ciática y reingresan aquí a la pelvis.
+- **Cuerpo del isquion**: eminencia voluminosa que forma el ángulo inferior = **[[Tuberosidad-Isquiatica]]**.
+
+---
+
+## Borde superior — Cresta ilíaca
+
+![FIG.374](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.374_Borde_superior_del_hueso_coxal_con_las_inserciones_musculares.png)
+> *Cresta ilíaca con sus tres labios e inserciones de los músculos anchos del abdomen; el tubérculo del glúteo mediano (5–6 cm tras la EIAS) es referencia palpable frecuente en la clínica.*
+
+La **[[Cresta-Iliaca]]** describe una doble curva en S itálica: cóncava hacia fuera en su mitad posterior y cóncava hacia dentro en su mitad anterior. Sus tercios anterior y posterior son gruesos; el tercio medio es relativamente delgado. El máximo espesor suele situarse a 5–6 cm por detrás de la EIAS, donde puede existir el **tubérculo del glúteo mediano** (muy variable).
+
+En la cresta se insertan siete músculos. Los principales son los músculos anchos del abdomen:
+
+- **[[Oblicuo-Mayor]]** → labio externo.
+- **[[Oblicuo-Menor]]** → intersticio de la cresta.
+- **[[Transverso-Del-Abdomen]]** → labio interno.
+
+---
+
+## Borde inferior
+
+El borde inferior va del ángulo del pubis al cuerpo del isquion, formado por la rama ascendente del isquion y la rama descendente del pubis. Se inclina primero hacia abajo y atrás conservando relación con el plano medio; luego cambia bruscamente de dirección hacia fuera. Asimismo, su porción superior presenta la **[[Carilla-Pubiana]]** (oval, con eje mayor paralelo al borde), que articula con el coxal contralateral para constituir la sínfisis del pubis. Por su parte, la porción inferior se vuelve rugosa e inserta la aponeurosis perineal media, los cuerpos cavernosos del pene, el [[Recto-Interno]] y el [[Aductor-Mayor]]; constituye la parte esencial del **[[Arco-Pubico]]**.
+
+---
+
+## Ángulos
+
+#### Los cuatro ángulos del coxal
+
+- **[[Angulo-Anterosuperior]]**: formado por la EIAS.
+- **[[Angulo-Posterosuperior]]**: formado por la EIPS.
+- **[[Angulo-Anteroinferior]]** (o interno): formado por el ángulo del pubis.
+- **[[Angulo-Posteroinferior]]** (o inferior): formado por el cuerpo del isquion = **[[Tuberosidad-Isquiatica]]**.
+
+La **[[Tuberosidad-Isquiatica]]** es la porción más gruesa del coxal y el punto de apoyo en la posición sentada. Sus regiones de inserción son:
+
+- *Parte interna*: [[Isquiocavernoso]] y [[Transverso-Del-Perineo]].
+- *Parte externa*: [[Aductor-Mayor]].
+- *Parte anterior*: se continúa con la rama ascendente del isquion (borde inferior).
+- *Parte posterior*: convexa, ancha e irregular; inserciones del [[Gemino-Inferior]], [[Cuadrado-Crural]] y los tres músculos posteriores del muslo: [[Semitendinoso]], [[Semimembranoso]] y [[Biceps-Femoral]].
+
+---
+
+## Inserciones musculares (36 músculos)
+
+![FIG.376](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.376_Hueso_coxal_visto_por_su_cara_externa_con_las_inserciones_musculares.png)
+> *Cara externa del coxal con todas las inserciones musculares numeradas; permite identificar de un vistazo la distribución de los 36 músculos del hueso y sus regiones de anclaje.*
+
+![FIG.377](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.377_.png)
+> *Cara interna del coxal con inserciones musculares (complementa la fig. 376); destaca la distribución del obturador interno, el ilíaco y los músculos del suelo pélvico.*
+
+#### Fosa ilíaca externa
+- [[Gluteo-Mayor]] · [[Gluteo-Mediano]] · [[Gluteo-Menor]] · [[Recto-Anterior-Del-Muslo]] (tendón reflejo)
+
+#### Fosa ilíaca interna
+- [[Iliaco]] · [[Obturador-Interno]]
+
+#### Cresta ilíaca y tuberosidad
+- [[Sacrolumbar]] · Dorsal largo y transverso espinoso · [[Dorsal-Ancho]] · [[Cuadrado-Lumbar]] · [[Transverso-Del-Abdomen]] · [[Oblicuo-Menor]] · [[Oblicuo-Mayor]] · [[Tensor-De-La-Fascia-Lata]]
+
+#### Espina ilíaca anterior y superior (EIAS)
+- [[Sartorio]] · [[Transverso-Del-Abdomen]] · [[Oblicuo-Menor]] · [[Oblicuo-Mayor]] · [[Tensor-De-La-Fascia-Lata]]
+
+#### Espina ilíaca anterior e inferior (EIAI)
+- [[Recto-Anterior-Del-Muslo]] (tendón directo) · [[Iliaco]] (manojo extrapélvico)
+
+#### Escotadura ciática mayor
+- [[Piramidal-De-La-Pelvis]]
+
+#### Espina y escotadura ciática menor
+- [[Gemino-Superior]] · [[Gemino-Inferior]] · [[Isquiococcígeo]] · [[Elevador-Del-Ano]] · [[Semimembranoso]] · [[Semitendinoso]] · [[Biceps-Femoral]] · [[Cuadrado-Crural]] · [[Aductor-Mayor]] · [[Obturador-Externo]] · [[Primer-Aductor]] · [[Segundo-Aductor]]
+
+#### Isquion y rama isquiopubiana (cara superficial)
+- [[Recto-Interno]] · [[Transverso-Superficial-Del-Perineo]]
+
+#### Borde inferior
+- [[Obturador-Externo]]
+
+#### Isquion y rama isquiopubiana (cara profunda)
+- [[Obturador-Interno]] · [[Isquiocavernoso]] · [[Transverso-Profundo]] (músculo de Guthrie)
+
+#### Pubis (cuerpo y rama horizontal)
+- [[Psoas-Menor]] · [[Pectíneo]] · [[Recto-Mayor-Del-Abdomen]] · [[Piramidal-Del-Abdomen]] · [[Primer-Aductor]] · [[Segundo-Aductor]] · [[Obturador-Interno]] · [[Obturador-Externo]] · [[Elevador-Del-Ano]]
+
+---
+
+## Arquitectura ósea (estructura interna)
+
+![FIG.375](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.375_Articulacion_del_hueso_coxal_vista_en_seccion_frontal_que_pasa_por_la_articulaci.png)
+> *Sección frontal esquemática (Latarjet y Gallois) que muestra los dos sistemas trabeculares fundamentales del coxal —sacrocotiloideo y sacroisquiático— y su continuación con las trabéculas de tracción y presión del fémur.*
+
+El coxal está constituido, como todo hueso plano, por tejido esponjoso entre dos láminas de tejido compacto. Su doble función mecánica (bipedestación y sedestación) requiere una arquitectura adaptada. Según las investigaciones de **LATARJET y GALLOIS** (confirmadas por DELMAS), el ala ilíaca actúa como apófisis de inserción y queda fuera del trayecto principal de fuerzas. Existen dos sistemas trabeculares fundamentales:
+
+### Primer sistema — trabéculas sacrocotiloideas (estación de pie y marcha)
+
+Este sistema se extiende desde la carilla auricular hasta la cavidad cotiloidea y comprende dos grupos:
+
+- **Primer grupo**: parte de la superficie sacra → se condensa en el **[[Espolon-Ciatico]]** → irradia en abanico hacia la cavidad cotiloidea; se continúa con las *trabéculas de tracción* del fémur.
+- **Segundo grupo**: parte también de la superficie sacra → se entrecruza en sistema ojival con el primero → se condensa en el **[[Espolon-Innominado]]** (a nivel del estrecho superior) → irradia hacia la cavidad cotiloidea; se continúa con las *trabéculas de presión* del fémur.
+
+Ambos grupos están unidos por trabéculas de unión concéntricas a la cavidad cotiloidea. Arquitectónicamente, este sistema simula un hueso largo cuya "diáfisis" son los dos espolones (con zona neutra equivalente al conducto medular) y cuyas "epífisis" son los abanicos trabeculares a ambos lados.
+
+### Segundo sistema — trabéculas sacroisquiáticas (posición sentada)
+
+Este sistema comprende dos fascículos:
+
+- **[[Fasciculo-Isquiatico]]**: nace en la carilla auricular del sacro → desciende a lo largo de la rama del isquion → termina en la tuberosidad isquiática.
+- **Fascículo cotiloideo**: nace en el borde cotiloideo → se entrecruza con el anterior en la tuberosidad del isquion; actúa como arbotante de la cavidad cotiloidea en bipedestación.
+
+Por delante, trabéculas horizontales que pasan de un pubis al otro distribuyen las presiones vertebrales a derecha e izquierda.
+
+---
+
+## Conexiones articulares
+
+El coxal se articula con tres huesos:
+
+- **[[Sacro]]** → por detrás y por dentro (articulación sacroilíaca).
+- **Coxal contralateral** → por delante y por dentro, en la línea media (sínfisis pubiana).
+- **[[Femur]]** → por fuera y por abajo (articulación coxofemoral).
+
+---
+
+## Desarrollo
+
+### Puntos de osificación primitivos
+
+![FIG.378](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.378_Desarrollo_del_hueso_coxal_puntos_primitivos_recien_nacido_segun_Rambadd_y_Renau.png)
+> *Puntos de osificación primitivos en el recién nacido (Rambaud y Renault): punto ilíaco (A), isquiático (B) y pubiano (C) en torno a la estrella cartilaginosa (D); permite comprender la anatomía del desarrollo del acetábulo.*
+
+El coxal se desarrolla a partir de **tres puntos primitivos**:
+
+- **Punto ilíaco** (A): primero en aparecer, días 45–50 de la vida intrauterina; en fetos de 3–6 cm.
+- **Punto isquiático** (B): fin del 3.er mes; en fetos de ~18 cm.
+- **Punto pubiano** (C): fin del 4.º mes; en fetos de 25–33 cm (el sexo no modifica estos datos).
+
+Los tres centros invaden rápidamente la cavidad cotiloidea. Al nacimiento quedan separados por tres hojas cartilaginosas que irradian desde un centro común: la **[[Estrella-Cotiloidea]]** (cartílago en Y), con tres radios: radio iliopubiano (anterior), radio isquiopubiano (inferior) y radio ilioisquiático (posterior). Esta disposición puede persistir en la edad adulta en pelvis de enanas, especialmente distiroideas.
+
+### Puntos de osificación complementarios
+
+![FIG.379](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.379_Esquema_de_los_puntos_primitivos_y_secundarios.png)
+> *Esquema general de puntos primitivos y secundarios del coxal; permite situar cronológicamente cada centro y ubicar el os acetabuli (hueso cotiloideo) en la región anterosuperior de la cavidad.*
+
+Los puntos complementarios son variables en número e importancia. Los casi constantes son:
+
+- Espina ilíaca anterior e inferior: 14–15 años.
+- Cresta ilíaca: 15–16 años.
+- Tuberosidad del isquion: 15–16 años.
+- Espina ciática: 16 años.
+- Espina del pubis: 18 años.
+- Ángulo del pubis: 19–20 años.
+- **Tres puntos cotiloideos**:
+  - Centro de la estrella cotiloidea.
+  - Extremo del radio posterior.
+  - **[[Os-Acetabuli]]** (hueso cotiloideo, *descrito por ALBINUS*): lámina cuadrilátera en la parte anterosuperior de la cavidad y pestaña cotiloidea (entre ilion y pubis); aparece a los 12 años; representado en el adulto por la espina del pubis.
+
+### Cronología de soldadura
+
+- Pubis + isquion: 10–12 años.
+- Isquion + ilion: 12–13 años.
+- Pubis + ilion: 15–16 años.
+- Puntos complementarios (excluida la cresta ilíaca): 15–20 años.
+- Cresta ilíaca: definitiva a los 24–25 años.
+- Os acetabuli: 15–18 años (algunas persisten en el adulto).
+
+---
+
+## Variedades anatómicas
+
+No obstante la morfología habitual, VERNEAU señaló varias variaciones de interés. Desde el punto de vista clínico, la persistencia del cartílago en Y puede encontrarse en pelvis de enanas distiroideas, con verticalidad característica del ala ilíaca y del agujero obturador.
+
+Variaciones principales descritas:
+
+- **Prolongaciones apofisarias sacroilíacas**: delante de la sínfisis sacroilíaca; forman pequeñas articulaciones accesorias entre sacro y coxal.
+- **Espolón óseo sacrocoxal**: soldado a ambos huesos; probable resultado de la osificación de los ligamentos sacroilíacos anteriores.
+- **Eminencia accesoria para el arco femoral**: por dentro de la EIAS, en el labio interno de la cresta.
+- **[[Tuberculo-Supracotiloideo]]**: sustituye al canal rugoso supracotiloideo; inserción del tendón reflejo del recto anterior.
+- **[[Canal-Subcotiloideo]]**: por debajo de la cavidad cotiloidea; paso del obturador externo.
+- **Surco preauricular del coxal**: rodea el borde inferior de la carilla auricular; descrito por Zaaijer; aparece con frecuencia variable según la raza (más constante en pelvis javanesas e indias); relacionado con el ligamento sacroilíaco anterior o con el trayecto de la arteria hipogástrica (Verneau).
+
+#### Huesos supernumerarios del pie (variedades del miembro inferior catalogadas en este capítulo)
+
+![FIG.477](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.477_Hueso_tibial_externo_in_situ_segun_Pfitzner_._1_escafoides_con_2_su_cavldad_glen.png)
+> *Hueso tibial externo in situ (Pfitzner): variedad supernumeraria del escafoides tarsiano, relevante en el diagnóstico diferencial con fracturas del escafoides.*
+
+![FIG.479](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.479_Hueso_trigono_visto_por_su_parte_posterior_T.png)
+> *Hueso trígono posterior del astrágalo (T.): pieza supernumeraria en el polo posterior, fuente de conflicto posterior en bailarines y deportistas.*
+
+![FIG.482](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.482_Hueso_intermetatarsiano_segun_Pfitzner.png)
+> *Hueso intermetatarsiano (Pfitzner): pieza supernumeraria entre metatarsianos, catalogada dentro de las variedades de osteología del miembro inferior.*
+
+![FIG.483](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.483_Hueso_peroneo_segun_Mouchet_y_Moutier.png)
+> *Hueso peroneo (Mouchet y Moutier): variedad supernumeraria lateral del pie, en relación con el tendón del peroneo largo.*
+
+![FIG.484](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.484_Hueso_vesaliano_segun_Mouchet_y_Moutier.png)
+> *Hueso vesaliano (Mouchet y Moutier): sesamoideo supernumerario en la base del 5.º metatarsiano, a distinguir de fractura por avulsión en urgencias.*

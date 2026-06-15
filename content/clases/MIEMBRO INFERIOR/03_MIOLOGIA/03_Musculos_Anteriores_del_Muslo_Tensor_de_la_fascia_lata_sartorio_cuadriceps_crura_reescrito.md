@@ -1,439 +1,231 @@
 ---
-subtema: "Músculos Anteriores del Muslo — Tensor de la fascia lata, sartorio, cuádriceps crural"
-seccion: "03_MIOLOGIA"
-fuente: "Testut & Latarjet — Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, miologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
-# Músculos Anteriores del Muslo — Tensor de la fascia lata, sartorio, cuádriceps crural
+# Músculos Anteriores del Muslo — Tensor de la Fascia Lata, Sartorio y Cuádriceps Crural
 
-<!-- meta: tipo=texto | seccion=MIOLOGIA | figura=no -->
+## Clasificación regional
 
-## Músculos del muslo
+Los [[Musculos-Del-Muslo]] se agrupan en dos regiones según la situación de los tabiques intermusculares:
 
-Los músculos del muslo son once.
+- **Región anteroexterna** — [[Tensor-De-La-Fascia-Lata]], [[Sartorio]] y [[Cuadriceps-Crural]]
+- **Región posterointerna** — recto interno, pectíneo, tres aductores, bíceps crural, semitendinoso y semimembranoso
 
-Se agrupan en dos regiones:
+Esta clasificación binaria refleja las homologías con los músculos del brazo y es coherente con la fisiología articular.
 
-- [[Región Anteroexterna del Muslo]];
-- [[Región Posterointerna del Muslo]].
+---
 
-Esta división se basa en la disposición de los tabiques intermusculares y en la función articular.
+## 1. Tensor de la Fascia Lata
 
-La región anteroexterna comprende:
+Situado en la parte superior y externa del muslo, el **[[Tensor-De-La-Fascia-Lata]]** es un músculo aplanado y delgado, carnoso por arriba y tendinoso por abajo, que se extiende desde el [[Hueso-Coxal]] hasta la [[Tibia]].
 
-- [[Tensor de la Fascia Lata]];
-- [[Sartorio]];
-- [[Cuádriceps Crural]] o [[Músculo Extensor de la Pierna]].
+![FIG.1007](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1007_Musculos_de_la_region_anterior_del_muslo._capa_superficial.png)
+> *Capa superficial de la región anterior del muslo: muestra el tensor de la fascia lata (8) con su continuación en la cinta de Maissiat (6), junto al sartorio (5) y las porciones del cuádriceps.*
 
-# 1. Tensor de la fascia lata
+### Inserciones
 
-El **[[Tensor de la Fascia Lata]]** está situado en la parte superior y externa del muslo.
+#### Origen (superior)
+- **Borde externo de la cresta ilíaca**, en el tramo que limita la [[Espina-Iliaca-Anterosuperior]]
+- **Cara externa de la espina ilíaca anterosuperior** y la escotadura inferior a ella
+- **[[Aponeurosis-Glutea]]** y cara anterior del [[Gluteo-Mediano]]
 
-Es aplanado y delgado, carnoso por arriba y tendinoso por abajo.
+#### Terminación (inferior)
+- Fibras descendentes convergen en fascículos tendinosos que se entremezclan en la [[Aponeurosis-Femoral]]
+- Inserción definitiva: **cara anterior de la tuberosidad externa de la tibia**, inmediatamente por encima del tibial anterior
+- Algunos fascículos alcanzan el **borde externo de la rótula**; otros se fusionan oblicuamente con el **tabique intermuscular externo** y con él llegan al fémur
 
-Se extiende desde el hueso coxal hasta la tibia.
+Al fusionarse con la aponeurosis femoral, las fibras tendinosas forman en la cara externa del muslo la ***cinta de Maissiat*** (o **[[Ligamento-Iliotibial]]**), tirilla longitudinal de 3-4 cm de anchura. Según [[Maissiat]], este refuerzo contribuye al equilibrio del cuerpo sobre un solo pie: al inclinarse el tronco hacia el lado contrario, la cinta se pone tensa y «aguanta el cuerpo». Asimismo, el [[Gluteo-Mayor]], al ceder algunas de sus fibras a la cinta, prolonga su acción hasta la tibia.
 
-## Inserciones
+![FIG.1008](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1008_.png)
+> *Inserciones inferiores del bíceps crural y el tensor de la fascia lata en la cara externa de la rodilla; permite apreciar la relación de la cinta de Maissiat con la cabeza del peroné y la rótula.*
 
-Se inserta por arriba:
+### Relaciones
+- **Cara superficial**: aponeurosis y piel en toda su extensión
+- **Cara profunda**: cubre sucesivamente el [[Gluteo-Mediano]], el [[Recto-Anterior]] del muslo y el [[Vasto-Externo]]
 
-- en la porción externa de la cresta ilíaca próxima a la espina ilíaca anterosuperior;
-- en la parte externa de la [[Espina Ilíaca Anterosuperior]];
-- en la escotadura situada por debajo de esta espina;
-- en la aponeurosis glútea;
-- en la parte anterior del [[Glúteo Mediano]].
+### Vascularización e inervación
 
-Desde allí, sus fibras descienden hacia abajo y algo atrás.
+En cuanto a su vascularización, está asegurada por un ramo importante de la **[[Circunfleja-Externa]]**, rama de la arteria femoral profunda. Por su parte, la inervación proviene de un ramo del **[[Nervio-Gluteo-Superior]]** (rama del plexo sacro), que penetra en el músculo por su cara profunda en la parte media y cerca del borde posterior.
 
-Terminan en fascículos tendinosos que se mezclan con la aponeurosis femoral.
+### Acción
+1. Pone tensa la parte externa de la [[Fascia-Lata]] (aponeurosis femoral), tirando de ella hacia arriba
+2. Abduce el muslo imprimiéndole una ligera rotación interna
+3. Inclina la pelvis hacia su lado
+4. Mantiene el equilibrio en apoyo monopodal, en sinergia con glúteos mayor y menor
 
-Estos fascículos se fijan principalmente en la cara anterior de la tuberosidad externa de la tibia, por encima del [[Tibial Anterior]].
+### Variaciones
 
-Algunos fascículos alcanzan el borde externo de la rótula.
+[[Testut]] observó el tensor constituido por dos fascículos distintos. Puede recibir fascículos supernumerarios del ligamento de Falopio o de la aponeurosis abdominal. Su ausencia fue descrita una vez por [[Gruber]].
 
-Otros se dirigen oblicuamente hacia dentro, se fusionan con el tabique intermuscular externo y terminan en el fémur.
+---
 
-## Cinta de Maissiat
+## 2. Sartorio
 
-Al fusionarse con la fascia lata, las fibras tendinosas del tensor forman una banda longitudinal resistente: el **[[Ligamento Iliotibial]]** o **[[Cinta de Maissiat]]**.
+El más superficial de la región, el **[[Sartorio]]** es una cinta muscular larga y ancha que une el ilion con la extremidad superior de la tibia. Su nombre deriva del latín *sartorius* (sastre), denominación dada por el anatomista [[Spiegel]] debido a la posición que adoptan los sastres al coser.
 
-Mide aproximadamente 3 a 4 cm de ancho.
+### Inserciones
 
-Esta cinta contribuye al equilibrio del cuerpo cuando el apoyo se realiza sobre un solo pie.
+#### Origen (superior)
+- Fibras aponeuróticas cortas en la **[[Espina-Iliaca-Anterosuperior]]** y la parte superior de la escotadura subyacente
 
-El glúteo mayor, al insertarse también en ella, prolonga su acción hasta la tibia.
+#### Trayecto y terminación (inferior)
 
-## Relaciones
+Desde el origen, el sartorio se dirige oblicuamente hacia abajo, adentro y atrás, cruzando diagonalmente la cara anterior del muslo. Termina en la **cara interna de la extremidad superior de la tibia**, por delante de la tuberosidad interna.
 
-Superficialmente, el tensor se relaciona con:
+En la zona de inserción distal, el tendón del sartorio se une con los del **[[Recto-Interno]]** y del **[[Semitendinoso]]** formando la ***[[Pata-De-Ganso]]***, estructura aponeurótica con ramas divergentes organizada en dos planos:
 
-- la aponeurosis;
-- la piel.
+- **Plano superficial**: expansión del tendón del sartorio, fusionada parcialmente con la aponeurosis femoral
+- **Plano profundo**: tendones del recto interno (anterior) y semitendinoso (posterior), separados del plano anterior por tejido celular laxo
 
-Por su cara profunda cubre sucesivamente:
+Entre el plano superficial y el **ligamento lateral interno** de la rodilla se interpone una **bolsa serosa constante**: la *bolsa serosa de la pata de ganso*.
 
-- el glúteo mediano;
-- el recto anterior del muslo;
-- el vasto externo.
+![FIG.1009](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1009_Los_dos_planos_tendinosos_de_la_pata_de_ganso_y_la_bolsa_serosa_de_la_pata_de_ga.png)
+> *Los dos planos tendinosos de la pata de ganso vistos por la cara interna de la rodilla; la bolsa serosa entre el plano superficial y el ligamento lateral interno es relevante en patología de rodilla (bursitis anserina).*
 
-## Vascularización
+### Relaciones
 
-Está irrigado por un ramo importante de la [[Arteria Circunfleja Femoral Externa]], rama de la femoral profunda.
+- **Cara anterior**: aponeurosis y piel
+- **Cara posterior** (de arriba a abajo): recto anterior, psoasiliaco, pectíneo, aductor mediano, vasto interno y cara interna de la articulación de la rodilla
 
-## Inervación
+Tres filetes nerviosos denominados **ramos perforantes** atraviesan de atrás a delante el cuerpo del sartorio (descritos con el nervio crural). Además, el sartorio actúa como **músculo satélite** de la arteria femoral:
 
-Está inervado por un ramo del **[[Nervio Glúteo Superior]]**.
+- *Tercio superior*: forma el lado externo del **[[Triangulo-De-Scarpa]]** (lado interno = primer aductor; base = arco femoral; vértice = convergencia de ambos músculos). La arteria femoral recorre este triángulo verticalmente.
+- *Tercio medio*: el sartorio cubre la arteria, que luego se separa de su cara profunda y pasa a su borde externo.
 
-Este ramo penetra por la cara profunda del músculo, cerca de su borde posterior.
+En resumen, la arteria femoral pasa sucesivamente por **fuera**, luego **por delante** y finalmente **por dentro** del sartorio.
 
-## Acción
+![FIG.1010](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1010_Musculos_de_la_region_anterior_del_muslo_capa_profunda.png)
+> *Capa profunda de la región anterior del muslo: el sartorio (5) y su relación con el psoasiliaco, el pectíneo y las inserciones del recto anterior.*
 
-El tensor de la fascia lata:
+### Vascularización e inervación
 
-- tensa la fascia lata;
-- abduce el muslo;
-- imprime al muslo una ligera rotación medial;
-- inclina la pelvis hacia su lado;
-- contribuye al equilibrio en apoyo monopodal.
+En cuanto a su vascularización, el sartorio recibe numerosas arterias: la superior (que acompaña al nervio superior) proviene generalmente de la femoral superficial, igual que las medias (2-3); las inferiores nacen de la femoral a la altura del **[[Conducto-De-Hunter]]**. Existen anastomosis intramusculares importantes. La inervación proviene de ramos múltiples del **[[Nervio-Musculocutaneo-Externo]]**, una de las ramas del nervio crural, tanto por ramas motrices directas como por los ramos perforantes.
 
-Durante la marcha, actúa sinérgicamente con los glúteos para mantener el centro de gravedad sobre el punto de apoyo.
+### Acción
+1. Flexión de la pierna sobre el muslo
+2. Flexión del muslo sobre la pelvis
+3. Abducción y rotación externa del muslo, con el talón dirigido hacia dentro (posición de sastre)
 
-## Variedades
+### Variaciones
 
-Puede estar formado por dos fascículos.
+[[Meckel]] observó su ausencia. [[Kelsch]] lo describió con dos vientres unidos por tendón intermedio. [[Poirier]] lo halló duplicado en toda su extensión o solo en la parte inferior. [[Testut]] vio en varias ocasiones prolongaciones de las inserciones sobre el arco femoral. Con el nombre de *músculo safeno*, [[Buxter-Tybie]] describió un fascículo supernumerario que formaba un arco dentro del triángulo de Scarpa rodeando la vena safena interna.
 
-Puede recibir fascículos supernumerarios:
+---
 
-- del ligamento inguinal;
-- de la aponeurosis abdominal por encima de la cresta ilíaca.
+## 3. Cuádriceps Crural
 
-Su ausencia es excepcional.
+Situado en el plano anterior del muslo, el **[[Cuadriceps-Crural]]** está constituido por cuatro porciones musculares que, distintas en su origen, convergen en una inserción inferior común sobre la [[Rotula]] y el ligamento rotuliano. Es el principal extensor de la pierna, de ahí que algunos autores lo denominen *músculo extensor de la pierna*.
 
-# 2. Sartorio
+Las cuatro porciones son:
+- **[[Recto-Anterior]]**: asciende hasta la pelvis
+- **[[Vasto-Externo]]**: se origina en el fémur, cara externa
+- **[[Vasto-Interno]]**: se origina en el fémur, cara interna
+- **[[Crural]]** (vasto intermedio): en plano profundo, entre los dos vastos
 
-El **[[Sartorio]]** es el músculo más superficial de la región anteroexterna del muslo.
+![FIG.1011](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1011_Cuadriceps_crural.png)
+> *Vista anterior del cuádriceps crural completo: muestra las cuatro porciones con sus inserciones en rótula y tuberosidad anterior de la tibia.*
 
-Es una cinta muscular larga y ancha que une el ilion con la extremidad superior de la tibia.
+![FIG.1012](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1012_Cuadriceps_crural.png)
+> *Cuádriceps crural tras resecar el recto anterior: expone el crural (11) subyacente entre el vasto externo (9) y el vasto interno (10).*
 
-## Inserciones
+### Inserciones superiores
 
-Se inserta por arriba, mediante fibras aponeuróticas cortas:
+#### a) Recto anterior
+- **[[Espina-Iliaca-Anteroinferior]]**: por el *tendón directo* (redondeado, vertical)
+- **Ceja cotiloidea superior**: por el *tendón reflejo* (expansión fibrosa plana, adherida además a la cápsula de la cadera)
 
-- en la [[Espina Ilíaca Anterosuperior]];
-- en la parte superior de la escotadura situada por debajo.
+Según [[Williams]], la inserción cotiloidea es la real y el tendón espinillaco es accesorio.
 
-Desde allí cruza diagonalmente la cara anterior del muslo.
+#### b) Vasto externo
+- Bordes anterior e inferior del **[[Trocanter-Mayor]]**
+- Línea rugosa entre el trocánter mayor y la línea áspera
+- Parte superior del labio externo de la **[[Linea-Aspera]]**
+- Tendón del glúteo mayor y tabique intermuscular externo
+- Cara anterior y externa del fémur en sus tres cuartos superiores
 
-Se dirige hacia abajo, adentro y atrás.
+#### c) Vasto interno
+- Labio interno de la línea áspera
+- Línea oblicua desde la línea áspera al **[[Trocanter-Menor]]**
+- Las inserciones se establecen por una hoja tendinosa aponeurótica que también da inserción a los fascículos aductores
 
-Termina en la parte interna de la extremidad superior de la tibia, por delante de la tuberosidad interna.
+#### d) Crural
+- Parte inferior del labio externo de la línea áspera (fibras confunden con las del vasto externo)
+- Caras anterior y externa del fémur en sus tres cuartos superiores
+- Los fascículos convergen en una ancha aponeurosis de inserción en la superficie anterior del músculo, fusionada en gran parte con el vasto interno
 
-## Pata de ganso
+### Inserciones inferiores
 
-El tendón terminal del sartorio forma, con los tendones del [[Recto Interno]] y del [[Semitendinoso]], la **[[Pata de Ganso]]**.
+Las cuatro porciones convergen hacia la rótula y si bien sus fibras se fusionan parcialmente, siempre es posible distinguirlas. En la rótula el cuádriceps forma **tres hojas superpuestas de delante a atrás**:
 
-Esta estructura presenta dos planos:
+- **Hoja superficial**: tendón del recto anterior (fibras superficiales cruzan la cara anterior de la rótula y continúan en el [[Ligamento-Rotuliano]])
+- **Hoja media**: fusión de los tendones del vasto externo e interno (fibras más altas en la base de la rótula, más bajas en los bordes)
+- **Hoja profunda**: tendón del crural (aplanado, en la base de la rótula, detrás de los vastos)
 
-- superficial: expansión del tendón del sartorio, parcialmente fusionada con la aponeurosis femoral;
-- profundo: tendones del recto interno y del semitendinoso.
+Además, las fibras tendinosas del recto anterior y los vastos se prolongan en la ***[[Expansion-Cuadricipital]]***, lámina fibrosa que:
+- Pasa por delante de la rótula sin adherirse a ella, con fibras oblicuas cruzadas de los vastos
+- Está reforzada lateralmente por los **ligamentos rotuliano accesorios** (de la rótula a la tibia)
+- En el lado interno se une al ligamento lateral interno y al borde interno de la rótula y del ligamento rotuliano
+- En el lado externo se fusiona con la aponeurosis femoral y el tendón del tensor de la fascia lata
 
-Entre ambos planos hay tejido celular laxo.
+La terminación del cuádriceps comprende, en resumen: (1) inserciones tendinosas en la base de la rótula; (2) la expansión cuadricipital; (3) el ligamento rotuliano fijado a la tuberosidad anterior de la tibia. La rótula es un **hueso sesamoideo** incluido en el aparato ligamentoso anterior de la rodilla.
 
-Entre el plano superficial y el ligamento lateral interno de la rodilla se interpone la **[[Bolsa Serosa de la Pata de Ganso]]**.
+![FIG.1013](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1013_Region_rotuliana_plano_subaponeurotico._Insercion_inferior_del_cuadriceps_T.-J.png)
+> *Plano subaponeurótico de la región rotuliana: detalla la inserción inferior del cuádriceps y la disposición de los vastos en relación a la rótula.*
 
-## Relaciones
+![FIG.1014](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1014_Region_rotuliana_plano_esqueletico._Inserciones_inferiores_del_cuadriceps_T.-J.png)
+> *Plano esquelético de la región rotuliana: muestra el fondo de saco subaponeurótico, los ligamentos rotuliano accesorios y la disposición de la cápsula articular.*
 
-El sartorio presenta una cara anterior y una cara posterior.
+![FIG.1015](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1015_Inserciones_inferiores_del_cuadriceps.png)
+> *Esquema de las inserciones inferiores del cuádriceps y corte horizontal: ilustra los tres planos tendinosos (recto anterior, vastos, crural) en relación a la rótula.*
 
-La cara anterior se relaciona con la aponeurosis y la piel.
+### Relaciones
 
-La cara posterior cubre, de arriba abajo:
+#### Recto anterior
+- **Cara anterior** (arriba): cubierto por glúteo menor, tensor de la fascia lata, psoasiliaco y sartorio
+- **Cara anterior** (abajo): aponeurosis y piel
+- **Cara posterior**: cubre la articulación de la cadera; más abajo descansa en el canal formado por los vastos y el crural
 
-- el [[Recto Anterior del Muslo]];
-- el [[Psoas Ilíaco]];
-- el [[Pectíneo]];
-- el [[Aductor Mediano]];
-- el [[Vasto Interno]];
-- la parte interna de la articulación de la rodilla.
+#### Vastos y crural (conjunto)
+Los vastos y el crural se enrollan alrededor de la diáfisis femoral: vasto externo hacia fuera, vasto interno hacia dentro, crural en plano profundo. Además:
+- **Cara profunda**: cubre la diáfisis femoral (excepto la línea áspera, destinada a aductores y bíceps corto)
+- **Cara superficial**: relacionada con glúteo mayor, tensor de la fascia lata, sartorio y recto anterior
+- **Hacia atrás y afuera**: relaciones con las porciones del bíceps
+- **Hacia atrás y adentro**: forman con los aductores un canal profundo por el que corren arteria y vena femorales
 
-Tres filetes nerviosos perforantes atraviesan el sartorio de atrás adelante.
+![FIG.1016](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1016_Cuadriceps_crural_visto_en_un_corte_transversal_que_pasa_a_18_centimetros_por_de.png)
+> *Corte transversal del muslo a 18 cm por debajo del trocánter: expone la disposición concéntrica del cuádriceps en torno al fémur y su relación con los vasos femorales mediales.*
 
-## Relaciones con la arteria femoral
+### Músculo tensor de la sinovial de la rodilla (subcrural)
 
-El sartorio es músculo satélite de la [[Arteria Femoral]].
+El **[[Subcrural]]** (descrito por primera vez por [[Dupre]] en 1699) consiste en uno o dos fascículos que se desprenden de la cara anterior del fémur en su tercio inferior y terminan en el **fondo de saco superior de la sinovial de la rodilla**. Si bien puede ser independiente, más a menudo está unido de forma íntima con el crural. Al contraerse junto al cuádriceps, atrae hacia arriba el fondo de saco sinovial, impidiendo que sea pellizcado durante la extensión brusca de la pierna.
 
-En su tercio superior forma el lado externo del [[Triángulo de Scarpa]].
+### Vascularización
 
-La arteria femoral recorre este triángulo verticalmente.
+En cuanto a su vascularización, el cuádriceps es irrigado principalmente por la **[[Arteria-Del-Cuadriceps]]**, con excepción del vasto interno:
 
-En el tercio medio, el sartorio cubre la arteria.
+- **Recto anterior**: dos arterias principales (superior e inferior); la inferior ocupa posición axial (*arteria axil del recto anterior*). Anastomosis intramusculares reducidas. Recibe además ramos de la circunfleja externa.
+- **Vasto externo**: ramos de la circunfleja externa (porción superointerna), de la arteria del cuádriceps (parte interna superior) y ramos perforantes (parte externa)
+- **Vasto interno**: arteria *superior* (femoral superficial, sigue al nervio), arteria *mediana* (nacida por debajo del conducto de Hunter) y arteria *inferior* (del conducto de Hunter)
+- **Crural**: dos vasos — uno externo (arteria del cuádriceps) y uno emanado de la femoral profunda
 
-Más abajo, la arteria se separa de la cara profunda del músculo y se sitúa cerca de su borde externo.
+### Inervación
 
-En conjunto, el sartorio cruza la arteria femoral: primero queda por fuera, luego por delante y finalmente por dentro de ella.
+Las cuatro porciones reciben los ***nervios del cuádriceps*** del **[[Nervio-Crural]]**, rama terminal del [[Plexo-Lumbar]]. El tensor de la sinovial recibe su ramo del mismo nervio crural, proveniente ordinariamente de la rama destinada al músculo crural.
 
-## Vascularización
+![FIG.1017](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1017_Inervacion_del_cuadriceps.png)
+> *Distribución de los nervios del cuádriceps desde el nervio crural: muestra las ramas para el recto anterior, vasto externo, crural y vasto interno.*
 
-Recibe numerosas arterias:
+### Acción
 
-- una arteria superior, generalmente procedente de la femoral superficial;
-- dos o tres arterias medias, también de origen femoral;
-- arterias inferiores, nacidas de la femoral a la altura del conducto de Hunter.
+El cuádriceps tiene como **misión principal** la extensión de la pierna sobre el muslo. Accesoriamente, el recto anterior flexiona el muslo sobre la pelvis (o la pelvis sobre el muslo según cuál sea el punto fijo). Cabe destacar que el fascículo subcrural, al contraerse sincrónicamente, evita el pinzamiento de la sinovial durante la extensión brusca.
 
-Existen anastomosis intramusculares importantes.
+### Variaciones
 
-## Inervación
-
-Está inervado por ramos del [[Nervio Crural]], en especial por el [[Nervio Musculocutáneo Externo]].
-
-La inervación puede llegar por ramos motores directos o por ramos perforantes.
-
-## Acción
-
-El sartorio:
-
-- flexiona la pierna sobre el muslo;
-- flexiona el muslo sobre la pelvis;
-- abduce el muslo;
-- rota lateralmente el muslo.
-
-Su acción coloca el miembro inferior en la postura clásica de los sastres, origen de su nombre.
-
-## Variedades
-
-Puede faltar.
-
-Puede dividirse en dos vientres unidos por un tendón intermedio.
-
-Puede duplicarse total o parcialmente.
-
-Puede presentar inserciones superiores accesorias en la eminencia iliopectínea o en el ligamento inguinal.
-
-Por abajo puede insertarse en la aponeurosis femoral, en la región interna de la rodilla o en el fémur cerca del cóndilo.
-
-Se ha descrito un fascículo accesorio llamado **[[Músculo Safeno]]**, relacionado con el triángulo de Scarpa y la vena safena interna.
-
-# 3. Cuádriceps crural
-
-El **[[Cuádriceps Crural]]** está situado en el plano anterior del muslo.
-
-Está formado por cuatro porciones musculares:
-
-- [[Recto Anterior del Muslo]];
-- [[Vasto Externo]];
-- [[Vasto Interno]];
-- [[Crural]].
-
-Estas porciones son distintas en su origen superior, pero se unen inferiormente para insertarse en la rótula y en el ligamento rotuliano.
-
-## 1. Inserciones superiores
-
-### Recto anterior
-
-El recto anterior ocupa la parte anterior y media del muslo.
-
-Se inserta en el coxal por dos tendones:
-
-- **[[Tendón Directo del Recto Anterior]]**, en la espina ilíaca anteroinferior;
-- **[[Tendón Reflejo del Recto Anterior]]**, en la parte superior de la ceja cotiloidea.
-
-El tendón reflejo se adhiere a la parte superior de la cápsula coxofemoral.
-
-### Vasto externo
-
-El vasto externo forma una masa ancha y plana aplicada a la diáfisis femoral.
-
-Se inserta:
-
-- en los bordes anterior e inferior del trocánter mayor;
-- en la línea rugosa que une el trocánter mayor con la línea áspera;
-- en la parte superior del labio externo de la línea áspera;
-- en el tendón del glúteo mayor;
-- en el tabique intermuscular externo;
-- en la cara anterior y externa del fémur, en sus tres cuartos superiores.
-
-### Vasto interno
-
-El vasto interno cubre la cara interna del fémur, aunque no se inserta directamente en ella.
-
-Se inserta:
-
-- en el labio interno de la línea áspera;
-- en la línea oblicua que va de la línea áspera al trocánter menor.
-
-Sus inserciones se hacen por una hoja tendinosa cuya cara opuesta da inserción a fascículos de los aductores.
-
-### Crural
-
-El crural descansa sobre las caras anterior y externa del fémur.
-
-Está situado entre ambos vastos, que lo cubren en gran parte.
-
-Se inserta:
-
-- en la parte inferior del labio externo de la línea áspera;
-- en las caras anterior y externa del fémur, en sus tres cuartos superiores.
-
-Sus fascículos se dirigen hacia una aponeurosis de inserción situada en la superficie anterior del músculo.
-
-Esta aponeurosis se fusiona parcialmente con el vasto interno.
-
-## 2. Inserciones inferiores
-
-Las cuatro porciones convergen hacia la rodilla.
-
-Sus fibras tendinosas se fusionan parcialmente, pero pueden distinguirse en la rótula.
-
-El tendón cuadricipital presenta tres hojas:
-
-- superficial, formada por el tendón del recto anterior;
-- media, formada por la fusión de los tendones de los vastos;
-- profunda, formada por el tendón del crural.
-
-El tendón del recto anterior termina en el borde anterior de la base de la rótula.
-
-Sus fibras superficiales continúan por la cara anterior de la rótula hacia el [[Ligamento Rotuliano]].
-
-Los vastos terminan en una hoja potente situada detrás del tendón del recto anterior.
-
-Las fibras más bajas se insertan en los bordes de la rótula y se prolongan en la **[[Expansión Cuadricipital]]**.
-
-El tendón del crural se inserta en la base de la rótula, por detrás de los vastos.
-
-## Expansión cuadricipital
-
-La **expansión cuadricipital** prolonga hacia abajo las fibras tendinosas del recto anterior y de los vastos.
-
-Pasa por delante de la rótula sin adherirse firmemente a ella.
-
-Está formada por fibras de los vastos que se entrecruzan diagonalmente delante de la rótula.
-
-A cada lado del ligamento rotuliano se refuerza por cintillas que van de la rótula a la tibia: los **[[Ligamentos Rotulianos Accesorios]]**.
-
-En el lado interno, la expansión se une al ligamento lateral interno de la rodilla y al borde interno de la rótula y del ligamento rotuliano.
-
-En el lado externo es menos manifiesta y se fusiona con:
-
-- la aponeurosis femoral;
-- el tendón del tensor de la fascia lata.
-
-En conjunto, la terminación del cuádriceps se realiza por:
-
-- inserciones tendinosas en la base de la rótula;
-- expansión cuadricipital;
-- ligamento rotuliano, que termina en la tuberosidad anterior de la tibia.
-
-La rótula queda incluida en estas formaciones fibrosas y funciona como hueso sesamoideo del aparato extensor.
-
-## 3. Relaciones
-
-### Recto anterior
-
-El recto anterior es relativamente superficial.
-
-Por arriba, su cara anterior está cubierta por:
-
-- el glúteo menor;
-- el tensor de la fascia lata;
-- el psoas ilíaco;
-- el sartorio.
-
-Por abajo se relaciona con la aponeurosis y la piel.
-
-Su cara posterior cubre primero la articulación coxofemoral.
-
-Más abajo descansa en un canal formado por los dos vastos y el crural.
-
-### Vastos y crural
-
-Los vastos y el crural rodean la diáfisis femoral:
-
-- el vasto externo por fuera;
-- el vasto interno por dentro;
-- el crural por debajo de ambos.
-
-Su cara profunda cubre casi toda la diáfisis femoral, excepto las zonas destinadas a los aductores y a la porción corta del bíceps.
-
-Su cara superficial se relaciona con:
-
-- el glúteo mayor;
-- el tensor de la fascia lata;
-- el sartorio;
-- el recto anterior;
-- la aponeurosis y la piel en los intervalos.
-
-Hacia atrás y afuera se relacionan con el bíceps femoral.
-
-Hacia atrás y adentro se relacionan con los aductores y forman con ellos un canal profundo para la arteria y la vena femorales.
-
-## 4. Tensor de la sinovial de la rodilla
-
-El **[[Tensor de la Sinovial de la Rodilla]]**, o **[[Subcrural]]**, es un pequeño músculo situado bajo los vastos y el crural.
-
-Está representado por uno o dos fascículos.
-
-Nace en la cara anterior del fémur, en su tercio inferior.
-
-Termina en el fondo de saco superior de la sinovial de la rodilla.
-
-Puede ser independiente, pero con mayor frecuencia está unido al crural o a los vastos.
-
-## 5. Vascularización
-
-El cuádriceps recibe principalmente ramas de la arteria del cuádriceps, con excepción parcial del vasto interno.
-
-El recto anterior recibe dos arterias principales:
-
-- superior;
-- inferior, de disposición axial.
-
-También recibe ramos accesorios de la circunfleja externa.
-
-El vasto externo recibe:
-
-- ramos de la circunfleja externa;
-- un ramo de la arteria del cuádriceps;
-- ramos perforantes.
-
-El vasto interno recibe tres arterias:
-
-- superior, procedente de la femoral superficial;
-- media, nacida por debajo del conducto de Hunter;
-- inferior, también relacionada con el conducto de Hunter.
-
-El crural recibe:
-
-- un vaso externo de la arteria del cuádriceps;
-- un vaso procedente de la femoral profunda.
-
-## 6. Inervación
-
-Las cuatro porciones del cuádriceps están inervadas por el [[Nervio Crural]].
-
-El subcrural también recibe un ramo del nervio crural, ordinariamente procedente de la rama destinada al crural.
-
-## 7. Acción
-
-La función principal del cuádriceps es extender la pierna sobre el muslo.
-
-Por esta razón recibe el nombre de **músculo extensor de la pierna**.
-
-El recto anterior, por su inserción ilíaca, también flexiona el muslo sobre la pelvis.
-
-Con el miembro fijo, puede flexionar la pelvis sobre el muslo.
-
-El subcrural eleva el fondo de saco superior de la sinovial de la rodilla durante la extensión.
-
-Así evita que la sinovial sea pellizcada en la extensión brusca.
-
-## Variedades
-
-El recto anterior puede recibir un fascículo de refuerzo desde la espina ilíaca anterosuperior.
-
-Puede faltar el tendón cotiloideo.
-
-El vasto externo y el vasto interno pueden dividirse en dos fascículos.
-
-La ausencia congénita del cuádriceps es excepcional.
-
-El tensor de la sinovial de la rodilla varía en volumen, número de fascículos, relación con los vastos o el crural y modo de unión con la sinovial.
+- **Recto anterior**: puede recibir un fascículo de la espina ilíaca anterosuperior; el tendón cotiloideo puede faltar; [[Testut]] observó las dos cabezas unidas por expansión bajo la cavidad cotiloidea; [[Macalister]] lo vio insertarse en la espina anterosuperior
+- **Vasto externo**: puede dividirse en dos fascículos distintos
+- **Vasto interno**: puede desdoblarse igualmente
+- **Ausencia congénita** del cuádriceps completo: observada por [[Hyrtl]] (1871) y [[Von-Vordal]] (1872)
+- **Subcrural**: variaciones notables en volumen, número de fascículos, relaciones con vastos o crural y modo de unión a la sinovial

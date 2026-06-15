@@ -1,93 +1,114 @@
 ---
-subtema: "Vías Anastomóticas del Miembro Inferior"
-seccion: "04_ANGIOLOGIA"
-fuente: "Testut & Latarjet — Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, angiologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
 # Vías Anastomóticas del Miembro Inferior
 
-## Vía arterial principal del miembro inferior
+## 1. Vía arterial principal
 
-### En el adulto
+### Disposición en el adulto
 
-- En el muslo y la rodilla la vía arterial es única: el **[[Tronco Fémoropoplíteo]]**.
-- En la pierna es doble:
-  - Vía anterior: [[Arteria Tibial Anterior]] y [[Arteria Pedia]].
-  - Vía posterior: [[Arteria Peronea]], [[Arteria Tibial Posterior]] y arterias plantares.
-- Ambas vías pueden suplirse mutuamente (DUBREUIL-CHAMBARDEL).
+La vía arterial principal del miembro inferior es única en el muslo y en la rodilla: el **[[Tronco-Femoro-Popliteo|tronco fémoro-poplíteo]]**. En la pierna se vuelve doble:
 
-### Disposición embrionaria
+- **Vía anterior** — [[Arteria-Tibial-Anterior|arteria tibial anterior]] + [[Arteria-Pedia|arteria pedia]]
+- **Vía posterior** (doble a su vez):
+    - [[Arteria-Peronea|arteria peronea]]
+    - [[Arteria-Tibial-Posterior|arteria tibial posterior]] y [[Arterias-Plantares|arterias plantares]]
 
-La disposición adulta no es una adquisición secundaria — el tipo embrionario es diferente.
+Cabe destacar que **DUBREUIL-CHAMBARDEL** demostró el equilibrio funcional entre ambas vías, capaces de suplirse mutuamente ante la obliteración de una de ellas.
 
-- En el embrión, la [[Arteria Hipogástrica]] irriga directamente el conjunto del miembro; la **[[Arteria Isquiática]]** es la arteria primitiva principal y llega hasta el extremo del miembro en situación axil posterior.
-- La [[Arteria Femoral]] es en ese momento solo una colateral de la arteria umbilical, destinada a la cara anterior del muslo.
-- En el curso del desarrollo, la arteria isquiática regresa y la arteria femoral se hace predominante, continuándose directamente con la poplítea.
-- Esto explica que la vía arterial principal pase del plano axil posterior (embrionario) al plano anterior y medial (adulto), y que en algunos casos persista un conducto anastomótico entre la isquiática y la poplítea (regresión incompleta).
+### Tipo embrionario y su significado
 
----
+La disposición adulta no es originaria sino adquirida. En el embrión, la **[[Arteria-Isquiatica|arteria isquiática]]** — rama de la [[Arteria-Hipogastrica|arteria hipogástrica]] — constituye la *arteria primitiva principal*, de situación axil posterior, que irriga todo el miembro. La [[Arteria-Femoral|arteria femoral]] en ese estadio es apenas una colateral de la arteria umbilical destinada a la cara anterior del muslo (arteria safena mayor).
 
-## Vías anastomóticas secundarias
-
-Son las que permiten el restablecimiento de la circulación cuando se obstruye o liga la vía principal.
-
-### Ideas clásicas
-
-Los anatomistas clásicos (SCARPA, CRUVEILHIER; luego LANGER) establecieron que el restablecimiento circulatorio se produce mediante la **circulación colateral por anastomosis por inosculación**. Se distinguen dos tipos:
-
-- **Anastomosis por inosculación verdaderas**: vías colaterales de grueso calibre.
-- **Anastomosis retiformes**: ramillas finas y numerosas, principalmente periarticulares.
-
-Las vías clásicas descritas son:
-
-**1. Anastomosis en la articulación de la cadera — Círculo Peritroncal Superior**
-- Círculo arterial alrededor del extremo superior del fémur.
-- Recibe ramas de la [[Arteria Isquiática]] por arriba; comunica con la arteria circunfleja externa de la cadera, que a su vez se une a la [[Arteria Obturatriz]] por ramos musculares o directos.
-
-**2. Anastomosis en los músculos del muslo**
-- En la cara posterior del muslo se forma un sistema anastomótico vertical:
-  - Por arriba: arteria isquiática, [[Arteria Glútea]] y rama glútea de la [[Arteria Pudenda Interna]].
-  - En la parte media: anastomosis de las dos arterias circunflejas y las perforantes de la femoral profunda.
-  - Por abajo: ramas musculares de la poplítea y la arteria anastomótica magna.
-- Se considera clásicamente la más importante para el restablecimiento circulatorio tras la ligadura de la femoral.
-
-**3. Anastomosis en la capa subcutánea**
-- La red arterial superficial contribuye por las anastomosis de la arteria circunfleja ilíaca superficial y la arteria subcutánea abdominal con las arterias parietales abdominales.
-- También participan las anastomosis de las arterias pudendas externas con sus homólogas contralaterales.
-
-**4. Anastomosis a lo largo del nervio ciático**
-- QUÉNU y LEJARS describieron ramos arteriales periódicos al [[Nervio Ciático]], procedentes de la isquiática y de las perforantes, que forman una vía arterial vertical coadyuvante.
-
-**5. Anastomosis por persistencia de disposición embrionaria**
-- En algunos casos, la arteria isquiática voluminosa desciende por la cara posterior del muslo y desemboca en la poplítea — persistencia del tipo embrionario. En estos casos la arteria femoral es delgada.
+En el curso del desarrollo, la arteria isquiática regresa mientras la femoral se hace predominante y se continúa directamente con la [[Arteria-Poplitea|poplítea]]. Esto explica que la vía principal, primitivamente axil y posterior, pase en el adulto al plano anterior y medial. Asimismo, explica que en ciertos casos persista en la cara posterior un conducto arterial anastomótico entre la isquiática y la poplítea: regresión incompleta de la disposición embrionaria.
 
 ---
 
-### Ideas actuales
+## 2. Vías secundarias y restablecimiento circulatorio
 
-Investigaciones experimentales y radiográficas (con inyección del sistema arterial) modificaron la teoría clásica (RASSAT, SALMON):
+Las **vías secundarias** son las que, ante la obstrucción de la vía principal, permiten el restablecimiento de la circulación y previenen la isquemia grave, legitimando la ligadura de la femoral.
 
-**Crítica a las anastomosis macroscópicas por inosculación**
+### Ideas clásicas — Anastomosis por inosculación
 
-- La disección de cadáveres inyectados muestra que las ramas arteriales musculares se dividen hasta ser indiscernibles; las anastomosis por inosculación son rarísimas.
-- La disección de miembros con ligadura de femoral practicada en vida no reveló las anastomosis macroscópicas clásicas.
-- Los experimentos en perros con ligadura de la femoral confirmaron la extrema rareza de las anastomosis macroscópicas.
-- Sin embargo, investigaciones de SALMON y colaboradores, así como las de los autores, afirman que las anastomosis por inosculación sí existen y desempeñan un papel importante.
-- Las **zonas peligrosas** (donde la ligadura amenaza producir isquemia grave) son más numerosas en el miembro inferior que en el superior; según SALMON: arteria ilíaca primitiva, femoral primitiva cerca de su bifurcación, femoral superficial y poplítea por encima de los gemelos.
+Los anatomistas **SCARPA** y **CRUVEILHIER** estudiaron las anastomosis entre el sistema femoral y el sistema de la arteria hipogástrica. **LANGER** postuló que solo las anastomosis macroscópicas de gran calibre son funcionalmente relevantes, dando origen a la teoría clásica: *el restablecimiento circulatorio se efectúa por circulación colateral a través de anastomosis por inosculación*. Se distinguen dos tipos morfológicos:
+
+- **[[Anastomosis-Por-Inosculacion|Anastomosis por inosculación verdaderas]]** — vías colaterales de calibre principal
+- **[[Anastomosis-Retiformes|Anastomosis retiformes]]** — ramillas finas y numerosas, predominantes cerca de las articulaciones
+
+#### Vías colaterales clásicas
+
+##### A. Círculo peritroncal superior (articulación de la cadera)
+
+En la región coxofemoral existe el **[[Circulo-Peritroncal-Superior|círculo peritroncal superior]]**, red anastomótica alrededor del extremo proximal del fémur, con dos sectores:
+
+- **Sector externo** — arterias circunflejas; recibe ramas de la isquiática por arriba y comunica con la circunfleja externa por abajo
+- **Sector interno** — unido a la [[Arteria-Obturatriz|arteria obturatriz]] mediante ramos anastomóticos musculares o directos
+
+##### B. Anastomosis musculares del muslo
+
+En la cara posterior del muslo se organiza una **vía secundaria vertical** que se considera clásicamente la más importante. Está constituida por tres niveles:
+
+- **Proximal** — [[Arteria-Isquiatica|arteria isquiática]], [[Arteria-Glutea|arteria glútea]] y rama glútea de la [[Arteria-Pudenda-Interna|arteria pudenda interna]]
+- **Medio** — anastomosis de las dos arterias [[Arterias-Circunflejas|circunflejas]] y las [[Arterias-Perforantes|arterias perforantes]]
+- **Distal** — arterias musculares de la poplítea y la [[Anastomosis-Magna|anastomosis magna]]
+
+Las ramas musculares destinadas a glúteos, músculos pelvitrocantéreos, isquiotibiales y aductores se anastomosan de forma constante y contribuyen a esta vía vertical.
+
+##### C. Anastomosis subcutáneas
+
+La red arterial superficial contribuye mediante:
+
+- Anastomosis de la [[Arteria-Circunfleja-Iliaca-Superficial|arteria circunfleja ilíaca superficial]] y la arteria subcutánea abdominal con las arterias de la pared abdominal
+- Anastomosis de las [[Arterias-Pudendas-Externas|arterias pudendas externas]] con las homólogas del lado opuesto en la región genital
+
+##### D. Anastomosis a lo largo del nervio ciático
+
+**QUÉNU y LEJARS** demostraron que ramas arteriales procedentes de la isquiática y de las perforantes llegan periódicamente al [[Nervio-Ciatico|nervio ciático]], se anastomosan entre sí y constituyen una vía arterial vertical adicional que concurre al restablecimiento de la circulación.
+
+##### E. Persistencia de la disposición embrionaria
+
+Variación anatómica ocasional: la arteria isquiática voluminosa desciende verticalmente por la cara posterior del muslo y desemboca en la poplítea; en estos casos la femoral es delgada. Representa la persistencia del tipo embrionario.
 
 ---
 
-## Mecanismo real del restablecimiento circulatorio
+### Ideas actuales — Revisión del mecanismo clásico
 
-### Fase inmediata
+Gracias a estudios experimentales y a la radiografía tras inyección del sistema arterial, las ideas clásicas han sido modificadas sensiblemente.
 
-- El restablecimiento inicial no se produce por anastomosis macroscópicas.
-- Los verdaderos agentes son las **arteriolas y capilares intramusculares**: las ramas arteriales que penetran en los músculos se resuelven en una tupida red arteriolar intramuscular a través de la cual se comunican los segmentos arteriales. El músculo actúa como una esponja vascular.
-- La radiografía de miembros inyectados con ligadura previa de la femoral muestra abundante desarrollo de arteriolas flexuosas en la masa muscular.
+#### Crítica a la teoría clásica
 
-### Fase tardía
+Según **RASSAT**, las anastomosis macroscópicas por inosculación son extremadamente raras. Esta conclusión se apoya en tres observaciones convergentes:
 
-- Secundariamente (a partir de ~2 meses) aparecen las **Colaterales Directas de Luigi PORTA**: anastomosis de trayecto corto, paralelas al vaso ligado, que unen directamente los dos cabos de la arteria obliterada.
-- Aumentan en número y volumen con el tiempo.
-- Están constituidas por dilatación de conductos preexistentes o, principalmente, por neoformación e hipertrofia de los vasa vasorum.
-- Representan una creación secundaria de vías nuevas: un perfeccionamiento tardío de la circulación colateral.
+- La disección de cadáveres inyectados muestra que las ramas se pierden progresivamente en los músculos sin anastomosarse de forma macroscópica visible
+- La disección de miembros con ligadura previa de la femoral en vivo no evidencia las anastomosis macroscópicas clásicas
+- En perros con ligadura experimental de la femoral se comprueba la misma rareza
+
+No obstante, investigaciones de **SALMON** y colaboradores reafirman que las anastomosis por inosculación son la regla y desempeñan un papel importante en ambos miembros. Desde el punto de vista clínico, en el miembro inferior existen **zonas peligrosas** donde la ligadura amenaza con isquemia grave; según SALMON, son:
+
+- [[Arteria-Iliaca-Primitiva|Arteria ilíaca primitiva]]
+- [[Arteria-Femoral|Femoral primitiva]] en la proximidad de su bifurcación
+- **[[Arteria-Femoral-Superficial|Femoral superficial]]** (zona de mayor riesgo)
+- [[Arteria-Poplitea|Poplítea]] por encima de los gemelos
+
+#### Verdadero mecanismo: dos fases
+
+El experimento clásico de **BRAUN** demostró la eficacia del restablecimiento: ligando la femoral en la raíz del muslo de un perro y seccionando la poplítea dos meses después, emergía un chorro potente de sangre arterial. **LUIGI PORTA** distinguió dos mecanismos que no actúan simultáneamente:
+
+##### Fase inmediata — Red arteriolar intramuscular
+
+El restablecimiento inicial descansa en las **arteriolas y capilares intramusculares**, no en anastomosis macroscópicas. Los vasos arteriales se dividen en una multitud de arteriolas y capilares imposibles de seguir con el escalpelo; a través de esta tupida red arteriolar intramuscular queda asegurada la comunicación entre los distintos segmentos. El músculo actúa como una verdadera esponja vascular. La radiografía de miembros con ligadura previa confirma el abundante desarrollo de arteriolas flexuosas en la masa muscular.
+
+##### Fase tardía — Colaterales directas de Luigi PORTA
+
+Secundariamente, a partir de los dos meses de la ligadura, aparecen las **[[Colaterales-Directas-De-Porta|colaterales directas de Luigi PORTA]]**:
+
+- Trayecto más corto, paralelo al vaso ligado
+- Unen directamente los dos cabos de la arteria obliterada
+- Aumentan en número y volumen con el tiempo
+- Constituidas por dilatación de conductos preexistentes o, principalmente, por **neoformaciones e hipertrofias de los [[Vasa-Vasorum|vasa vasorum]]**
+
+La aparición de estas colaterales directas representa una *creación de vías nuevas* y constituye el perfeccionamiento secundario de la circulación colateral.

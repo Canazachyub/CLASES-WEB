@@ -1,81 +1,99 @@
 ---
-subtema: "Linfáticos del Miembro Inferior — Grupos ganglionares"
-seccion: "04_ANGIOLOGIA"
-fuente: "Testut & Latarjet — Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, angiologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
-# Linfáticos del Miembro Inferior — Grupos ganglionares
+# Linfáticos del Miembro Inferior — Grupos Ganglionares
 
----
-
-## I. Grupos ganglionares
-
-Tres grupos: ganglio tibial anterior, ganglios poplíteos y ganglios inguinales.
-
-### 1. Ganglio Tibial Anterior
-
-- Pequeño; presente solo en ~1/3 de los casos.
-- Situado en el trayecto de los vasos tibiales anteriores, en la parte superior de la pierna, delante del ligamento interóseo (MASCAGNI). A veces en la parte media de la pierna (HEWSON). Ocasionalmente doble (MECKEL).
-
-**Aferentes**: linfáticos pedios y linfáticos tibiales anteriores (profundos).
-
-**Eferentes**: acompañan al ligamento interóseo junto a los vasos tibiales anteriores → ganglios poplíteos.
+Los grupos ganglionares del miembro inferior se ordenan en tres niveles ascendentes: el [[Ganglio-Tibial-Anterior]], los [[Ganglios-Popliteos]] y los [[Ganglios-Inguinales]]. Cada nivel recibe aferentes del segmento distal y envía eferentes al siguiente escalón proximal.
 
 ---
 
-### 2. Ganglios Poplíteos
+## I. Ganglio Tibial Anterior
 
-- 4-6 ganglios, todos subaponeuroticos, sumergidos en la grasa del hueco poplíteo a lo largo de los vasos poplíteos.
-- POIRIER y CUNÉO distinguen tres grupos:
-  - **Grupo anterior**: un solo ganglio, inconstante — el ganglio subantericular, aplicado al ligamento posterior de la articulación de la rodilla.
-  - **Grupo medio**: 3-4 ganglios dispuestos a los lados de los vasos poplíteos.
-  - **Grupo posterior o superficial**: un ganglio situado por fuera de la aponeurosis, por fuera del cayado de la safena externa y por debajo del ligamento poplíteo superficial.
+El **[[Ganglio-Tibial-Anterior]]** es pequeño e inconstante: se encuentra solo en un tercio de los casos (MASCAGNI). De ordinario se sitúa en la parte superior de la pierna, delante del [[Ligamento-Interoseo]], en el trayecto de los [[Vasos-Tibiales-Anteriores]]. HEWSON lo describió también en la porción media de la pierna; MECKEL señaló presentaciones dobles.
 
-**Aferentes**:
-1. Vasos eferentes del ganglio tibial anterior.
-2. Linfáticos superficiales externos: proceden de la piel de la parte externa del muslo y de la cara posterior de la pierna; siguen la vena safena externa.
-3. Linfáticos tibiales posteriores, que acompañan a las arterias tibiales posteriores.
-4. Linfáticos articulares, que siguen el trayecto de las arterias articulares de la rodilla.
+### Vasos del ganglio tibial anterior
 
-**Eferentes**: dos vasos; pasan por delante de la vena femoral, atraviesan el anillo del tercer aductor y siguen la vena femoral hasta los ganglios inguinales profundos.
+- **Aferentes** — recibe linfáticos profundos:
+    - [[Linfaticos-Pedios]] (dorso del pie)
+    - [[Linfaticos-Tibiales-Anteriores]] (cara anterior de la pierna)
+- **Eferentes** — acompañan al ligamento interóseo junto con los vasos tibiales anteriores y desembocan en los **ganglios poplíteos**.
 
 ---
 
-### 3. Ganglios Inguinales
+## II. Ganglios Poplíteos
 
-#### a) Ganglios inguinales superficiales
+Los **[[Ganglios-Popliteos]]** son todos subaponeuróticos. Son poco numerosos (cuatro a seis) y están sumergidos en la grasa de la fosa poplítea, a lo largo de los [[Vasos-Popliteos]]. Siguiendo a POIRIER y CUNÉO se distinguen tres grupos.
 
-Dispuestos bajo la piel en la región inguinal. Tamaño variable: de un guisante a una almendra pequeña. Organizados en torno a dos líneas perpendiculares que se cruzan en la desembocadura de la safena interna:
+![FIG.413](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/04_ANGIOLOGIA/FIG.413_Hueco_popliteo_y_su_contenido_vistos_sin_situs_previa_separacion_de_las_diferent.png)
+> *Vista in situ del hueco poplíteo con separación de sus paredes: muestra la disposición de los ganglios poplíteos en relación con los vasos y nervios de la región.*
 
-- **Grupo superoexterno**: ganglios superiores de eje transversal, paralelos al arco femoral.
-  - Aferentes: linfáticos de la parte externa de la nalga; linfáticos de la parte lateral y posterior de la pared abdominal infraumbilical.
-- **Grupo superointerno**: ganglios superiores mediales.
-  - Aferentes: linfáticos de los órganos genitales externos (escroto, pene, vulva), perineo superficial, región anal, parte interna de la nalga y pared abdominal anteromedial infraumbilical.
-- **Grupos inferiores**: ganglios de eje mayor vertical; reciben los linfáticos superficiales del miembro inferior.
+### Grupos de los ganglios poplíteos
 
-En el trayecto de los vasos aferentes pueden hallarse ganglios prepectorales intermedios, de disposición variable.
+- **Grupo anterior** — un solo ganglio, inconstante: el **ganglio subantericular**, aplicado al ligamento posterior de la articulación de la rodilla.
+- **Grupo medio** — tres o cuatro ganglios dispuestos a los lados de los vasos poplíteos.
+- **Grupo posterior** (superficial) — un ganglio situado por fuera de la aponeurosis, lateral al cayado de la [[Vena-Safena-Externa]] y por debajo del elástico poplíteo superficial.
 
-#### b) Ganglios inguinales profundos
+### Vasos de los ganglios poplíteos
 
-Situados en el trayecto de los vasos femorales, en la parte inferior de la región inguinal. El más elevado, situado junto al borde medial del ligamento de GIMBERNAT, es el **[[Ganglio de CLOQUET]]** (ganglio más superior de los que perforan la aponeurosis crural).
+- **Aferentes** — reciben cuatro contingentes:
+    - Eferentes del ganglio tibial anterior
+    - [[Linfaticos-Safenos-Externos]]: piel de la cara externa del muslo y cara posterior de la pierna, siguiendo la vena safena externa
+    - [[Linfaticos-Tibiales-Posteriores]]: siguen el trayecto de la arteria homónima
+    - [[Linfaticos-Articulares-de-la-Rodilla]]: siguen las arterias articulares
+- **Eferentes** — dos troncos que pasan por delante de la [[Vena-Femoral]], atraviesan el arco del [[Musculo-Aductor-Mayor|aductor]] y siguen la vena femoral hacia los **ganglios inguinales profundos**.
 
 ---
 
-## II. Vasos linfáticos del miembro inferior
+## III. Ganglios Inguinales
 
-### Vasos superficiales
+### a) Ganglios inguinales superficiales
 
-Nacen de la envoltura cutánea del miembro y del periostio de los huesos superficiales. De los plexos de origen parten troncos colectores:
+Los **[[Ganglios-Inguinales-Superficiales]]** forman el grupo más numeroso y clínicamente más accesible. Su tamaño varía entre el de un guisante y el de una almendra pequeña. Los ganglios superiores presentan forma de elipsoide aplanado con eje mayor transversal, paralelo al [[Arco-Femoral|arco crural]]; los inferiores son igualmente elípticos pero con eje mayor vertical; los medios son más bien esferoidales.
 
-- **Troncos internos**: siguen la [[Vena Safena Interna]] → terminan en los ganglios inguinales superficiales de los grupos inferiores.
-- **Troncos externos**: siguen la [[Vena Safena Externa]] → terminan en los ganglios poplíteos.
+Dos líneas — una horizontal y otra vertical trazadas por la desembocadura de la [[Vena-Safena-Interna]] — permiten dividir el grupo en cuatro subgrupos topográficos (QUÉNU):
 
-Los linfáticos superficiales de la pared abdominal infraumbilical, órganos genitales externos y perineo desembocan también en los ganglios inguinales superficiales, por lo que toda adenitis inguinal puede responder a un territorio distante del miembro.
+![FIG.415](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/04_ANGIOLOGIA/FIG.415_Ganglios_inguinales_superficiales_segun_Rouvtere.png)
+> *Ganglios inguinales superficiales según ROUVIÈRE: distribución en cuatro cuadrantes alrededor de la desembocadura de la safena interna, con indicación del tronco medular eferente.*
 
-### Vasos profundos
+#### Subgrupos de los ganglios inguinales superficiales
 
-Siguen los grandes vasos arteriales y se distinguen en varias vías:
+- **Grupo superoexterno** — recibe:
+    - Linfáticos de la parte externa de la nalga
+    - Linfáticos de la región lateral y posterior de la pared infraumbilical del abdomen
+- **Grupo superointerno** — recibe:
+    - Linfáticos de los órganos genitales externos ([[Escroto]], [[Pene]], [[Vulva]])
+    - Linfáticos del perineo superficial y del ano
+    - Linfáticos de la parte interna de la nalga
+    - Linfáticos superficiales de la pared infraumbilical abdominal (región interna)
+- **Grupo inferoexterno** — recibe linfáticos superficiales del miembro inferior
+- **Grupo inferointerno** — recibe linfáticos superficiales del miembro inferior
 
-- **Vía principal**: linfáticos plantares, tibiales posteriores y peroneos → ganglios poplíteos.
-- **Vía tibial anterior**: linfáticos tibiales anteriores → ganglio tibial anterior → ganglios poplíteos.
-- Desde los ganglios poplíteos los vasos eferentes ascienden con la vena femoral → ganglios inguinales profundos.
+Cabe destacar que los conductores que comunican ganglios de un mismo grupo se extienden generalmente del grupo inferior hacia el superior del mismo lado (ROUVIÈRE). En el trayecto de los vasos aferentes pueden intercalarse pequeños ganglios accesorios o un ganglio **prepectoral**.
+
+![FIG.414](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/04_ANGIOLOGIA/FIG.414_Principales_grupos_ganglionares_superficiales_de_la_ingle_y_sus_territorios_linf.png)
+> *Esquema de los principales grupos ganglionares superficiales de la ingle con sus territorios linfáticos tributarios, incluido el ganglio femoral de CLOQUET (F).*
+
+### b) Ganglios inguinales profundos
+
+Los **[[Ganglios-Inguinales-Profundos]]** se hallan en el trayecto de los vasos femorales, en la parte inferior de la región inguinal. El más elevado queda limitado superiormente por el [[Ligamento-Inguinal]], aplicado al **[[Ligamento-de-Gimbernat]]**, y se separa de la [[Vena-Femoral|vena femoralis]] en el triángulo de SCARPA. Recibe el nombre clásico de **ganglio de CLOQUET** (o ganglio femoral). Asimismo, se distinguen un componente superficial y un componente profundo dentro de este grupo.
+
+---
+
+## IV. Vasos linfáticos del miembro inferior — Disposición general
+
+### 1. Vasos superficiales
+
+Los **[[Vasos-Linfaticos-Superficiales]]** nacen de la red cutánea de todos los puntos de la envoltura tegumentaria y del periostio de los huesos subcutáneos (JOSSIFOW). Están especialmente desarrollados en el pie, donde forman plexos de origen bien definidos. De estos plexos emergen troncos colectores relativamente constantes:
+
+- **Troncos colectores internos** — siguen la [[Vena-Safena-Interna]] y terminan en los ganglios inguinales superficiales de los grupos inferiores (inferointerno e inferoexterno).
+- **Troncos colectores anterioexternos** — recorren la cara anterior y lateral de la pierna; terminan anastomosándose con los troncos colectores internos.
+- **Troncos colectores posteriores** — siguen la [[Vena-Safena-Externa]] y terminan en los ganglios inguinales superficiales del **grupo superoexterno**.
+- **Linfáticos superficiales de la región glútea** — terminan en los ganglios inguinales superficiales de los grupos superiores, rodeando el muslo por sus caras interna y externa.
+
+### 2. Vasos profundos
+
+Los **[[Vasos-Linfaticos-Profundos]]** son satélites de los vasos profundos del miembro. Su vía principal recoge los linfáticos plantares, tibiales posteriores, peroneos y tibiales anteriores, todos ellos dirigidos hacia los **ganglios poplíteos**, desde los cuales los eferentes ascienden hacia los ganglios inguinales profundos.

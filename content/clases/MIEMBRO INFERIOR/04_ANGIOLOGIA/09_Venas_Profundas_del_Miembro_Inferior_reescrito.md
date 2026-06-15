@@ -1,72 +1,76 @@
 ---
-subtema: "Venas Profundas del Miembro Inferior"
-seccion: "04_ANGIOLOGIA"
-fuente: "Testut & Latarjet — Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, angiologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
 # Venas Profundas del Miembro Inferior
 
-## Generalidades
+Las **venas profundas** (o *subaponeúricas*) del [[Miembro-Inferior]] siguen exactamente el trayecto de las arterias homónimas, compartiendo su nombre y sus relaciones. Al igual que en el miembro superior, acompañan a cada arteria en número de **dos**. Así existen dos [[Venas-Pedias]], dos [[Venas-Tibiales-Anteriores]], dos [[Venas-Plantares-Internas]], dos [[Venas-Plantares-Externas]], dos [[Venas-Tibiales-Posteriores]], dos [[Venas-Peroneas]] y dos [[Troncos-Venosos-Tibioperoneos]], entre otras. En términos generales, conocer las arterias equivale a conocer las venas profundas. Cabe destacar que R. Paquet y Pacagne demostraron que estas venas suelen acompañarse de un conducto colateral adicional, el cual representaría una vena en estado de regresión, sin que ello constituya excepción a la regla de que toda arteria va acompañada de dos venas satélites.
 
-Las **[[Venas Profundas]]** del miembro inferior siguen exactamente el trayecto de las arterias, toman su nombre y comparten sus relaciones. Son dos para cada arteria (satélites pares), salvo los grandes troncos. Existen: dos [[Venas Pedias]], dos [[Venas Tibiales Anteriores]], dos [[Venas Plantares Internas]], dos [[Venas Plantares Externas]], dos [[Venas Tibiales Posteriores]], dos [[Venas Peroneas]], dos [[Troncos Venosos Tibioperoneos]], etc. PAQUET y PACAGNE demostraron que con frecuencia acompañan además un conducto colateral adicional, que representaría una vena en estado de regresión.
-
-Las venas poplítea y femoral merecen descripción particular por su importancia.
+Por su importancia clínica y quirúrgica, la [[Vena-Poplitea]] y la [[Vena-Femoral]] merecen descripción particular.
 
 ---
 
-## Vena Poplítea
+### Vena Poplítea
 
-La **[[Vena Poplítea]]**, satélite de la arteria del mismo nombre, está situada por detrás y fuera de ella dentro de la misma vaina vascular. Comienza en el anillo del sóleo, donde confluyen las venas tibiales anteriores y los troncos venosos tibioperoneos, y asciende hasta el anillo del tercer aductor, tras el cual toma el nombre de vena femoral. Recorre de abajo arriba todo el hueco poplíteo.
+La **[[Vena-Poplitea|vena poplítea]]**, satélite de la arteria homónima (situada por detrás y fuera de ella), se forma en el **anillo del sóleo** por la reunión de las [[Venas-Tibiales-Anteriores]] y los [[Troncos-Venosos-Tibioperoneos]]. Desde allí asciende hasta el **anillo del tercer aductor**, a través del cual pasa a denominarse *femoral*. Está contenida en la misma vaina vascular que la arteria.
 
-Afluentes:
-- **[[Venas Gemelares]]** (dos para cada gemelo).
-- **[[Venas Articulares]]** correspondientes a las arterias articulares superiores, medias e inferiores (dos por arteria).
-- **[[Vena Safena Externa]]** (superficial), que describe más adelante.
+#### Trayecto y afluentes
 
-El hueco poplíteo constituye un confluente venoso muy importante.
-
-### Variaciones de la vena poplítea
-
-- Se ha observado doble en su parte inferior o en toda su longitud; en algún caso la duplicidad se extendía hasta el tercio superior del muslo.
-- Puede resolverse a lo largo de la región posterior del muslo en una bifurcación variable, perforando aisladamente el aductor mayor para reunirse de nuevo con la femoral en la ingle.
-- Excepcionalmente, la poplítea asciende por el muslo hasta la pelvis siguiendo el trayecto de la arteria isquiática; en esos casos la vena femoral tiene su origen en la safena y es muy reducida de volumen.
+- **Recorrido**: de abajo arriba a lo largo del **hueco poplíteo**.
+- **Afluentes principales**:
+  - **[[Venas-Gemelares]]** — dos para cada arteria gemela.
+  - **[[Venas-Articulares]]** — correspondientes a las arterias articulares superiores, medias e inferiores de la rodilla.
+  - **[[Vena-Safena-Externa]]** — vena superficial de calibre considerable; convierte el hueco poplíteo en un **confluente venoso de primer orden**.
 
 ---
 
-## Vena Femoral
+### Vena Femoral
 
-La **[[Vena Femoral]]** es la continuación de la poplítea desde el anillo del tercer aductor hasta el anillo crural, más allá del cual toma el nombre de [[Vena Ilíaca Externa]].
+La **[[Vena-Femoral|vena femoral]]** es la continuación directa de la poplítea. Acompaña a la [[Arteria-Femoral]] desde el **anillo del tercer aductor** hasta el **anillo crural**, más allá del cual pasa a denominarse [[Vena-Iliaca-Externa]].
 
-- En su parte inferior presenta a menudo un conducto colateral.
-- Situada inicialmente por fuera de la arteria, describe media vuelta de espiral alrededor de ella: ocupa su lado posterior en la parte media del muslo y su lado interno en el triángulo de SCARPA.
-- En el anillo crural está en el lado interno de la arteria femoral, separada del borde medial del ligamento de GIMBERNAT por conductos linfáticos y el ganglio de CLOQUET.
+#### Trayecto y relaciones
 
-Afluentes: todas las venas satélites de las ramas de la arteria femoral, excepto las venas subcutáneas abdominales y las pudendas externas, que desaguan previamente en la [[Vena Safena Interna]].
+- En su parte inferior presenta con frecuencia un **conducto colateral** que nace de su mismo origen o de una rama muscular y regresa a él.
+- Situada al inicio **por fuera** de la arteria, describe gradualmente **media vuelta de espiral** alrededor de ella:
+  - **Parte media del muslo**: lado posterior de la arteria.
+  - **[[Triangulo-de-Scarpa]]**: lado interno de la arteria.
+- En el **anillo crural** queda en el lado interno de la arteria femoral, mirando hacia el borde cóncavo del **[[Ligamento-de-Gimbernat]]**, del que la separan conductos linfáticos y el **[[Ganglio-de-Cloquet]]**.
 
-Anastomosis: por la vena circunfleja interna, la femoral se anastomosa con las venas isquiática y obturatriz (afluentes de la hipogástrica) — anastomosis de importancia en las obliteraciones femorales en la región crural.
+#### Afluentes
 
-### Variaciones de la vena femoral
+- Recibe todas las venas satélites de las ramas de la [[Arteria-Femoral]], **excepto** las venas subcutáneas abdominales y las pudendas externas, que desembocan previamente en la [[Vena-Safena-Interna]].
+- Por la **[[Vena-Circunfleja-Interna]]** se anastomosa con la [[Vena-Isquiatica|vena isquiática]] y la [[Vena-Obturatriz|vena obturatriz]], afluentes de la [[Vena-Hipogastrica|hipogástrica]].
 
-- Se ha observado doble. En esos casos ambas flanquean la arteria y pueden relacionarse por anastomosis transversales.
-- En un caso (M. DE MUSSY), las dos venas femorales se dirigían hacia el borde externo e interno de la arteria.
-- La vena safena interna puede, en su desembocadura en la femoral, emitir una vena subcutánea voluminosa que asciende por el pubis hacia el triángulo de Scarpa contralateral, siguiendo probablemente la proyección de la arteria ilíaca externa (caso de HUTCHINSON).
+Desde el punto de vista clínico, estas anastomosis desempeñan un papel importante en las **obliteraciones de la vena femoral** en la región crural, al proveer vías de derivación colateral hacia el sistema hipogástrico.
 
 ---
 
-## Válvulas en las Venas Profundas del Miembro Inferior
+### Válvulas de las Venas Profundas
 
-Las venas profundas del miembro inferior tienen numerosas válvulas. Cifras medias estudiadas por HENLE (cuatro sujetos):
+Las venas profundas del miembro inferior poseen **numerosas válvulas**. Henle las estudió en cuatro individuos y obtuvo los siguientes valores medios:
 
-- Vena femoral: 3 válvulas.
-- Vena femoral profunda: 3 válvulas.
-- Vena poplítea: 3 válvulas.
-- Vena tibial posterior: 13 válvulas.
-- Tronco tibioperóneo: 1 válvula.
-- Vena peronea: 8 válvulas.
-- Vena plantar: 9 válvulas.
+| Vena | Número de válvulas |
+|---|---|
+| [[Vena-Femoral\|Femoral]] | 3 |
+| Femoral profunda | 3 |
+| [[Vena-Poplitea\|Poplítea]] | 3 |
+| [[Venas-Tibiales-Posteriores\|Tibial posterior]] | 13 |
+| [[Troncos-Venosos-Tibioperoneos\|Tronco tibioperóneo]] | 1 |
+| [[Venas-Peroneas\|Peronea]] | 8 |
+| [[Venas-Plantares\|Plantar]] | 9 |
 
-BARDELEBEN, tras examinar 185 individuos, precisó:
+Bardeleben examinó meticulosamente 185 individuos y precisó la distribución valvular en las venas femoral e ilíaca:
 
-- **Vena femoral**: la porción comprendida entre el arco crural y 5 cm por debajo posee constantemente dos válvulas dispuestas opuestamente; pueden encontrarse tres o una sola. Las válvulas insuficientes o rudimentarias representan ~4 % de los casos.
-- **Vena ilíaca externa**: válvulas preferentemente en la mitad superior; pueden estar presentes en ambos lados o solo en uno; la ilíaca derecha es la que con menor frecuencia las pierde. Las válvulas insuficientes alcanzan ~34 %.
-- **Vena ilíaca primitiva**: válvulas extremadamente raras — FRIEDREICH las halló solo en 4 de 185 sujetos.
+#### Vena Femoral — aparato valvular
+
+- La **porción superior** (desde el arco crural hasta 5 cm por debajo) posee **constantemente dos válvulas** enfrentadas.
+- Variaciones: tres válvulas o una sola; en este último caso la válvula única es casi siempre suficiente funcionalmente.
+- **Válvulas insuficientes o rudimentarias**: ~4 % de los casos.
+
+#### Vena Ilíaca Externa — aparato valvular
+
+- Las válvulas se localizan preferentemente en su **mitad superior**.
+- Pueden existir bilateral o unilateralmente; la **ilíaca derecha** es la que con menor frecuencia carece de ellas.

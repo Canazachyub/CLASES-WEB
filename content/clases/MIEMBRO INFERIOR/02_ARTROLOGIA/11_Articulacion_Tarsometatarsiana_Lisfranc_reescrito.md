@@ -1,342 +1,181 @@
 ---
-subtema: "Articulación Tarsometatarsiana - Lisfranc"
-seccion: "02_ARTROLOGIA"
-fuente: "Testut & Latarjet — Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, artrologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
-# Articulación Tarsometatarsiana - Lisfranc
+# Articulación Tarsometatarsiana (Lisfranc)
 
-<!-- meta: tipo=texto | seccion=ARTROLOGIA | figura=no -->
+La **[[Articulacion-Tarsometatarsiana]]** —conocida en cirugía con el epónimo de **articulación de Lisfranc**— resulta de la unión de los cinco [[Metatarsianos]] con las tres [[Cuneas]] y el [[Cuboides]]. Morfológicamente corresponde a una serie de **[[Artrodias]]**, análogas a las articulaciones carpometacarpianas de la mano.
 
-## D. Articulación tarsometatarsiana o articulación de Lisfranc
+## Interlínea articular
 
-La **[[Articulación Tarsometatarsiana]]**, conocida en medicina operatoria como **[[Articulación de Lisfranc]]**, une los cinco metatarsianos con las tres cuñas y el cuboides.
+La línea de contacto se extiende de borde a borde del pie. Partiendo del borde interno, a nivel de la extremidad posterior del primer metatarsiano, se dirige oblicuamente de dentro afuera y de delante atrás hasta la extremidad posterior del quinto. En conjunto describe una curva de concavidad interna y posterior, inclinada sobre el plano transversal de modo que su extremo interno está situado unos **15-20 mm por delante** del externo.
 
-La línea articular se extiende de un borde al otro del pie.
-
-Desde el borde interno, a nivel de la extremidad posterior del primer metatarsiano, se dirige:
-
-- de dentro afuera;
-- de delante atrás;
-- hasta la extremidad posterior del quinto metatarsiano.
-
-En conjunto, la interlínea describe una curva de concavidad interna y posterior.
-
-Su extremo interno queda situado unos 15 a 20 mm por delante del extremo externo.
-
-## 1. Superficies articulares
-
-La articulación tarsometatarsiana está formada por una serie de **artrodias**.
-
-Sus carillas son planas, verticales y se ubican:
-
-- en la parte anterior de las tres cuñas y del cuboides;
-- en la extremidad posterior de los cinco metatarsianos.
-
-### Primer metatarsiano
-
-El **[[Primer Metatarsiano]]** se articula con la [[Primera Cuña]].
-
-Su carilla es:
-
-- oblonga;
-- en forma de media luna;
-- de eje mayor vertical;
-- con concavidad dirigida hacia fuera.
-
-La carilla del primer metatarsiano está ligeramente excavada en sentido transversal y vertical.
-
-La primera cuña opone una carilla de configuración semejante, ligeramente convexa en ambos sentidos.
-
-### Segundo metatarsiano
-
-El **[[Segundo Metatarsiano]]** se articula con las tres cuñas.
-
-Las cuñas forman una **[[Mortaja Cuneiforme]]** en la que encaja la base del segundo metatarsiano.
-
-La base del segundo metatarsiano actúa como una **espiga** y presenta cuatro carillas:
-
-- una posterior, triangular y de base superior, para la segunda cuña;
-- una lateral interna, pequeña, triangular u oval, para la primera cuña;
-- dos laterales externas, superpuestas verticalmente, para la tercera cuña.
-
-### Tercer metatarsiano
-
-El **[[Tercer Metatarsiano]]** se articula con la cara anterior de la [[Tercera Cuña]].
-
-La superficie correspondiente es triangular y de base superior.
-
-### Cuarto y quinto metatarsianos
-
-Los **[[Cuarto Metatarsiano]]** y **[[Quinto Metatarsiano]]** se articulan con la cara anterior del [[Cuboides]].
-
-El cuarto metatarsiano lo hace por una carilla cuadrangular.
-
-El quinto metatarsiano lo hace por una carilla triangular, de vértice dirigido hacia fuera.
-
-En ciertos casos, el cuarto metatarsiano se articula también con la tercera cuña mediante una carilla interna prolongada de delante atrás.
+![FIG.716](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.716_Interlinea_articular_tarsometatarsiana_vista_por_la_cara_dorsal_del_pie.png)
+> *Vista dorsal de la interlínea tarsometatarsiana. Muestra la curva irregular que describe la articulación y cómo el segundo metatarsiano penetra hacia atrás en la mortaja cuneiforme.*
 
 ### Irregularidad de la interlínea
 
-La interlínea de Lisfranc no es una curva simple.
+Siguiendo la curva de dentro afuera se aprecian **dos puntos de interpenetración recíproca**:
 
-Presenta dos penetraciones recíprocas:
+- **[[Segundo-Metatarsiano]]**: penetra profundamente hacia atrás en la mortaja formada por las tres cuñas (interpenetración siempre marcada).
+- **[[Tercera-Cuna]]**: avanza unos **2 mm** dentro de la fila metatarsiana (interpenetración habitualmente menor).
 
-- el segundo metatarsiano penetra profundamente en la mortaja formada por las tres cuñas;
-- la tercera cuña se adelanta unos 2 mm hacia la fila metatarsiana.
+Esta disposición opone resistencia notable al deslizamiento transversal y tiene importancia quirúrgica en la **[[Desarticulacion-De-Lisfranc]]**.
 
-La penetración del segundo metatarsiano es la más marcada.
+---
 
-Esta disposición aumenta la resistencia frente al deslizamiento transversal y tiene importancia en la desarticulación de Lisfranc.
+## Superficies articulares
 
-## 2. Medios de unión
+Las carillas son planas, verticales e incrustadas de cartílago; ocupan la parte anterior de los cuatro huesos de la segunda fila del tarso y la extremidad posterior de los cinco metatarsianos.
 
-La articulación tarsometatarsiana presenta tres clases de ligamentos:
+![FIG.715](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.715_Articulacion_tarsometatarsiana_las_superficies_articulares_con_su_collar_ligamen.png)
+> *Superficies articulares tarsometatarsianas con su collar ligamentoso (pie derecho, apertura dorsal). Permite identificar las carillas de cada metatarsiano y los tendones del tibial anterior y peroneo lateral corto como referencias.*
 
-- [[Ligamentos Tarsometatarsianos Interóseos]];
-- [[Ligamentos Tarsometatarsianos Dorsales]];
-- [[Ligamentos Tarsometatarsianos Plantares]].
+#### Por metatarsiano
 
-## A. Ligamentos interóseos
+- **[[Primer-Metatarsiano]]**: carilla oblonga en semiluna, eje mayor vertical, concavidad externa; articulado solo con la [[Primera-Cuna]] (carilla ligeramente excavada en ambos sentidos; la cuña opone carilla convexa correspondiente).
+- **Segundo metatarsiano**: encaja en una *mortaja* formada por las tres cuñas; actúa como *espiga* y presenta **cuatro carillas**:
+    - Posterior triangular (base superior) → [[Segunda-Cuna]]
+    - Lateral interna oval (pequeña) → [[Primera-Cuna]]
+    - Dos laterales externas superpuestas verticalmente → [[Tercera-Cuna]] (cara interna)
+- **[[Tercer-Metatarsiano]]**: carilla triangular (base superior) → cara anterior de la tercera cuña.
+- **[[Cuarto-Metatarsiano]]**: carilla cuadrangular → cara anterior del cuboides; en ciertos casos, carilla adicional con la tercera cuña.
+- **[[Quinto-Metatarsiano]]**: carilla triangular (vértice externo) → cara anterior del cuboides.
 
-Los **ligamentos interóseos** son variables en número, desarrollo y disposición.
+---
 
-Ordinariamente son tres:
-
-- interno;
-- medio;
-- externo.
-
-### Ligamento interóseo interno
-
-El **[[Ligamento Interóseo Interno de Lisfranc]]** es el más fuerte e importante.
-
-Se inserta:
-
-- por detrás, en la cara externa de la primera cuña;
-- por delante, en la cara interna de la base del segundo metatarsiano.
-
-Mide aproximadamente:
-
-- 8 a 10 mm de altura;
-- 5 a 6 mm de grosor.
-
-Por la región plantar superficial se relaciona con el ligamento que une el segundo metatarsiano a la primera cuña.
-
-En un plano más profundo se relaciona con el tendón del [[Peroneo Lateral Largo]].
-
-### Ligamento interóseo medio
-
-El **ligamento interóseo medio** se inserta:
-
-- por detrás, en las caras correspondientes de la segunda y tercera cuñas;
-- por delante, en la parte externa de la base del segundo metatarsiano, y a veces también en el tercero.
-
-Suele estar poco desarrollado y puede faltar.
-
-### Ligamento interóseo externo
-
-El **ligamento interóseo externo** nace en la cara externa de la tercera cuña.
-
-Se dirige hacia delante y se inserta en la parte externa de la base del tercer metatarsiano, por debajo de la carilla que este presenta para el cuarto metatarsiano.
-
-Puede enviar una expansión al cuarto metatarsiano.
-
-En algunos casos existe además un fascículo independiente desde la tercera cuña hasta el cuarto metatarsiano.
-
-## B. Ligamentos dorsales
-
-Los **ligamentos dorsales** ocupan la cara dorsal del pie.
-
-Son cortos, nacarados y fuertes.
-
-Se extienden desde la cara dorsal de los huesos de la segunda fila del tarso hasta la cara dorsal de la extremidad posterior de los metatarsianos.
-
-Son siete:
-
-- uno para el primer metatarsiano, que lo une a la primera cuña;
-- tres para el segundo metatarsiano, que lo unen a las tres cuñas;
-- uno para el tercer metatarsiano, que lo une a la tercera cuña;
-- uno para el cuarto metatarsiano, que lo une al cuboides;
-- uno para el quinto metatarsiano, que también lo une al cuboides.
-
-En el segundo metatarsiano, los tres ligamentos se insertan de modo divergente:
-
-- el interno, en el ángulo anteroexterno de la primera cuña;
-- el medio, en la segunda cuña;
-- el externo, en el ángulo anterointerno de la tercera cuña.
-
-## C. Ligamentos plantares
-
-Los **ligamentos plantares** son ordinariamente menos resistentes que los dorsales.
-
-Su importancia disminuye hacia el borde externo del pie.
-
-Son cinco:
-
-- el primero;
-- el segundo;
-- el tercero;
-- el cuarto;
-- el quinto.
-
-### Primer ligamento plantar
-
-El primer ligamento plantar es el más interno.
-
-Se dirige de dentro afuera y une la parte inferior de la primera cuña con el primer metatarsiano.
-
-### Segundo ligamento plantar
-
-El segundo ligamento plantar es ancho y resistente.
-
-Nace en la primera cuña, por fuera del precedente.
-
-Desde allí se dirige oblicuamente hacia la extremidad posterior de los metatarsianos segundo y tercero.
-
-### Tercer ligamento plantar
-
-El tercer ligamento plantar suele ser menos importante.
-
-Se extiende directamente desde la tercera cuña hasta el tercer metatarsiano.
-
-Algunas veces alcanza también el cuarto metatarsiano.
-
-### Cuarto y quinto ligamentos plantares
-
-Los ligamentos plantares cuarto y quinto van desde el cuboides hasta los dos últimos metatarsianos.
-
-Son muy delgados y están formados por fascículos fibrosos anteroposteriores.
-
-Se extienden desde el canal cuboideo hasta la parte correspondiente de los últimos metatarsianos.
-
-En su inserción metatarsiana se confunden con la hoja superficial del [[Ligamento Calcaneocuboideo Inferior]].
-
-## 3. Sinoviales
-
-La sinovial tarsometatarsiana queda dividida por los ligamentos interóseos interno y externo en tres sinoviales:
-
-- **[[Sinovial Tarsometatarsiana Interna]]**, para el primer metatarsiano;
-- **[[Sinovial Tarsometatarsiana Media]]**, para el segundo y tercer metatarsianos;
-- **[[Sinovial Tarsometatarsiana Externa]]**, para el cuarto y quinto metatarsianos.
-
-Las sinoviales interna y externa son independientes.
-
-La sinovial media comunica, a través de los espacios intercuneales, con la sinovial de las [[Articulaciones Escafoidocuneales]].
-
-## 4. Arterias
-
-Las arterias proceden:
-
-- para la articulación tarsometatarsiana del dedo gordo, de la [[Arteria Pedia]] y de la [[Arteria Plantar Interna]];
-- para las otras cuatro articulaciones, de la [[Arteria Dorsal del Metatarso]] y del [[Arco Plantar Profundo]].
-
-## 5. Nervios
-
-Los nervios proceden:
-
-- de la rama externa del [[Nervio Tibial Anterior]];
-- de los [[Nervios Plantares]].
-
-## 6. Movimientos
-
-Los metatarsianos solo ejecutan sobre el tarso movimientos simples de deslizamiento.
-
-El orden de movilidad decreciente es:
-
-- cuarto y quinto metatarsianos;
-- primero;
-- tercero;
-- segundo.
-
-El segundo metatarsiano es casi inmóvil por su encaje profundo en la mortaja cuneiforme.
-
-# E. Articulaciones intermetatarsianas
-
-El **primer metatarsiano** es independiente de los otros cuatro.
-
-Solo se une al segundo por fascículos fibrosos simples.
-
-Los metatarsianos segundo, tercero, cuarto y quinto:
-
-- están separados en su parte media;
-- se articulan sólidamente por su extremidad posterior o tarsiana;
-- se unen por su extremidad anterior o digital mediante un ligamento.
-
-## 1. Articulaciones de las extremidades tarsianas
-
-### Superficies articulares
-
-Las superficies articulares están situadas a los lados de la extremidad posterior de los cuatro últimos metatarsianos.
-
-Son irregulares, con zonas rugosas y zonas lisas revestidas de cartílago.
-
-Su disposición es la siguiente:
-
-- el segundo y el tercer metatarsianos se articulan por dos pequeñas carillas superpuestas, separadas por un canal rugoso anteroposterior;
-- el tercer y el cuarto metatarsianos se unen por una carilla oval situada en la parte superior de las superficies de contacto;
-- el cuarto y el quinto metatarsianos se unen por una carilla triangular de base posterior.
-
-### Medios de unión
-
-Las articulaciones intermetatarsianas posteriores presentan tres clases de ligamentos:
-
-- interóseos;
-- dorsales;
-- plantares.
+## Medios de unión
 
 ### Ligamentos interóseos
 
-Los **[[Ligamentos Intermetatarsianos Interóseos]]** se extienden de un metatarsiano al inmediato.
+Son los más resistentes y los más variables. Ordinariamente son **tres**.
 
-Son tres:
+![FIG.717](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.717_Articulacion_tarsometatarsiana_ligamento_interoseo_interno_visto_por_la_cara_dor.png)
+> *Ligamento interóseo interno visto por la cara dorsal. Muestra su inserción en la cara externa de la primera cuña y en la cara interna de la base del segundo metatarsiano; es el más fuerte de los tres ligamentos interóseos.*
 
-- el primero, entre el segundo y el tercer metatarsiano;
-- el segundo, entre el tercer y el cuarto metatarsiano;
-- el tercero, entre el cuarto y el quinto metatarsiano.
+- **[[Ligamento-Interoseo-Interno-De-Lisfranc]]** *(el más fuerte)*:
+    - Origen: cara externa de la [[Primera-Cuna]]
+    - Inserción: cara interna de la base del segundo metatarsiano
+    - Medidas: 8-10 mm de altura, 5-6 mm de grosor
+    - Relaciones: plantar superficial → ligamento cuña I-metatarsiano II; plano profundo → tendón del **[[Peroneo-Lateral-Largo]]**
+- **[[Ligamento-Interoseo-Medio]]**: segunda y tercera cuñas → parte externa de la base del segundo metatarsiano (a veces también al tercero); frecuentemente poco desarrollado o ausente.
+- **[[Ligamento-Interoseo-Externo]]**: cara externa de la tercera cuña → base del tercer metatarsiano (por debajo de su carilla articular); puede enviar expansión al cuarto metatarsiano; en algunos casos existe fascículo adicional de tercera cuña al cuarto metatarsiano.
 
-Se insertan en las rugosidades que rodean las carillas revestidas de cartílago.
+![FIG.718](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.718_Articulacion_tarsometatarsiana_ligamento_interoseo_externo_visto_por_su_cara_ext.png)
+> *Ligamento interóseo externo visto por su cara externa (cuarto metatarsiano basculado hacia arriba y afuera). Ilustra sus fascículos hacia el cuarto metatarsiano y la variabilidad de sus inserciones en la tercera cuña.*
 
 ### Ligamentos dorsales
 
-Los **[[Ligamentos Intermetatarsianos Dorsales]]** son cintillas fibrosas delgadas, cuadriláteras, transversales u oblicuas.
+Cortos, nacarados y fuertes; discurren sobre la cara dorsal del pie. Son **siete** en total.
 
-Son tres:
-
-- interno, entre el segundo y el tercer metatarsiano;
-- medio, entre el tercero y el cuarto;
-- externo, entre el cuarto y el quinto.
+- **Primer metatarsiano**: 1 ligamento → primera cuña.
+- **Segundo metatarsiano**: 3 ligamentos divergentes:
+    - *Interno* → ángulo anteroexterno de la primera cuña
+    - *Medio* → segunda cuña
+    - *Externo* → ángulo anterointerno de la tercera cuña
+- **Tercer metatarsiano**: 1 ligamento → tercera cuña.
+- **Cuarto metatarsiano**: 1 ligamento → cuboides.
+- **Quinto metatarsiano**: 1 ligamento → cuboides.
 
 ### Ligamentos plantares
 
-Los **[[Ligamentos Intermetatarsianos Plantares]]** son también tres.
+Son **cinco**; de resistencia decreciente hacia el borde externo.
 
-Presentan la misma disposición general que los dorsales, pero se sitúan en un plano algo más anterior.
+- **1.°** (más interno): primera cuña → primer metatarsiano; dirección de dentro afuera.
+- **2.°** (el más ancho y resistente): primera cuña → extremidades posteriores del segundo y tercer metatarsianos; trayecto oblicuo.
+- **3.°** (menor importancia): tercera cuña → tercer metatarsiano (a veces también al cuarto).
+- **4.° y 5.°**: cuboides → cuarto y quinto metatarsianos; muy delgados, fascículos fibrosos anteroposteriores; en su inserción metatarsiana se confunden con la hoja superficial del **[[Ligamento-Calcaneocuboideo-Mayor]]**.
 
-Se distinguen en:
+---
 
-- interno, entre el segundo y el tercer metatarsiano;
-- medio, entre el tercero y el cuarto;
-- externo, entre el cuarto y el quinto.
+## Sinoviales
 
-### Sinoviales
+La [[Sinovial-Tarsometatarsiana]] queda dividida por los ligamentos interóseos interno y externo en **tres cavidades**:
 
-Cada articulación intermetatarsiana tiene una pequeña sinovial.
+- **Sinovial interna**: primer metatarsiano (independiente).
+- **Sinovial media**: segundo y tercer metatarsianos; comunica a través de los espacios intercuneales con la sinovial de las [[Articulaciones-Escafoidocuneales]].
+- **Sinovial externa**: cuarto y quinto metatarsianos (independiente).
 
-Esta sinovial es un divertículo de la sinovial tarsometatarsiana y se prolonga hasta el ligamento interóseo.
+---
 
-### Arterias y nervios
+## Vascularización e inervación
 
-Las arterias y los nervios de las articulaciones intermetatarsianas tienen el mismo origen que los de las articulaciones tarsometatarsianas.
+En cuanto a su vascularización, las arterias proceden de dos fuentes según la articulación: la primera articulación tarsometatarsiana recibe ramas de la **[[Arteria-Pedia]]** y la **[[Plantar-Interna]]**; las cuatro restantes se nutren de la **[[Dorsal-Del-Metatarso]]** y el **[[Arco-Plantar-Profundo]]**. Los nervios provienen de la rama externa del **[[Nervio-Tibial-Anterior]]** y de ambos **[[Nervios-Plantares]]**.
 
-## 2. Unión de las extremidades digitales
+---
 
-Las extremidades digitales de los metatarsianos no presentan superficies articulares.
+## Movimientos
 
-Por ello, no constituyen verdaderas articulaciones.
+Los metatarsianos solo ejecutan deslizamientos simples sobre el tarso. Por orden de **movilidad decreciente**:
 
-Sin embargo, se unen por su cara plantar mediante una cinta fibrosa transversal.
+1. Cuarto y quinto (más movibles)
+2. Primero
+3. Tercero
+4. Segundo (casi inmóvil — más enclavado en la mortaja cuneiforme)
 
-Esta cinta se extiende desde el primer hasta el quinto metatarsiano, pasa por debajo de las articulaciones metatarsofalángicas y se une íntimamente a sus elementos fibrosos.
+---
 
-Este ligamento corresponde al **[[Ligamento Transverso del Metatarso]]**.
+## Articulaciones intercuneales
+
+Las tres cuñas se mantienen unidas por **cinco ligamentos**: dos dorsales, dos interóseos y uno plantar.
+
+#### Ligamentos dorsales intercuneales
+- **Interno**: primera → segunda cuña (transversal).
+- **Externo**: segunda → tercera cuña (transversal).
+
+#### Ligamentos interóseos intercuneales
+- **Interno**: primera → segunda cuña (fascículos muy cortos).
+- **Externo**: segunda → tercera cuña (fascículos muy cortos).
+
+#### Ligamento plantar intercuneal
+- Fascículo único y robusto: base de la primera cuña → vértice de la segunda cuña. No existe ligamento plantar distinto entre segunda y tercera cuñas.
+
+Asimismo, existen **dos sinoviales intercuneales** que son simples prolongaciones de la [[Sinovial-Escafoidocuneal]].
+
+---
+
+## Articulación cuboidocuneal
+
+La **[[Articulacion-Cuboidocuneal]]** es una artrodia entre el [[Cuboides]] y la tercera cuña, con superficies planas de forma triangular u oval alargadas en sentido anteroposterior. Sus medios de unión comprenden un ligamento dorsal transversal, un ligamento interóseo de fascículos muy cortos y un ligamento plantar igualmente corto. La sinovial puede ser independiente o un divertículo de la sinovial escafoidocuneal.
+
+---
+
+## Vascularización del tarso anterior
+
+Las articulaciones anteriores del tarso reciben sus arterias de la **[[Dorsal-Del-Tarso]]** y la **[[Dorsal-Del-Metatarso]]** (cara dorsal), y de la **[[Plantar-Interna]]** y la **[[Plantar-Externa]]** (cara plantar). Los nervios provienen de la rama externa del tibial anterior y de los nervios plantares.
+
+---
+
+## Articulaciones intermetatarsianas
+
+El **[[Primer-Metatarsiano]]** es independiente de los otros cuatro, unido al segundo solo por fascículos fibrosos simples. Los metatarsianos segundo a quinto se articulan sólidamente por su extremidad posterior (tarsiana) y se unen por su extremidad anterior (digital) mediante el ligamento transverso del metatarso.
+
+### Superficies articulares (extremidades tarsianas)
+
+Las superficies laterales de la extremidad posterior de los cuatro últimos metatarsianos son irregulares, con zonas rugosas y carillas lisas cartilaginosas.
+
+- **Segundo y tercer metatarsianos**: dos carillas superpuestas separadas por un canal rugoso anteroposterior.
+- **Tercer y cuarto metatarsianos**: carilla oval en la parte superior de las superficies de contacto.
+- **Cuarto y quinto metatarsianos**: carilla triangular de base posterior.
+
+### Medios de unión intermetatarsianos
+
+#### Ligamentos interóseos
+- **[[Ligamentos-Intermetatarsianos-Interoseos]]**: tres, uno por cada articulación (II-III, III-IV, IV-V); se insertan en las rugosidades periarticulares.
+
+#### Ligamentos dorsales
+- **[[Ligamentos-Intermetatarsianos-Dorsales]]**: tres cintillas fibrosas delgadas y cuadriláteras (interno II-III, medio III-IV, externo IV-V).
+
+#### Ligamentos plantares
+- **[[Ligamentos-Intermetatarsianos-Plantares]]**: tres; misma disposición que los dorsales pero en plano algo más anterior (interno II-III, medio III-IV, externo IV-V).
+
+### Sinoviales intermetatarsianas
+
+Cada articulación intermetatarsiana posterior posee una pequeña sinovial que es un divertículo de la sinovial tarsometatarsiana, prolongada hasta el ligamento interóseo.
+
+### Unión de las extremidades digitales
+
+Las extremidades anteriores de los metatarsianos no poseen carillas articulares, pero se unen en la cara plantar por el **[[Ligamento-Transverso-Del-Metatarso]]**, cinta fibrosa transversal que se extiende del primer al quinto metatarsiano, pasa por debajo de las articulaciones metatarsofalángicas y se une íntimamente a sus elementos fibrosos.

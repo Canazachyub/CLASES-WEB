@@ -1,778 +1,405 @@
 ---
-subtema: "Tarso - Huesos del tarso: calcáneo, astrágalo y restantes"
-seccion: "01_OSTEOLOGIA"
-fuente: "Testut & Latarjet - Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, osteologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
-# Tarso - Huesos del tarso: calcáneo, astrágalo y restantes
-
-#### 4. Huesos del pie
-
-- El **[[Pie]]** es el cuarto y último segmento del miembro pélvico.
-- Está constituido por veintiséis huesos.
-- Estos huesos se agrupan en:
-  - tarso;
-  - metatarso;
-  - dedos del pie.
-- El **[[Tarso]]** es un conglomerado de siete huesos situado junto a la articulación de la garganta del pie.
-- El **[[Metatarso]]** está formado por cinco columnitas óseas que salen del extremo anterior del tarso.
-- Los **[[Dedos del pie]]** continúan al metatarso.
-- Cada dedo posee tres falanges, excepto el dedo gordo, que posee dos.
-
-#### A. Tarso
-
-- El **[[Tarso]]** está formado por siete piezas óseas dispuestas en dos hileras.
-- La hilera posterior comprende:
-  - [[Astrágalo]], situado arriba;
-  - [[Calcáneo]], situado abajo.
-- La hilera anterior comprende:
-  - [[Cuboides]], situado hacia fuera;
-  - [[Escafoides]], situado hacia dentro;
-  - tres [[Cuñas]], situadas delante del escafoides.
-- Los huesos del tarso son huesos cortos.
-- Cada pieza presenta:
-  - superficie inferior o plantar;
-  - superficie superior o dorsal;
-  - caras articulares periféricas para los huesos inmediatos.
-- Sus formas son muy irregulares.
-- Por esta irregularidad no conviene establecer caracteres generales extensos.
-- La descripción útil se hace hueso por hueso, precisando forma, situación, conexiones e inserciones.
-
-#### 1. Astrágalo
-
-- El **[[Astrágalo]]** es el hueso más elevado del tarso.
-- En el esqueleto armado:
-  - está debajo de los huesos de la pierna;
-  - está encima del calcáneo;
-  - transmite al calcáneo gran parte del peso corporal.
-- Es un hueso corto.
-- Está ligeramente aplanado de arriba abajo.
-- Está prolongado de delante atrás.
-- Su diámetro anteroposterior supera aproximadamente en un tercio al diámetro transversal.
-- En el astrágalo se distinguen tres porciones:
-  - cuerpo;
-  - cabeza;
-  - cuello.
-- El **[[Cuerpo del astrágalo]]** es posterior.
-- Representa tres cuartas partes, o hasta cuatro quintas partes, del hueso.
-- La **[[Cabeza del astrágalo]]** es anterior y redondeada.
-- El **[[Cuello del astrágalo]]** es intermedio y estrechado.
-- Considerado en conjunto, el astrágalo tiene forma irregularmente cuboidea.
-- Presenta seis caras:
-  - superior;
-  - inferior;
-  - anterior;
-  - posterior;
-  - interna;
-  - externa.
-
-#### A. Cara superior
-
-- La **[[Cara superior del astrágalo]]** está ocupada en gran parte por una superficie articular para la tibia.
-- Esta superficie es la **[[Polea astragalina]]**.
-- La polea astragalina:
-  - es cuadrilátera;
-  - es más ancha por delante que por detrás;
-  - es convexa de delante atrás;
-  - es cóncava transversalmente.
-- En la polea se distinguen:
-  - garganta anteroposterior, muy obtusa y más próxima al borde interno;
-  - vertiente interna;
-  - vertiente externa;
-  - borde lateral interno;
-  - borde lateral externo.
-- El borde interno es más elevado y más cortante que el externo.
-- En su parte posterior se ensancha y forma una pequeña carilla triangular de base posteroinferior.
-- Delante de la polea, la cara superior corresponde a la parte superior del cuello.
-- Esta zona:
-  - es irregular;
-  - se inclina hacia dentro;
-  - está perforada por agujeros vasculares;
-  - presenta una depresión anterior a la garganta de la polea.
-- En esa depresión se aloja la parte anterior de la tibia durante la flexión de la pierna sobre el pie.
-
-#### B. Cara inferior
-
-- La **[[Cara inferior del astrágalo]]** se articula con el calcáneo.
-- Presenta dos carillas articulares:
-  - carilla anterointerna;
-  - carilla posteroexterna.
-- La **[[Carilla anterointerna del astrágalo]]**:
-  - es alargada de delante atrás;
-  - es convexa en sentido anteroposterior;
-  - mira hacia abajo.
-- Esta carilla puede dividirse en dos carillas secundarias, anterior y posterior.
-- La **[[Carilla posteroexterna del astrágalo]]**:
-  - es mayor que la anterointerna;
-  - se orienta oblicuamente hacia abajo y atrás;
-  - es plana transversalmente;
-  - es muy cóncava de delante atrás.
-- Entre ambas carillas se encuentra la **[[Ranura astragalina]]**.
-- La ranura astragalina:
-  - se dirige oblicuamente de atrás adelante y de dentro afuera;
-  - se ensancha por delante;
-  - contribuye, con la ranura calcánea, al hueco calcaneoastragalino o sinus tarsi.
-- En el extremo anterior de la carilla posteroexterna puede existir una prolongación accesoria.
-- Esta prolongación:
-  - fue señalada por Morestin;
-  - aparece donde el astrágalo se apoya sobre la apófisis mayor del calcáneo en la flexión o rotación externa del pie;
-  - se observa aproximadamente en un tercio de los astrágalos;
-  - mide de 2 a 12 mm de altura;
-  - se continúa siempre con la carilla posteroexterna.
-
-#### C. Cara externa
-
-- La **[[Cara externa del astrágalo]]** se articula con el maléolo peroneo.
-- Presenta la **[[Carilla peronea del astrágalo]]**.
-- Esta carilla:
-  - es triangular;
-  - tiene base superior;
-  - es lisa y cartilaginosa en estado fresco;
-  - se continúa por arriba con la polea astragalina.
-- Su vértice se redondea y se proyecta hacia fuera.
-- Esta proyección constituye la **[[Apófisis externa del astrágalo]]**.
-- Delante de la carilla peronea hay una superficie rugosa para el ligamento peroneoastragalino anterior.
-- Detrás de ella hay otra zona rugosa, terminada en canal, para el ligamento peroneoastragalino posterior.
-- Por delante de la superficie articular, la cara externa corresponde al cuello.
-- Esta parte forma un borde obtuso, de unos 10 mm de altura, situado detrás del plano de la cara peronea.
-
-#### D. Cara interna
-
-- La **[[Cara interna del astrágalo]]** es algo menos elevada que la externa.
-- Se articula con el maléolo tibial.
-- Su carilla articular:
-  - es alargada de delante atrás;
-  - mide en promedio 25 mm de longitud y 12 mm de altura;
-  - se continúa por arriba con la polea astragalina;
-  - tiene forma de coma horizontal.
-- La cabeza de la coma se dirige hacia delante y la cola hacia atrás.
-- Delante de esta carilla hay una superficie rugosa correspondiente al cuello.
-- Debajo de la carilla, siguiendo su borde cóncavo, se extiende una superficie rugosa.
-- En esta superficie se inserta el fascículo profundo del ligamento lateral interno de la articulación tibiotarsiana.
-
-#### E. Cara anterior o cabeza
-
-- La **[[Cara anterior del astrágalo]]** está ocupada por la cabeza del astrágalo.
-- La cabeza es articular en toda su extensión.
-- Es más ancha que alta.
-- Se articula con la cara posterior del escafoides.
-- La carilla escafoidea es menor que la cabeza astragalina.
-- Por ello, en el pie articulado, la parte inferointerna de la cabeza no contacta con el escafoides.
-- Esta porción extraescafoidea tiene forma triangular.
-- Más adelante se relaciona con el ligamento calcaneoescafoideo inferior.
-- La cabeza no continúa en línea recta con el cuerpo.
-- En el cuello presenta tres desviaciones:
-  - inclinación;
-  - declinación;
-  - rotación.
-- El **[[Ángulo de inclinación del astrágalo]]** se forma entre los ejes del cuerpo y del cuello en un plano vertical y sagital.
-- Este ángulo:
-  - se abre hacia abajo;
-  - inclina la cabeza en la misma dirección;
-  - mide en promedio 115 grados;
-  - se cierra más cuanto más arqueado es el pie.
-- El **[[Ángulo de declinación del astrágalo]]** se forma entre los ejes del cuerpo y del cuello en un plano horizontal.
-- Este ángulo:
-  - se abre hacia dentro;
-  - orienta la cabeza hacia el escafoides y el primer metatarsiano;
-  - mide en promedio 158 grados en el adulto.
-- El **[[Ángulo de rotación del astrágalo]]** corresponde a la torsión de la cabeza.
-- Visto de frente, el eje mayor de la carilla articular de la cabeza forma con la horizontal un ángulo abierto hacia fuera.
-- En el recién nacido esta rotación es nula o poco marcada.
-- En el adulto alcanza cerca de 45 grados por adaptación funcional del pie.
-
-#### F. Cara posterior
-
-- La **[[Cara posterior del astrágalo]]** es estrecha.
-- Presenta el canal para el tendón del flexor propio del dedo gordo.
-- Este canal está limitado por dos tubérculos:
-  - tubérculo interno;
-  - tubérculo externo.
-- El tubérculo externo puede desarrollarse como una pieza accesoria relacionada con el hueso trígono.
-
-#### Conexiones
-
-- El astrágalo se articula con cuatro huesos:
-  - por arriba y adentro, con la tibia;
-  - por fuera, con el peroné;
-  - por abajo, con el calcáneo;
-  - por delante, con el escafoides.
-- No recibe inserciones musculares directas.
-
-#### 2. Calcáneo
-
-- El **[[Calcáneo]]** es el hueso más voluminoso del tarso.
-- Constituye la parte posteroinferior del tarso.
-- Está separado de los huesos de la pierna por el astrágalo.
-- Descansa directamente en el suelo.
-- Es alargado de delante atrás y aplanado transversalmente.
-- Tiene forma irregularmente cúbica.
-- Presenta seis caras:
-  - superior;
-  - inferior;
-  - externa;
-  - interna;
-  - anterior;
-  - posterior.
-
-#### A. Cara superior
-
-- La **[[Cara superior del calcáneo]]** se articula en sus dos tercios anteriores con el astrágalo.
-- Presenta:
-  - carilla anterointerna;
-  - carilla posteroexterna;
-  - ranura calcánea.
-- La **[[Carilla anterointerna del calcáneo]]**:
-  - es alargada;
-  - es cóncava de delante atrás;
-  - puede subdividirse en dos carillas secundarias.
-- La **[[Carilla posteroexterna del calcáneo]]**:
-  - es más extensa que la precedente;
-  - es convexa de delante atrás.
-- La **[[Ranura calcánea]]** separa ambas carillas.
-- Se dirige oblicuamente hacia delante y afuera.
-- Se ensancha por delante para formar, con la ranura astragalina, el hueco calcaneoastragalino.
-- La ranura calcánea y la superficie rugosa que la continúa reciben el ligamento interóseo calcaneoastragalino.
-- Detrás de las carillas articulares, la cara superior es desigual y rugosa.
-- Esta región se relaciona con una masa celulograsa situada entre el tendón de Aquiles y la articulación tibiotarsiana.
-
-#### B. Cara inferior
-
-- La **[[Cara inferior del calcáneo]]** es irregular.
-- Está perforada por agujeros vasculares.
-- En su parte posterior presenta dos eminencias:
-  - tuberosidad interna;
-  - tuberosidad externa.
-- La **[[Tuberosidad interna del calcáneo]]** es la más voluminosa.
-- Recibe inserciones del flexor corto plantar y del abductor del dedo pequeño.
-- Delante de las tuberosidades se extiende una superficie rugosa casi plana.
-- Esta superficie recibe el ligamento calcaneocuboideo inferior.
-- Por delante termina en la **[[Tuberosidad anterior del calcáneo]]**.
-- La tuberosidad anterior recibe fascículos profundos del ligamento calcaneocuboideo inferior.
-
-#### C. Cara externa
-
-- La **[[Cara externa del calcáneo]]** se relaciona con la piel.
-- Presenta el **[[Tubérculo externo del calcáneo]]**, situado en la unión del tercio anterior con los dos tercios posteriores.
-- Encima del tubérculo pasa el canal del peroneo lateral corto.
-- Debajo del tubérculo pasa el canal del peroneo lateral largo.
-- El tubérculo presta inserción a las vainas fibrosas de estos tendones.
-- Detrás y por arriba del tubérculo suele existir una impresión rugosa para el ligamento calcaneoperoneo.
-
-#### D. Cara interna
-
-- La **[[Cara interna del calcáneo]]** está excavada.
-- Forma el **[[Canal calcáneo interno]]**.
-- Por este canal pasan músculos, vasos y nervios desde la región posterior de la pierna hacia la planta del pie.
-- El límite posterior del canal es la tuberosidad interna.
-- El límite anterior es el **[[Sustentaculum tali]]** o apófisis menor del calcáneo.
-- En la base del sustentaculum tali pasa el canal del flexor propio del dedo gordo.
-- En su borde libre existe otro canal para el flexor común de los dedos.
-
-#### E. Cara anterior
-
-- La **[[Cara anterior del calcáneo]]** se articula con el cuboides.
-- Su carilla articular:
-  - es cóncava verticalmente;
-  - es convexa transversalmente.
-- Su borde superior es delgado y cortante.
-- Esta disposición tiene importancia quirúrgica en la amputación mediotarsiana de Chopart.
-- La carilla anterior se apoya sobre la **[[Apófisis mayor del calcáneo]]**.
-
-#### F. Cara posterior
-
-- La **[[Cara posterior del calcáneo]]** es más ancha por abajo que por arriba.
-- Forma la parte posterior del talón.
-- Su mitad inferior:
-  - es rugosa;
-  - se continúa con las tuberosidades inferiores;
-  - recibe el tendón de Aquiles.
-- Su mitad superior es lisa.
-- Entre esta mitad superior y el tendón de Aquiles se interpone una bolsa serosa.
-
-#### Conexiones
-
-- El calcáneo se articula con dos huesos:
-  - por arriba, con el astrágalo;
-  - por delante, con el cuboides.
-
-#### Inserciones musculares
-
-- El calcáneo presta inserción a ocho músculos.
-- En la cara posterior se insertan:
-  - plantar delgado;
-  - tríceps sural por medio del tendón de Aquiles.
-- En la cara superior se inserta el pedio.
-- En la cara inferior se insertan:
-  - flexor corto común de los dedos;
-  - aductor del dedo gordo;
-  - abductor del dedo pequeño;
-  - fascículo externo del accesorio del flexor largo común;
-  - a veces, tibial posterior.
-- En la cara interna se inserta el fascículo interno del accesorio del flexor largo común.
-
-#### Variedades
-
-- La carilla anterointerna de la cara superior se divide con frecuencia en dos porciones.
-- Esta división se observa también en la carilla correspondiente del astrágalo.
-- La tuberosidad externa puede quedar aislada si no se suelda su punto de osificación especial.
-- En ese caso simula un hueso sesamoideo.
-- El tubérculo externo puede faltar.
-- También puede desarrollarse mucho y formar la **[[Apófisis submaleolar]]**.
-- La eminencia del talón está muy desarrollada en el hombre y apenas marcada en los monos.
-- El grado de prominencia del talón tiene valor antropológico.
-
-#### 3. Cuboides
-
-- El **[[Cuboides]]** está situado delante de la apófisis mayor del calcáneo.
-- Prolonga la dirección del calcáneo.
-- Es libre en su parte externa.
-- Por delante corresponde al cuarto y quinto metatarsianos.
-- Por dentro corresponde al escafoides y a la tercera cuña.
-- Presenta seis caras.
-
-#### A. Cara superior
-
-- La **[[Cara superior del cuboides]]** forma parte del dorso del pie.
-- Mira hacia arriba y afuera.
-- Es plana e irregular.
-- Está cubierta por ligamentos y por el músculo pedio.
-
-#### B. Cara inferior
-
-- La **[[Cara inferior del cuboides]]** presenta la **[[Cresta del cuboides]]**.
-- Esta cresta:
-  - se sitúa en la parte media o algo anterior;
-  - se dirige oblicuamente de atrás adelante y de fuera adentro;
-  - recibe el ligamento calcaneocuboideo inferior.
-- La cresta divide la cara inferior en dos partes:
-  - una parte posterior rugosa para inserciones ligamentosas y musculares;
-  - una parte anterior excavada en canal.
-- La parte anterior forma el **[[Canal del cuboides]]**.
-- En estado fresco, una expansión del ligamento calcaneocuboideo convierte el canal en conducto.
-- Por este conducto pasa el tendón del peroneo lateral largo.
-- Cerca del borde externo puede observarse una impresión oval relacionada con el hueso peroneo del tendón del peroneo lateral largo.
-
-#### C. Cara posterior
-
-- La **[[Cara posterior del cuboides]]** es articular para el calcáneo.
-- Es convexa transversalmente y cóncava verticalmente.
-- Tiene forma triangular.
-- Su base corresponde a la cara dorsal.
-- Su vértice se prolonga hacia abajo y adentro.
-- Este vértice forma la **[[Apófisis piramidal del cuboides]]**.
-
-#### D. Cara anterior
-
-- La **[[Cara anterior del cuboides]]** es articular.
-- Está dividida por una cresta vertical obtusa.
-- La carilla interna se articula con el cuarto metatarsiano.
-- La carilla externa se articula con el quinto metatarsiano.
-
-#### E. Cara interna
-
-- La **[[Cara interna del cuboides]]** presenta una carilla oval para la tercera cuña.
-- Detrás de esta carilla puede existir una pequeña carilla para el escafoides.
-- El resto de la cara interna es rugoso y ligamentoso.
-
-#### F. Cara externa
-
-- La **[[Cara externa del cuboides]]** queda reducida a un borde del borde externo del pie.
-- Presenta una escotadura.
-- Esta escotadura inicia el canal del peroneo lateral largo.
-
-#### Conexiones
-
-- El cuboides se articula con:
-  - calcáneo;
-  - tercera cuña;
-  - cuarto metatarsiano;
-  - quinto metatarsiano;
-  - a veces, escafoides.
-
-#### Inserciones musculares
-
-- El cuboides recibe:
-  - una expansión tendinosa del tibial posterior;
-  - el abductor oblicuo del dedo gordo;
-  - a veces, fascículos del flexor corto del dedo gordo.
-
-#### 4. Escafoides
-
-- El **[[Escafoides]]**, o navicular, está situado por dentro del cuboides y en el borde interno del pie.
-- Se articula:
-  - por detrás, con la cabeza del astrágalo;
-  - por delante, con las tres cuñas.
-- Está aplanado de delante atrás.
-- Es convexo por delante y profundamente excavado por detrás.
-- Su forma recuerda una barquilla.
-- Presenta:
-  - dos caras;
-  - dos bordes;
-  - dos extremos.
-
-#### A. Caras
-
-- La **[[Cara posterior del escafoides]]** es una cavidad profunda, regular y oval.
-- Es más ancha que alta.
-- Recibe la cabeza del astrágalo.
-- La **[[Cara anterior del escafoides]]** está dividida en tres carillas triangulares.
-- Estas carillas corresponden:
-  - a la primera cuña;
-  - a la segunda cuña;
-  - a la tercera cuña.
-
-#### B. Bordes
-
-- El **[[Borde superior del escafoides]]** es rugoso.
-- Recibe ligamentos dorsales.
-- El **[[Borde inferior del escafoides]]** también es rugoso.
-- Puede presentar una pequeña carilla para el cuboides.
-
-#### C. Extremos
-
-- El **[[Extremo interno del escafoides]]** forma el tubérculo del escafoides.
-- Este tubérculo se dirige hacia abajo y atrás.
-- Recibe la inserción principal del tibial posterior.
-- El extremo externo es más estrecho y se relaciona con el cuboides cuando existe carilla articular.
-
-#### Conexiones
-
-- El escafoides se articula con:
-  - astrágalo;
-  - primera cuña;
-  - segunda cuña;
-  - tercera cuña;
-  - a veces, cuboides.
-
-#### Inserciones musculares
-
-- El escafoides recibe el tendón del tibial posterior.
-
-#### Variedad
-
-- El tubérculo del escafoides puede acompañarse de un hueso accesorio.
-- Este hueso accesorio se denomina **[[Tibial externo]]** o escafoides accesorio.
-
-#### 5. Cuñas
-
-- Las **[[Cuñas del tarso]]** son tres huesos colocados entre el escafoides, el cuboides y los metatarsianos.
-- Se numeran de dentro afuera:
-  - primera cuña;
-  - segunda cuña;
-  - tercera cuña.
-- La primera cuña es la mayor.
-- La tercera cuña es intermedia.
-- La segunda cuña es la menor.
-
-#### A. Primera cuña
-
-- La **[[Primera cuña]]** está situada en el borde interno del pie.
-- Tiene forma de cuña con base inferior y vértice superior.
-- Presenta cuatro caras, una base y un vértice.
-- La cara posterior:
-  - es triangular;
-  - es ligeramente cóncava;
-  - se articula con la carilla interna del escafoides.
-- La cara anterior:
-  - se articula con el primer metatarsiano;
-  - es convexa;
-  - está alargada verticalmente;
-  - tiene concavidad lateral semilunar.
-- La cara interna:
-  - es rugosa;
-  - presenta una depresión;
-  - recibe, en su parte anteroinferior, el tibial anterior.
-- La cara externa presenta dos carillas superiores:
-  - una anterior, pequeña, para el segundo metatarsiano;
-  - una posterior, mayor, para la segunda cuña.
-- Por debajo de estas carillas hay rugosidades para ligamentos interóseos.
-- La base o cara inferior sobresale en la planta.
-- Recibe ligamentos y expansiones del tibial posterior.
-- El vértice o cara superior forma parte del dorso del pie.
-- Sus dos tercios posteriores son delgados y oblicuos junto a la segunda cuña.
-- Su tercio anterior es más grueso y se relaciona con el segundo metatarsiano.
-
-#### Conexiones
-
-- La primera cuña se articula con:
-  - escafoides;
-  - primer metatarsiano;
-  - segunda cuña;
-  - segundo metatarsiano.
-
-#### Inserciones musculares
-
-- La primera cuña recibe:
-  - tibial anterior;
-  - tibial posterior;
-  - primer interóseo dorsal.
-
-#### B. Segunda cuña
-
-- La **[[Segunda cuña]]** es la menor de las tres cuñas.
-- Tiene base superior y vértice inferior.
-- Presenta:
-  - cara anterior;
-  - cara posterior;
-  - cara interna;
-  - cara externa;
-  - base;
-  - vértice.
-- La cara posterior:
-  - es triangular;
-  - es ligeramente cóncava;
-  - se articula con la carilla media del escafoides.
-- La cara anterior:
-  - es triangular;
-  - se articula con el segundo metatarsiano.
-- La cara interna se articula con la primera cuña.
-- En esta cara, la carilla posterior y superior tiene forma de escuadra.
-- Por debajo y delante hay rugosidades para ligamentos interóseos.
-- La cara externa se articula con la tercera cuña.
-- Presenta una carilla posterior y rugosidades anteriores.
-- La base superior es cuadrilátera, dorsal y rugosa.
-- El vértice inferior es delgado y cortante.
-
-#### Conexiones
-
-- La segunda cuña se articula con:
-  - escafoides;
-  - segundo metatarsiano;
-  - primera cuña;
-  - tercera cuña.
-
-#### Inserciones musculares
-
-- La segunda cuña recibe una expansión del tibial posterior.
-
-#### C. Tercera cuña
-
-- La **[[Tercera cuña]]** se parece a la segunda, pero es más voluminosa.
-- Tiene base superior, vértice inferior y cuatro caras.
-- La cara posterior se articula con la carilla externa del escafoides.
-- La cara anterior se articula con el tercer metatarsiano.
-- La cara interna presenta dos carillas:
-  - posterior, para la segunda cuña;
-  - anterior, para el segundo metatarsiano.
-- Entre estas dos carillas hay una depresión rugosa para ligamentos.
-- La cara externa presenta:
-  - una carilla posterior para el cuboides;
-  - una carilla anterior, pequeña e inconstante, para el cuarto metatarsiano.
-- El resto de la cara externa es rugoso y ligamentoso.
-- La base superior es cuadrangular, dorsal y rugosa.
-- El vértice inferior es redondeado, desigual y dirigido de delante atrás.
-
-#### Conexiones
-
-- La tercera cuña se articula con:
-  - escafoides;
-  - segunda cuña;
-  - segundo metatarsiano;
-  - cuboides;
-  - tercer metatarsiano;
-  - a veces, cuarto metatarsiano.
-
-#### Inserciones musculares
-
-- La tercera cuña recibe:
-  - tibial posterior;
-  - flexor corto del dedo gordo;
-  - abductor oblicuo del dedo gordo.
-
-#### 6. Conglomerado óseo del tarso
-
-- El **[[Conglomerado óseo del tarso]]** forma una bóveda de concavidad inferior.
-- Su cara superior:
-  - es convexa de delante atrás;
-  - es convexa transversalmente.
-- Su cara inferior es muy cóncava.
-- En la región plantar se forma el **[[Canal del tarso]]**.
-- Este canal:
-  - tiene dirección anteroposterior;
-  - está limitado por grandes eminencias laterales;
-  - protege órganos importantes durante la estación vertical y la marcha.
-- A diferencia del carpo, el tarso es más largo en sentido anteroposterior que transversal.
-- Es estrecho por detrás.
-- Se ensancha progresivamente hacia el metatarso.
-
-#### 7. Conformación interior y arquitectura de los huesos del tarso
-
-- Los huesos del tarso pertenecen a la clase de los huesos cortos.
-- Están formados por tejido esponjoso recubierto por una capa delgada de tejido compacto.
-- Las trabéculas del tejido esponjoso se disponen según las fuerzas que soporta el pie.
-- Para comprender esta arquitectura se consideran:
-  - huesos de la extremidad inferior de la pierna;
-  - astrágalo;
-  - calcáneo.
-
-#### A. Huesos de la extremidad inferior de la pierna
-
-- En la extremidad inferior de la pierna, las trabéculas tibiales son verticales.
-- Inciden normalmente sobre la superficie articular del astrágalo.
-- Según Destot, el peso transmitido por la tibia no cae en el centro de la polea astragalina.
-- Cae sobre la parte externa de la polea.
-
-#### B. Arquitectura del astrágalo
-
-- El astrágalo transmite y reparte las presiones recibidas desde la pierna.
-- Sus trabéculas se organizan en dos grupos principales.
-- El **[[Primer grupo trabecular del astrágalo]]**:
-  - se dirige de arriba abajo y de delante atrás;
-  - ocupa el cuerpo del astrágalo;
-  - va desde la carilla tibial hasta la carilla calcánea posterior;
-  - se continúa en el calcáneo con fibras de dirección semejante.
-- El **[[Segundo grupo trabecular del astrágalo]]**:
-  - se dirige de arriba abajo y de atrás adelante;
-  - parte también de la carilla tibial;
-  - cruza al primer grupo;
-  - termina en la carilla escafoidea.
-- La dirección del segundo grupo continúa en el escafoides, la primera cuña y el primer metatarsiano.
-- Esta arquitectura muestra dos vías de transmisión:
-  - una posterior, hacia el calcáneo;
-  - una anterior, hacia el escafoides y la cabeza del primer metatarsiano.
-- En la cabeza del astrágalo existe un sistema accesorio de trabéculas verticales.
-- Este sistema termina en la carilla anterointerna, articulada con la apófisis menor del calcáneo.
-
-#### C. Arquitectura del calcáneo
-
-- En el calcáneo se describen tres sistemas trabeculares.
-- El **[[Primer sistema trabecular del calcáneo]]**:
-  - parte de la lámina compacta de la carilla astragalina posterior;
-  - se dirige hacia abajo y atrás;
-  - se abre en abanico hacia la parte posterior del calcáneo;
-  - alcanza la inserción del tendón de Aquiles y las tuberosidades del talón.
-- El **[[Segundo sistema trabecular del calcáneo]]**:
-  - nace en la fosa calcaneoastragalina;
-  - se dirige hacia abajo y adelante;
-  - termina en la carilla articular cuboidea.
-- El **[[Tercer sistema trabecular del calcáneo]]**:
-  - va desde la carilla cuboidea hacia la cara posterior;
-  - primero desciende y luego asciende;
-  - describe una curva cóncava hacia arriba;
-  - cruza los otros sistemas.
-- Entre los sistemas trabeculares anteriores queda una zona clara.
-- Esta zona puede convertirse en una cavidad medular.
-- Es el **[[Punto débil del calcáneo]]**.
-- Las fuerzas transmitidas desde el astrágalo se reparten:
-  - hacia atrás, al talón y a las tuberosidades calcáneas;
-  - hacia delante, al cuboides, a las cuñas y a los metatarsianos.
-
-#### Desarrollo
-
-- El calcáneo se desarrolla por dos puntos de osificación.
-- El **[[Punto primitivo del calcáneo]]** aparece en la parte media del cartílago hacia el cuarto o quinto mes fetal.
-- El **[[Punto secundario del calcáneo]]** aparece después del nacimiento, entre los siete y diez años.
-- Este punto forma:
-  - la superficie posterior del calcáneo;
-  - las dos tuberosidades de la cara inferior.
-- Rambaud y Renault describen además un punto especial para la tuberosidad externa.
-- Los puntos epifisarios del calcáneo se sueldan al punto primitivo entre los dieciséis y veinte años.
-- Cada uno de los demás huesos del tarso se desarrolla por un punto de osificación especial.
-- El punto óseo del astrágalo aparece en los cuatro últimos meses de la vida fetal.
-- Según Rambaud y Renault aparece en el sexto mes.
-- Según Sappey aparece en el noveno mes.
-- El punto óseo del cuboides y el del primer cuneiforme aparecen durante el primer año posnatal.
-- El punto del escafoides aparece entre los cuatro y cinco años.
-- Los puntos de la segunda y tercera cuñas aparecen casi en la misma época.
-
-#### 8. Huesillos supernumerarios del tarso
-
-- Las piezas del tarso pueden aumentar o disminuir en número.
-- Los **[[Huesillos supernumerarios del tarso]]** pueden ser frecuentes o excepcionales.
-- Su importancia clínica aumentó con el uso de la radiografía.
-- Pueden confundirse con fracturas parciales.
-- También pueden causar dolor o deformidades del pie durante la adolescencia.
-- Según Pfitzner, sus caracteres comunes son:
-  - son inconstantes;
-  - son más frecuentes en la raza negra;
-  - tienen situación fija;
-  - no son verdaderos sesamoideos;
-  - pueden estar libres, soldados o unidos por tejido fibroso;
-  - se desarrollan desde un núcleo cartilaginoso que empieza a osificarse hacia los once o doce años;
-  - con frecuencia son bilaterales.
-
-#### A. Huesillos frecuentes
-
-- Entre los huesillos frecuentes se describen:
-  - tibial externo;
-  - hueso trígono;
-  - intermetatarsiano;
-  - hueso peroneo;
-  - hueso vesaliano.
-- El **[[Tibial externo]]**, o escafoides accesorio, es el huesillo tarsiano más frecuente.
-- Mide de 10 a 12 mm.
-- Tiene forma triangular, con base anterior.
-- Cubre el tubérculo del escafoides.
-- Puede estar libre o soldado al escafoides.
-- Según Volkow, se relaciona con hipótesis morfológicas sobre la trifalangia primitiva del dedo gordo.
-- El **[[Hueso trígono]]**, o astrágalo accesorio, está situado detrás del astrágalo.
-- Se ubica en el reborde externo del canal del flexor propio del dedo gordo.
-- Es frecuente en 7 a 10 por ciento de los casos.
-- Aparece hacia los doce años.
-- Puede quedar aislado o soldarse al astrágalo.
-- Tiene importancia clínica porque puede confundirse con una fractura del tubérculo posterior del astrágalo.
-- El **[[Intermetatarsiano]]** se sitúa en la parte posterior y superior del primer espacio interóseo.
-- Está entre el primer cuneiforme y los dos primeros metatarsianos.
-- Se interpreta como un metatarsiano supernumerario rudimentario.
-- El **[[Hueso peroneo]]**, o cuboides accesorio, se localiza bajo el borde externo del cuboides.
-- Suele tener forma ovalada.
-- Puede prolongarse hacia atrás bajo la apófisis mayor del calcáneo.
-- Se relaciona con el tendón del peroneo lateral largo, que se inserta en él sin englobarlo.
-- Se observa aproximadamente en 7 por ciento de los casos.
-- El **[[Hueso vesaliano]]** es raro.
-- Se relaciona con el extremo posterior del quinto metatarsiano.
-- Tiene forma triangular.
-- Debe distinguirse de la apófisis estiloides aislada del quinto metatarsiano.
-
-#### B. Huesillos excepcionales
-
-- El **[[Cuboides secundario]]** es pequeño.
-- Se sitúa entre el cuboides y el escafoides, en la cara plantar del pie.
-- Puede estar libre o soldado a la parte posterior del escafoides.
-- Cuando se suelda modifica la carilla articular del escafoides.
-- La **[[Duplicidad del primer cuneiforme]]** corresponde al cuneiforme bipartido.
-- Está formada por dos piezas:
-  - una superior o dorsal;
-  - una inferior o plantar.
-- El **[[Escafoides bipartido]]** corresponde a una división vertical del escafoides.
-- Sus dos núcleos yuxtapuestos conservan la forma general del hueso.
-- El **[[Calcáneo supernumerario]]** se sitúa en la apófisis mayor del calcáneo.
-- Ocupa el ángulo entre:
-  - cabeza del astrágalo;
-  - calcáneo;
-  - cuboides.
-- El **[[Sustentaculum tali proprium]]**, o hueso subtibial de Pfitzner, se sitúa en la parte interna del calcáneo.
-- Corresponde a la apófisis menor cuando aparece como pieza independiente.
-- También se citan como rarezas:
-  - proceso peroneo independiente del calcáneo;
-  - huesillo dorsal astragaloescafoideo;
-  - uncinátum de la cara plantar del tercer cuneiforme;
-  - intercuneiforme.
-
-#### Reducción numérica de los huesos del tarso
-
-- La **[[Reducción numérica de los huesos del tarso]]** se produce por soldadura de dos o más piezas inmediatas.
-- Pueden soldarse:
-  - calcáneo y escafoides;
-  - astrágalo y calcáneo;
-  - cuñas entre sí;
-  - cuñas con el escafoides.
-- Estas sinostosis son frecuentes.
-- En muchos casos se explican por procesos patológicos relacionados con la edad.
-- Esta explicación no debe generalizarse.
-- También se encuentran sinostosis tarsianas en sujetos jóvenes sin indicios de patología.
-- Leboucq observó soldadura calcaneoescafoidea y calcaneoastragalina en fetos humanos de tres meses.
-- En esa edad, los huesos del tarso todavía son cartilaginosos.
-- Por ello se admiten dos grupos de soldaduras:
-  - patológicas;
-  - congénitas o no patológicas.
-- Las soldaduras congénitas dependen de una desviación local del proceso embriogénico.
-- Pueden considerarse anomalías de eversión.
-- Estas anomalías expresan modificaciones morfológicas vinculadas a la adaptación funcional del pie humano a la bipedestación.
-- En las razas civilizadas, el uso continuo de calzado estrecho favorece la anquilosis progresiva del pie.
-- El calzado estrecho:
-  - comprime los huesos del pie;
-  - los aprieta unos contra otros;
-  - inmoviliza parcialmente las articulaciones;
-  - favorece que las articulaciones se vuelvan inútiles y tiendan a desaparecer.
+# Tarso — Huesos del tarso: astrágalo, calcáneo y restantes
+
+## Generalidades del tarso
+
+El **[[Tarso]]** está formado por siete piezas óseas cortas, dispuestas en dos hileras. La hilera *posterior* comprende únicamente el **[[Astragalo|astrágalo]]** (superior) y el **[[Calcaneo|calcáneo]]** (inferior). La hilera *anterior* comprende cinco huesos: hacia fuera el **[[Cuboides]]**, hacia dentro el **[[Escafoides-Tarsiano|escafoides]]**, y en su cara anterior las **[[Cuneas-del-Tarso|tres cuñas]]**. En conjunto, la cara superior del tarso es doblemente convexa (bóveda), mientras que la cara inferior es profundamente cóncava, alojando el *canal del tarso* donde se protegen vasos, nervios y tendones. A diferencia del carpo, el tarso es mucho más prolongado en sentido anteroposterior y, relativamente estrecho en su parte posterior, se ensancha progresivamente hacia el metatarso.
+
+---
+
+## 1. Astrágalo
+
+El astrágalo es el más elevado de los huesos del tarso. Se sitúa entre los huesos de la pierna (que descansan sobre él) y el calcáneo (que lo separa del suelo), transmitiendo gran parte del peso corporal. Es un hueso corto, ligeramente aplanado de arriba abajo y prolongado de delante atrás, con el diámetro anteroposterior aproximadamente un tercio más largo que el transversal. Se distinguen en él tres porciones: el *cuerpo* (tres cuartas partes o cuatro quintos del hueso), la *cabeza* (porción anterior redondeada) y el *cuello* (zona intermedia estrechada). En su conjunto presenta seis caras.
+
+### Caras del astrágalo
+
+#### Cara superior
+
+La cara superior está casi enteramente ocupada por la **[[Polea-Astragalina]]**, superficie articular para la [[Tibia]], de forma cuadrilátera, más ancha en su parte anterior, convexa de delante atrás y cóncava transversalmente. En ella se distinguen:
+- **Garganta** anteroposterior muy obtusa, más próxima al borde interno
+- **Dos vertientes** (interna y externa) ligeramente inclinadas entre sí
+- **Dos bordes laterales** semicirculares; el interno, más elevado y cortante, se ensancha posteriormente formando una carilla triangular de base posteroinferior
+
+Por delante de la polea, la cara superior del cuello es irregular, combada hacia dentro y acribillada de agujeros vasculares; presenta una depresión donde se aloja la tibia durante la flexión del pie.
+
+![FIG.455](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.455_Astragalo_cara_superior.png)
+> *Vista superior del astrágalo: la polea astragalina (1) con sus bordes interno (2) y externo (3), las carillas para el maléolo interno (4) y externo (5), la cabeza (6) y el cuello (7).*
+
+#### Cara inferior
+
+La cara inferior se articula con el calcáneo mediante dos carillas y un canal:
+- **Carilla anterointerna** — prolongada y convexa de delante atrás; a veces subdividida en dos secundarias
+- **Carilla posteroexterna** — mucho más grande, oblicua hacia abajo y atrás, plana transversalmente y muy cóncava en sentido anteroposterior
+- **[[Ranura-Astragalina]]** — canal rugoso oblicuo (de atrás-adentro a delante-afuera) que separa ambas carillas; su extremo anterior, junto con la ranura calcánea, forma el **[[Seno-del-Tarso]]** (*sinus tarsi* o *hueco calcaneoastragalino*)
+
+Asimismo, en aproximadamente un tercio de los astrágalos existe una prolongación anterolateral de la carilla posteroexterna (descrita por Morestin), en forma de carilla de 2–12 mm que se desarrolla en el punto de apoyo durante la flexión y rotación externa del pie.
+
+![FIG.456](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.456_Astragalo_cara_inferior.png)
+> *Cara inferior del astrágalo: carilla posteroexterna (1) y anterointerna (2) para el calcáneo, canal rugoso de separación (3), cabeza (4) y canal del flexor largo del dedo gordo (5).*
+
+#### Cara externa
+
+La cara externa se articula con el [[Perone|maléolo peroneo]] mediante la **[[Carilla-Peronea-del-Astragalo]]**, de forma triangular con base superior y vértice redondeado. La base se continúa con el borde externo de la polea astragalina. Esta carilla asienta sobre la **[[Apofisis-Externa-del-Astragalo]]**, porción muy proyectada hacia fuera. Por delante de la carilla articular se inserta el *ligamento peroneoastragalino anterior*; por detrás, el *ligamento peroneoastragalino posterior*.
+
+![FIG.457](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.457_Astragalo_cara_externa._1._carlla_triangular_destinada_a_articular_con_el_maleol.png)
+> *Cara externa del astrágalo: carilla triangular para el maléolo externo (1), polea astragalina de perfil (2, 2), cabeza (3) y cuello (4).*
+
+#### Cara interna
+
+La cara interna se articula con el [[Tibia|maléolo tibial]] mediante una carilla en forma de coma horizontal (⌒), con la cabeza anterior y la cola posterior, de 25 mm de longitud y 12 mm de altura media. Se continúa por arriba con la polea astragalina. Por delante se extiende la superficie rugosa del cuello; por debajo del borde cóncavo de la coma, una banda rugosa donde se inserta el fascículo profundo del **[[Ligamento-Lateral-Interno]]** de la articulación tibiotarsiana.
+
+![FIG.458](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.458_cual_se_inserta_el_ligamento_peroneoastragalino_anterior_esta_circunscrita_por_d.png)
+> *Cara interna del astrágalo: carilla para el maléolo interno (1), superficie rugosa para el ligamento lateral interno profundo (2), polea (3, 3), cabeza (4) y cuello (5).*
+
+#### Cara anterior (cabeza del astrágalo)
+
+La cara anterior, articular en toda su extensión, constituye la **[[Cabeza-del-Astragalo]]**, más ancha que alta. Se articula con la cavidad glenoidea de la cara posterior del escafoides. Como la carilla escafoidea es menor que la cabeza astragalina, una porción inferointerna queda extraescafoidea (triangular de base posterior), en relación con el *ligamento calcaneoescafoideo inferior*.
+
+La cabeza no se alinea rectamente con el cuerpo: experimenta una triple desviación en el cuello:
+- **Ángulo de inclinación** — en plano vertical sagital, los ejes del cuerpo y del cuello forman un ángulo abierto hacia abajo de **115°** en promedio; es más cerrado en pies arqueados
+- **Ángulo de declinación** — en plano horizontal, forman un ángulo de **158°** en el adulto, orientando la cabeza hacia el escafoides y el primer metatarsiano
+- **Ángulo de torsión (rotación)** — el eje mayor de la carilla articular, visto de frente, forma con la horizontal un ángulo abierto hacia fuera de ~**45°**; nulo en el recién nacido, se desarrolla con la marcha bípeda
+
+![FIG.459](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.459_Angulos_de_inclinacion_de_declinacion_y_rotacion_del_astragalo_sus_principales_v.png)
+> *Ángulos del astrágalo (T.J.): A — inclinación (vista de perfil externo); B — declinación (vista superior horizontal); C — rotación (vista frontal). Compara adulto normal (I), recién nacido (II) y pie plano congénito (III).*
+
+#### Cara posterior
+
+La cara posterior es muy reducida (casi un borde), con un canal oblicuo (de arriba-afuera a abajo-adentro) para el tendón del **[[Musculo-Flexor-Largo-del-Dedo-Gordo]]**. Su labio externo es más pronunciado y representa el ***os trigonum*** de Bardenleben cuando se ha soldado al hueso; en él se insertan el *ligamento peroneoastragalino posterior* y el *ligamento posterior de la articulación astragalocalcánea*.
+
+![FIG.460](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.460_Astragalo_cara_posterior.png)
+> *Cara posterior del astrágalo: polea (1, 1), canal del flexor largo del dedo gordo (2), superficie triangular por bifurcación del borde externo de la polea (3), carillas maleolares (4, 5).*
+
+### Conexiones del astrágalo
+
+El astrágalo se articula con cuatro huesos: por arriba y adentro con la **tibia**, por fuera con el **peroné**, por abajo con el **calcáneo** y por delante con el **escafoides**.
+
+---
+
+## 2. Calcáneo
+
+El calcáneo es el hueso más voluminoso del tarso y constituye su parte posteroinferior. Separado de los huesos de la pierna por el astrágalo, descansa directamente en el suelo. Prolongado de delante atrás y aplanado transversalmente, presenta forma irregularmente cúbica con seis caras orientadas igual que las del astrágalo.
+
+### Caras del calcáneo
+
+#### Cara superior
+
+![FIG.461](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.461_Calcaneo_cara_superior.png)
+> *Cara superior del calcáneo: carilla posteroexterna (1) y anterointerna (2) para el astrágalo, ranura calcánea (3), carilla anterior para el cuboides (4) y tubérculo calcáneo externo (5).*
+
+En sus dos tercios anteriores se articula con el astrágalo mediante:
+- **Carilla anterointerna** — prolongada y cóncava de delante atrás; a veces subdividida en dos secundarias
+- **Carilla posteroexterna** — convexa de delante atrás, más extensa que la anterior
+- **[[Ranura-Calcánea]]** — canal oblicuo hacia delante-afuera; junto con la ranura astragalina forma el *seno del tarso*; presta inserción al **[[Ligamento-Interoseo-Astragalocalcaneo]]**
+
+Por detrás de las carillas articulares, la cara superior es desigual y rugosa, en relación con la masa celulograsienta que separa el **[[Tendon-de-Aquiles]]** de la articulación tibiotarsiana.
+
+#### Cara inferior
+
+![FIG.462](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.462_Calcaneo_cara_inferior.png)
+> *Cara inferior del calcáneo: tuberosidades interna (1) y externa (2), apófisis menor con su canal (3, 3'), canal del flexor largo del dedo gordo (4), tubérculo externo (5) y carilla para el cuboides (6).*
+
+La cara inferior es irregular y muy vascular. De atrás hacia delante:
+- **Tuberosidad interna** — la más voluminosa; inserta el *flexor corto plantar* y el *abductor del dedo pequeño*
+- **Tuberosidad externa** — más pequeña
+- **Superficie rugosa longitudinal** — para el gran *ligamento calcaneocuboideo inferior*
+- **Tuberosidad anterior** — para los fascículos profundos del mismo ligamento
+
+#### Cara externa
+
+La cara externa está en relación directa con la piel. En la unión del tercio anterior con los dos tercios posteriores se encuentra el **[[Tuberculo-Externo-del-Calcaneo]]**:
+- **Por encima** del tubérculo: canal para el tendón del *peroneo lateral corto*
+- **Por debajo** del tubérculo: canal para el tendón del *peroneo lateral largo*
+- El tubérculo en sí inserta las vainas fibrosas de ambos músculos
+- Por encima y detrás del tubérculo se encuentra con frecuencia una *impresión rugosa* para el *ligamento peroneocalcáneo*
+
+![FIG.463](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.463_mos_elementos_osteologicos_que.png)
+> *Cara externa del calcáneo: carillas para el astrágalo (1, 2), ranura de separación (3), cara posterior (4), tubérculo externo (5) separando los canales del peroneo lateral largo (6) y corto (7), cara anterior (8).*
+
+#### Cara interna
+
+La cara interna constituye el **[[Canal-Calcaneo-Interno]]**, amplio canal oblicuo hacia abajo-adelante para el paso de músculos, vasos y nervios plantares. Sus límites:
+- **Por detrás**: tuberosidad interna
+- **Por delante**: **[[Apofisis-Menor-del-Calcaneo]]** (*sustentaculum tali*), eminencia que soporta la parte interna del astrágalo (*talus*); en su base inferior discurre el canal del *flexor largo del dedo gordo*, y en su borde libre el canal del *flexor común de los dedos*
+
+![FIG.464](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.464_Calcaneo_cara_interna.png)
+> *Cara interna del calcáneo: carillas astragalinas (1, 2), ranura (3), apófisis menor/sustentaculum tali (4), canales del flexor largo del dedo gordo (5) y del flexor común (5'), apófisis mayor (6), carilla para cuboides (7) y tuberosidad interna (8).*
+
+#### Cara anterior
+
+La cara anterior presenta una carilla articular cóncava verticalmente y convexa transversalmente para la cara posterior del cuboides. Asienta sobre la **[[Apofisis-Mayor-del-Calcaneo]]**, columna ósea de importancia quirúrgica en la amputación de Chopart.
+
+#### Cara posterior
+
+La cara posterior, más ancha abajo que arriba, forma la prominencia del *talón*:
+- **Mitad inferior** — rugosa; inserción del *tendón de Aquiles* (y del *plantar delgado*)
+- **Mitad superior** — lisa; separada del tendón por una **[[Bolsa-Serosa-Retrocalcanea]]**
+
+![FIG.465](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.465_Calcanco_cara_posterior.png)
+> *Cara posterior del calcáneo: superficie rugosa para el tendón de Aquiles (1, 1), zona lisa separada por la bolsa serosa (2), apófisis menor que sobrepuja (3), canal del flexor largo del dedo gordo (4), tuberosidad interna (5).*
+
+### Inserciones musculares del calcáneo
+
+![FIG.466](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.466_.png)
+> *Inserciones musculares del calcáneo (cara inferior A, superior B, posterior C); canal del flexor del dedo gordo (9) y del flexor largo común (10).*
+
+El calcáneo inserta ocho músculos:
+- **Cara posterior** — plantar delgado y tríceps sural (mediante el tendón de Aquiles)
+- **Cara superior** — músculo pedio
+- **Cara inferior** — flexor corto común de los dedos, abductor del dedo gordo, abductor del dedo pequeño, fascículo externo del accesorio del flexor largo común, y a veces el tibial posterior
+- **Cara interna** — fascículo interno del accesorio del flexor largo común
+
+### Conexiones del calcáneo
+
+El calcáneo se articula con dos huesos: por arriba con el **astrágalo** y por delante con el **cuboides**.
+
+### Variedades del calcáneo
+
+La carilla anterointerna de la cara superior puede estar dividida en dos porciones por línea transversal en ~40% de casos. La tuberosidad externa, al formarse por un punto de osificación especial, puede quedar aislada semejando un hueso sesamoideo (Rambaud y Renault). El tubérculo externo falta en muchos sujetos; en otros adquiere un desarrollo que Hyrtl denominó *apófisis submaleolar*, con posible formación de callosidades cutáneas. Desde el punto de vista antropológico, el *talón* (parte del calcáneo posterior a la línea intermaleolar) es muy desarrollado en el hombre y apenas marcado en los monos.
+
+### Desarrollo del calcáneo
+
+El calcáneo se desarrolla por dos puntos de osificación: un *punto primitivo* (4.°–5.° mes fetal, en la parte media del cartílago) y un *punto secundario* (7–10 años posnatales, formando la cara posterior y las dos tuberosidades inferiores; Rambaud y Renault describen además un punto especial para la tuberosidad externa). Los puntos epifisarios se sueldan al primitivo entre los 16 y 20 años.
+
+---
+
+## 3. Cuboides
+
+El cuboides está situado por delante de la apófisis mayor del calcáneo, prolongando su dirección. Es libre en su parte externa; por delante corresponde a los cuartos y quintos metatarsianos, y por dentro al escafoides y la tercera cuña. Su forma cuboidea permite distinguir seis caras.
+
+### Caras del cuboides
+
+#### Cara superior
+Plana e irregular; forma parte del dorso del pie; cubierta por ligamentos y músculo pedio.
+
+#### Cara inferior
+
+![FIG.467](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.467_Cuboides_derecho_visto_por_su_cara_inferior_con_las_inserciones_musculares.png)
+> *Cara inferior del cuboides con inserciones: carilla para el calcáneo (1), borde inferior de la cara anterior (2), inserciones del abductor oblicuo del dedo gordo (3, 5), tuberosidad del cuboides para el peroneo lateral largo (4), flexor corto del dedo gordo (6), tibial posterior inconstante (7).*
+
+Es la cara más importante. En su parte media presenta la **[[Tuberosidad-del-Cuboides]]** (o *cresta del cuboides*), eminencia oval o cilindroidea oblicua (de atrás-afuera a delante-adentro), que divide la cara en:
+- **Parte posterior** — excavada y rugosa; inserciones ligamentarias y musculares (inserta el ligamento calcaneocuboideo inferior)
+- **Parte anterior** — forma el *canal del cuboides*, oblicuo hacia delante-adentro; convertido en conducto completo por el ligamento calcaneocuboideo en estado fresco; por él pasa el tendón del *peroneo lateral largo*. Con frecuencia existe en la vertiente anterior de la cresta una *impresión oval* para el sesamoideo de dicho tendón
+
+#### Cara posterior
+Articular, ligeramente convexa transversalmente y cóncava verticalmente, de forma triangular. Su vértice forma la **[[Apofisis-Piramidal-del-Cuboides]]**, eminencia proyectada hacia abajo y adentro.
+
+#### Cara anterior
+Articular, dividida en dos carillas por una cresta vertical obtusa: la carilla interna para el cuarto metatarsiano y la externa para el quinto.
+
+![FIG.468](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.468_Cuboides_derecho_A_parte_anterior_B_parte_posterior.png)
+> *Cuboides derecho, caras anterior (A) y posterior (B): carillas para calcáneo (1), cuarto metatarsiano (2), quinto metatarsiano (3), tercer cuneiforme (4) y escafoides (5).*
+
+#### Cara interna
+En su parte media: carilla articular plana y oval para la tercera cuña; por detrás puede existir una segunda carilla pequeña para el escafoides.
+
+#### Cara externa
+Reducida a un simple borde; presenta la escotadura inicial del canal del peroneo lateral largo.
+
+### Conexiones e inserciones del cuboides
+
+**Conexiones** — Se articula con cuatro huesos: calcáneo (por detrás), tercera cuña (por dentro) y cuarto y quinto metatarsianos (por delante).
+
+**Inserciones musculares** — Tibial posterior (expansión), abductor oblicuo del dedo gordo, y ocasionalmente manojos del flexor corto del dedo gordo.
+
+---
+
+## 4. Escafoides
+
+El escafoides está colocado por dentro del cuboides, a lo largo del borde interno del pie. Se articula por detrás con la cabeza del astrágalo y por delante con los tres cuneiformes. Aplanado en sentido anteroposterior, convexo por delante y excavado por detrás, ha sido comparado a una *navicilla* con el eje mayor oblicuo hacia abajo y adentro (del griego σκαφη, barquilla). Se describen en él dos caras, dos bordes y dos extremos.
+
+### Caras, bordes y extremos
+
+#### Caras
+- **Cara posterior** — cavidad profunda, segmento esférico u ovoide, para articularse con la cabeza del astrágalo
+
+![FIG.469](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.469_Escafoides_visto_por_su_cara_posterior.png)
+> *Cara posterior del escafoides: cavidad glenoidea para la cabeza del astrágalo (1), cara superior (2), extremidad externa (3) y tubérculo del escafoides—extremidad interna (4).*
+
+- **Cara anterior** — dividida por dos crestas obtusas en tres carillas triangulares, una para cada cuña
+
+#### Bordes
+- **Borde superior** — inclinado hacia abajo y adentro; parte de la cara dorsal del tarso; rugoso para ligamentos
+- **Borde inferior** — sobresale en la cara plantar; rugoso para ligamentos; a veces hay una pequeña carilla para el cuboides (articulación no constante)
+
+#### Extremos
+- **Extremo externo** — no bien delimitado, une los bordes por curva continua
+- **Extremo interno** — forma el prominente **[[Tuberculo-del-Escafoides]]**, dirigido hacia abajo y atrás; en él se inserta el tendón principal del *tibial posterior*
+
+![FIG.478](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.478_Escafoides_derecho_visto_por_detras_segun_Pfitzner.png)
+> *Escafoides derecho visto por detrás (Pfitzner): borde superior (1), tubérculo (2), cavidad glenoidea modificada a cuadrilátera por unión con el cuboides secundario (3, 4).*
+
+### Conexiones e inserciones del escafoides
+
+**Conexiones** — Se articula con cinco huesos: astrágalo (por detrás), tres cuñas (por delante) y cuboides (por fuera; no constante).
+
+**Inserciones musculares** — Únicamente el *tibial posterior* (en el tubérculo).
+
+**Variedades** — En lugar del tubérculo del escafoides puede hallarse el **[[Hueso-Tibial-Externo]]** (escafoides accesorio de Froelich), un huesillo completamente independiente.
+
+---
+
+## 5. Las tres cuñas (cuneiformes)
+
+Los tres **[[Cuneiformes]]** están enclavados entre el escafoides, el cuboides y los cuatro primeros metatarsianos. Se numeran de dentro a fuera: *primera* (grande), *segunda* (pequeña) y *tercera* (mediana).
+
+![FIG.471](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.471_Los_tres_cuneiformes_vista_posterior.png)
+> *Los tres cuneiformes vistos por su cara posterior (I, II, III): carillas para el escafoides (1–3) y carillas articulares interóseas y con el cuboides.*
+
+![FIG.472](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.472_Las_tres_cunas_cara_anterior.png)
+> *Las tres cuñas, cara anterior: distribución de las carillas para los tres primeros metatarsianos y las carillas interóseas entre cuñas y con el cuboides.*
+
+### Primera cuña (grande)
+
+Ocupa el borde interno del pie. Forma de cuña con **base abajo** (plantar) y **vértice arriba** (dorsal). Presenta cuatro caras, base y vértice:
+
+#### Caras
+- **Cara posterior** — triangular y cóncava; para la carilla interna de la cara anterior del escafoides
+- **Cara anterior** — articular, convexa de arriba abajo, semilunada (concavidad hacia fuera); para el primer metatarsiano
+- **Cara interna** — rugosa y algo excavada; en su parte anteroinferior, inserción del *tibial anterior*
+- **Cara externa** — dos carillas superiores: una pequeña anterior (para el segundo metatarsiano) y una grande posterior (para la segunda cuña); por debajo, rugosidades para ligamentos interóseos
+
+#### Base y vértice
+- **Base** (cara inferior/plantar) — ancha y desigual; inserta ligamentos y el tibial posterior
+- **Vértice** (borde superior/dorsal) — en sus dos tercios posteriores, delgado y oblicuamente dirigido (junto a la segunda cuña); en su tercio anterior, más grueso y anteroposterior (junto al segundo metatarsiano)
+
+**Conexiones** — Escafoides, segunda cuña, segundo metatarsiano y primer metatarsiano.
+
+**Inserciones musculares** — Tibial anterior, tibial posterior y primer interóseo dorsal.
+
+### Segunda cuña (pequeña)
+
+Cuña con **base superior** (dorsal) y **vértice inferior** (plantar):
+
+#### Caras
+- **Cara posterior** — triangular y ligeramente cóncava; para la carilla media del escafoides
+- **Cara anterior** — triangular; para el segundo metatarsiano
+- **Cara interna** — carilla articular en forma de cartabón (arriba-atrás) y rugosidad ligamentosa (abajo-adelante); para la primera cuña
+- **Cara externa** — carilla articular posterior y rugosidades anteriores; para la tercera cuña
+
+**Base** (cara superior) — cuadrilátera y rugosa; parte del dorso del pie.
+
+**Vértice** (borde inferior) — rectilíneo, delgado y cortante; plantar.
+
+**Conexiones** — Escafoides, segundo metatarsiano, primera cuña, tercera cuña.
+
+**Inserciones musculares** — Tibial posterior (expansión tendinosa).
+
+### Tercera cuña (mediana)
+
+Conformada como la segunda pero de mayor volumen:
+
+#### Caras
+- **Cara posterior** — plana y articular; para la carilla externa (3.ª) del escafoides
+- **Cara anterior** — plana y triangular; para el tercer metatarsiano
+- **Cara interna** — dos carillas articulares: posterior (para segunda cuña) y anterior más estrecha (para segundo metatarsiano), separadas por superficie rugosa
+- **Cara externa** — dos carillas: posterior oval (para cuboides) y anterior pequeña no constante (para cuarto metatarsiano); rugosidades interóseas inferiores
+
+**Base** (cara superior) — cuadrangular y rugosa; parte dorsal del tarso.
+
+**Vértice** (cara inferior) — redondeado, desigual, dirigido de delante atrás; plantar.
+
+**Conexiones** — Escafoides, segunda cuña, segundo metatarsiano, cuboides, cuarto metatarsiano (no constante), tercer metatarsiano.
+
+**Inserciones musculares** — Tibial posterior, flexor corto del dedo gordo y abductor oblicuo del dedo gordo.
+
+![FIG.473](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.473_Las_tres_cunas_vistas_por_su_cara_inferior_con_las_insercio_nes_musculares.png)
+> *Las tres cuñas, cara inferior con inserciones: tibial anterior en primera cuña (1), tibial posterior en las tres cuñas (2–4), flexor corto del dedo gordo (5), abductor oblicuo del dedo gordo (6), carilla de la tercera cuña con el cuboides (7).*
+
+---
+
+## 6. Arquitectura interna del tarso
+
+La arquitectura trabecular del tarso refleja los trayectos de transmisión de cargas, según la descripción de Meyer.
+
+![FIG.474](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.474_Corte_sagital_de_la_tibia_el_astragalo_y_el_calcaneo_del_lado_izquierdo_segmento.png)
+> *Corte sagital del segmento interno izquierdo (tibia, astrágalo y calcáneo): permite observar la orientación real de las trabéculas óseas in situ.*
+
+### En el astrágalo
+
+Las trabéculas se disponen en dos grupos principales:
+- **Grupo 1** — oblicuas de arriba-delante a abajo-atrás; van de la carilla tibial a la carilla calcánea posterior; continúan en el calcáneo
+- **Grupo 2** — oblicuas de arriba-atrás a abajo-delante; parten de la carilla tibial, cruzan al grupo 1, y terminan en la carilla escafoidea; continúan en el escafoides, primera cuña y primer metatarsiano
+
+En la cabeza existe además un *sistema accesorio* de trabéculas verticales que terminan en la carilla anterointerna (para el sustentaculum tali).
+
+### En el calcáneo
+
+El calcáneo presenta tres grupos trabeculares:
+- **Grupo 1** — oblicuas hacia abajo-atrás (continuación del grupo posterior del astrágalo); desde la carilla posterior del astrágalo divergen en abanico hacia el tendón de Aquiles y las tuberosidades del talón
+- **Grupo 2** — oblicuas hacia abajo-adelante (continuación del grupo anterior del astrágalo); desde la fosa calcaneoastragalina hacia la carilla cuboidea
+- **Grupo 3** — láminas de delante atrás (desde carilla cuboidea hasta cara posterior), primero descendentes y luego ascendentes, cóncavas hacia arriba, cruzando los otros grupos bajo ángulos variables
+
+Cabe destacar que en la parte anterior del calcáneo, los tres sistemas dejan entre sí un *punto débil* (espacio claro o cavidad medular), clínicamente relevante en fracturas del calcáneo.
+
+---
+
+## 7. Huesillos supernumerarios del tarso
+
+Los *ossa tarsalia* supernumerarios tienen caracteres comunes: son inconstantes (más frecuentes en la raza negra), de situación fija, sin carácter sesamoideo verdadero, contraen relaciones variables con el hueso adyacente (libres, articulados o soldados), se desarrollan desde núcleos cartilaginosos que osifican a los 11–12 años y frecuentemente son bilaterales. Su importancia clínica reside en que pueden simular fracturas parciales en traumatismos del pie y ser asiento de procesos inflamatorios en adolescentes (Mouchet y Moutier).
+
+![FIG.476](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.476_Huesillos_supernumerarios_del_tarso_segun_Mouchet_y_Moutier.png)
+> *Mapa de los huesillos supernumerarios del tarso (Mouchet y Moutier): proceso peroneo (1), calcáneo supernumerario (2), cuboides secundario (3), escafoides bipartido (4, 4), intercuneiforme (5), intermetatarsiano (6), uncinatum (7), sobre el esquema de los huesos del tarso (8–14).*
+
+![FIG.481](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.481_Huesillos_supernumerarios_del_tarso_pie_izquierdo_segun_Mouchet_y_Moutier.png)
+> *Huesillos supernumerarios en pie izquierdo (Mouchet y Moutier): hueso tibial (1), calcáneo supernumerario (2), hueso intermetatarsiano (3), situados sobre el esquema del pie izquierdo.*
+
+### Huesillos frecuentes
+
+#### Tibial externo (escafoides accesorio)
+
+El **[[Tibial-Externo]]** (escafoides supernumerario de Froelich) es el más frecuente: ~10% de pies humanos según Pfitzner. De 10–12 mm de diámetro, forma triangular de base anterior, cubre el tubérculo del escafoides. Puede estar libre o soldado (todos los grados de soldadura son posibles). Existe en la mayoría de mamíferos y es persistentemente libre en roedores; se suelda al escafoides en el adulto de oso, perro, gato y gibón. Según Volkow, podría representar un cuneiforme primitivo (en consecuencia, el primer cuneiforme sería un metatarsiano primitivo y el primer metatarsiano la primera falange del dedo gordo: hipótesis de la trifalangia del dedo gordo).
+
+#### Hueso trígono (astrágalo accesorio)
+
+El **[[Hueso-Trigono]]** está en la parte posterior del astrágalo, en el reborde externo del canal del flexor largo del dedo gordo. Descubierto por Rosenmüller (1804) y estudiado por Bardeleben (1883). Frecuencia: 7–10%. Aparece a los 12 años, libre o soldado. Se desarrolla desde el cartílago embrionario del astrágalo, dando dos piezas: el *astrágalo propiamente dicho* (anterior, mayor) y el *trígono* (posterior, menor). Esta disposición bípeda existe normalmente en vertebrados inferiores (ajolote: *intermediario I* e *intermediario II*) y en marsupiales. Desde el punto de vista clínico, puede confundirse con la ***[[Fractura-de-Shepherd]]*** (fractura del tubérculo posterior del astrágalo), fractura muy controvertida en clínica.
+
+![FIG.480](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.480_Hueso_trigono_soldado._1_astragalo_izquierdo._-_2_hueso_trigono_enteramente_sold.png)
+> *Hueso trígono enteramente soldado al astrágalo izquierdo (2): en la práctica clínica puede simular la fractura de Shepherd del tubérculo posterior.*
+
+#### Hueso peroneo (cuboides accesorio)
+
+El **[[Hueso-Peroneo]]** fue descubierto por Vesalio en 1555. Frecuencia: ~7%. Ubicado bajo el borde externo del cuboides, de forma ovalada, puede prolongarse bajo la apófisis mayor del calcáneo; corresponde generalmente a la interlínea mediotarsiana. El tendón del *peroneo lateral largo* se inserta en él pero no lo engloba (no es sesamoideo verdadero: Pfitzner). Es constante en ciertas especies de monos.
+
+#### Hueso vesaliano
+
+El **[[Hueso-Vesaliano]]** es bastante raro, en relación con el extremo posterior del quinto metatarsiano, de forma triangular, situado delante del hueso peroneo. No obstante, puede confundirse con la *apófisis estiloides* del quinto metatarsiano (que tiene punto de osificación propio y se suelda tardíamente a los 15–17 años). Clave radiológica: la apófisis prolonga el contorno diafisario normal; el vesaliano libre parece sobreañadido al contorno del hueso.
+
+### Huesillos excepcionales
+
+- **[[Cuboides-Secundario]]** — entre cuboides y escafoides, cara plantar; libre o soldado a la cara posterior del escafoides, transformando su carilla articular de ovoidea a cuadrilátera
+- **[[Primer-Cuneiforme-Bipartido]]** (Morell, 1757) — división transversal del primer cuneiforme en segmento dorsal y plantar; Pfitzner considera el segmento inferior (*precuneiforme* o *prehallux* de Bardeleben) reliquia de un sexto dedo; Volkow lo interpreta como hueso sesamoideo
+- **[[Escafoides-Bipartido]]** — división vertical del escafoides en dos núcleos yuxtapuestos que reproducen la forma general del hueso
+- **[[Calcaneo-Supernumerario]]** (Stieda, 1869; Froelich, 1909) — huesillo en el ángulo entre cabeza del astrágalo, calcáneo y cuboides (zona de la apófisis mayor)
+- **Sustentaculum tali proprium** (*subtibial* de Pfitzner) — apófisis menor del calcáneo que aparece como hueso independiente
+
+![FIG.485](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.485_Cuneiforme_bipartido_segun_Mouchet_y_Moutier_._1._proceso_troclear_del_astragalo.png)
+> *Cuneiforme bipartido (Mouchet y Moutier): proceso troclear astragalino (1), primer cuneiforme dividido en dos piezas (2, 2'), con el maléolo interno (3) y el resto del tarso; ilustra la anomalía de eversión.*
+
+---
+
+## 8. Reducción numérica — Sinostosis tarsianas
+
+Puede encontrarse también una *reducción numérica* por soldadura de piezas adyacentes: calcáneo con escafoides, astrágalo con calcáneo, las tres cuñas entre sí o con el escafoides, etc. Si bien se ha invocado un origen patológico (las sinostosis son más frecuentes en sujetos mayores), Leboucq observó soldaduras calcáneoescafoidea y calcáneoastragalina en fetos de tres meses con tarso completamente cartilaginoso, lo que prueba la existencia de *sinostosis congénitas* puras. No nos parece fuera de razón considerar estas fusiones congénitas como **anomalías de eversión**: disposiciones morfológicas relacionadas con las modificaciones funcionales que el pie humano ha sufrido al adquirir definitivamente la actitud bípeda.
+
+---
+
+## 9. Desarrollo de los huesos del tarso
+
+El orden de aparición de los centros de osificación es:
+- **Calcáneo** — punto primitivo al 4.°–5.° mes fetal; punto secundario (cara posterior + tuberosidades inferiores) a los 7–10 años; soldadura a los 16–20 años
+- **Astrágalo** — 6.°–9.° mes fetal (según autores: Rambaud-Renault vs. Sappey)
+- **Cuboides** y **primera cuña** — primer año postnatal
+- **Escafoides** — 4–5 años
+- **Segunda y tercera cuñas** — similar al escafoides
+
+Si bien cada uno de los huesos del tarso (salvo el calcáneo) se desarrolla por un único punto de osificación, la radiografía ha revelado que los huesillos supernumerarios son más frecuentes de lo que se creía, con relevancia directa en el diagnóstico diferencial de fracturas.
+
+![FIG.454](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.454_Huesos_de_la_segunda_fila_del_tarso_y_metatarsianos_vistos_por_su_cara_dorsal_co.png)
+> *Vista dorsal de los huesos de la segunda fila del tarso y metatarsianos (I–V) con inserciones musculares: escafoides (1) con tres carillas anteriores, cuneiformes (2–4), cuboides (5); inserciones de los cuatro interóseos dorsales (a–d) y del peroneo anterior (e, e') y peroneo lateral corto (f).*

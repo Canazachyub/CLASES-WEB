@@ -1,188 +1,102 @@
 ---
-subtema: "Articulación Astragalocalcánea"
-seccion: "02_ARTROLOGIA"
-fuente: "Testut & Latarjet — Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, artrologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
 # Articulación Astragalocalcánea
 
-<!-- meta: tipo=texto | seccion=ARTROLOGIA | figura=no -->
+La **[[Articulacion-Astragalocalcanea|articulación astragalocalcánea]]**, denominada también *articulación subastragalina*, une la cara superior del [[Calcaneo|calcáneo]] con la cara inferior del [[Astragalo|astrágalo]]. Es una **doble artrodia** que da lugar a dos articulaciones independientes entre sí, separadas por el [[Seno-Del-Tarso|seno del tarso]].
 
-## Articulaciones intrínsecas del pie
+Desde el punto de vista funcional, los movimientos de aducción, abducción y rotación del pie sobre la pierna se realizan casi exclusivamente en esta articulación —y en menor medida en la [[Articulacion-Mediotarsiana|articulación mediotarsiana]]—, mientras que la flexoextensión compete principalmente a la [[Articulacion-Tibiotarsiana|articulación tibiotarsiana]].
 
-Las **[[Articulaciones Intrínsecas del Pie]]** se ordenan en siete grupos:
+---
 
-- [[Articulación Astragalocalcánea]]: une los dos huesos de la primera fila del tarso.
-- [[Articulación Mediotarsiana]] o [[Articulación de Chopart]]: une la primera fila del tarso con la segunda.
-- Articulaciones entre los huesos de la segunda fila del tarso.
-- [[Articulaciones Tarsometatarsianas]].
-- [[Articulaciones Intermetatarsianas]].
-- [[Articulaciones Metatarsofalángicas]].
-- [[Articulaciones Interfalángicas del Pie]].
+### Superficies articulares
 
-## A. Articulación astragalocalcánea
+Cada hueso presenta **dos carillas articulares**, separadas por una ranura rugosa oblicua:
 
-La **[[Articulación Astragalocalcánea]]**, llamada también **[[Articulación Subastragalina]]**, une la cara superior del [[Calcáneo]] con la cara inferior del [[Astrágalo]].
+- **Carilla anterointerna**
+    - Forma oval; eje mayor oblicuo de dentro a fuera y de atrás a delante.
+    - En el **calcáneo**: casi plana en sentido AP, ligeramente convexa en sentido transversal → segmento de **cilindro macizo**.
+    - En el **astrágalo**: ligeramente excavada en el sentido del eje mayor → segmento de **cilindro hueco** que se amolda sobre la carilla calcánea.
+- **Carilla posterioexterna**
+    - Forma oblonga; eje mayor de atrás a delante y de dentro a fuera. Es más voluminosa que la anterointerna.
+    - En el **calcáneo**: **cóncava**.
+    - En el **astrágalo**: ligeramente **convexa**.
 
-Corresponde a una **doble artrodia**:
+En estado fresco ambas carillas están cubiertas por **[[Cartilago-Hialino|cartílago hialino]]** de ~2 mm de espesor promedio.
 
-- una articulación posterior, independiente;
-- una articulación anterior, continuada funcionalmente con la [[Articulación Astragaloescafoidea]].
+![FIG.709](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.709_Articulacion_astragalocalcanea_abierta_para_que_se_vean_las_superficies_articula.png)
+> *Articulación astragalocalcánea abierta: se observan las carillas anterointerna (1, 1') y posterioexterna (2, 2') en el astrágalo invertido (A) y en la cara superior del calcáneo (B), el ligamento interóseo calcaneoastragalino (4) y las relaciones con la articulación astragaloescafoidea (11). Permite comparar la congruencia de ambas carillas.*
 
-## 1. Superficies articulares
+---
 
-Cada hueso presenta dos carillas principales:
+### Seno del tarso
 
-- una **[[Carilla Anterointerna]]**;
-- una **[[Carilla Posterioexterna]]**.
+Las carillas anterointerna y posterioexterna de cada hueso están separadas entre sí por una ranura profunda y rugosa de dirección oblicua: la **[[Ranura-Astragalina|ranura astragalina]]** en el astrágalo y la **[[Ranura-Calcanea|ranura calcánea]]** en el calcáneo. Cuando ambos huesos adoptan su posición, las dos ranuras forman juntas una excavación profunda en forma de túnel denominada **seno del tarso** (o *hueco calcaneoastragalino*). Gracias a esta disposición, los dos grupos de carillas quedan totalmente separados entre sí, constituyendo en realidad **dos articulaciones distintas**: una posterior (bien individuada) y una anterior (que se continúa con la [[Articulacion-Astragaloescafoidea|articulación astragaloescafoidea]]).
 
-### Carilla anterointerna
+---
 
-En el **calcáneo**, la carilla anterointerna:
+### Variación — Duplicidad de la carilla anterointerna
 
-- es ligeramente oval;
-- tiene su eje mayor oblicuo de dentro afuera y de atrás adelante;
-- es casi plana en sentido anteroposterior;
-- es ligeramente convexa en sentido transversal.
+La superficie articular anterointerna del calcáneo puede estar **dividida en dos carillas secundarias** (anterior y media), separadas por un espacio rugoso de 1–5 mm, situado próximo a las fibras del [[Ligamento-Calcaneoescafoideo|ligamento calcaneoescafoideo]].
 
-Por esta forma, representa un segmento de cilindro macizo.
+- Frecuencia en **calcáneos derechos**: 6/25 → ~24 %
+- Frecuencia en **calcáneos izquierdos**: 14/29 → ~48 %
+- Proporción global: ~**40 %** de los casos.
+- La duplicidad es más frecuente en el lado **izquierdo**.
 
-En el **astrágalo**, la carilla correspondiente:
+---
 
-- presenta una disposición casi análoga;
-- está ligeramente excavada en el sentido de su eje mayor;
-- se adapta al cilindro macizo de la carilla calcánea.
+### Medios de unión
 
-### Carilla posterioexterna
+Tres ligamentos mantienen unidos el astrágalo y el calcáneo:
 
-La **carilla posterioexterna** tiene forma oblonga en ambos huesos.
+#### 1. Ligamento calcaneoastragalino interóseo *(el más fuerte)*
 
-Su eje mayor se dirige de atrás adelante y de dentro afuera. Es:
+El **[[Ligamento-Calcaneoastragalino-Interoseo|ligamento calcaneoastragalino interóseo]]** —verdadero ligamento de la articulación— ocupa el seno del tarso. Sus características:
 
-- cóncava en el calcáneo;
-- ligeramente convexa en el astrágalo.
+- Está formado por fascículos aplanados entremezclados con grasa, que se extienden de la ranura calcánea a la ranura astragalina, unos verticalmente y otros oblicuamente.
+- Los fascículos son **más cortos en la parte interna** (donde los huesos están más próximos) y se alargan progresivamente al aumentar la altura del seno.
+- Se dispone en **dos planos**:
+    - *Plano posterior*: menos desarrollado; situado inmediatamente por delante de la artrodia calcaneoastragalina posterior.
+    - *Plano anterior*: más importante; situado inmediatamente por detrás de la artrodia calcaneoastragalina anterior.
+- El intervalo entre ambos planos está ocupado por **tejido adiposo**.
 
-Esta carilla es más voluminosa que la anterointerna.
+#### 2. Ligamento calcaneoastragalino externo
 
-### Ranuras y seno del tarso
+- Fascículo aplanado u ocasionalmente cilindroideo, ordinariamente débil.
+- Dirección oblicua desde la cara externa del astrágalo hasta la cara externa del calcáneo.
+- Trayecto casi paralelo al [[Ligamento-Peroneocalcaneo|ligamento peroneocalcáneo]] de la articulación tibiotarsiana, pero en un plano algo más posterior.
 
-En el astrágalo y en el calcáneo, las carillas anterointerna y posterioexterna están separadas por una ranura profunda, rugosa y oblicua.
+#### 3. Ligamento calcaneoastragalino posterior
 
-Estas ranuras son:
+- Aplanado, delgado y de forma cuadrilátera.
+- Se inserta: arriba en el tubérculo externo que limita la corredera del [[Flexor-Largo-Del-Dedo-Gordo|flexor largo del dedo gordo]]; abajo en la parte correspondiente de la cara superior del calcáneo.
 
-- la **[[Ranura Astragalina]]**, en el astrágalo;
-- la **[[Ranura Calcánea]]**, en el calcáneo.
+---
 
-Cuando ambos huesos están en posición, las dos ranuras forman una excavación profunda: el **[[Hueco Calcaneoastragalino]]** o **[[Seno del Tarso]]**.
+### Sinoviales
 
-Esta disposición separa las carillas en dos grupos articulares:
+La articulación presenta **dos sinoviales** independientes:
 
-- una artrodia posterior, bien individualizada;
-- una artrodia anterior, relacionada con la articulación astragaloescafoidea.
+- **Sinovial posterior**: cubre exclusivamente la artrodia posterioexterna.
+- **Sinovial anterior**: cubre la artrodia anterointerna y se **continúa con la sinovial de la articulación astragaloescafoidea**.
 
-En estado fresco, todas las carillas están revestidas por **[[Cartílago Hialino]]**, cuyo espesor medio es de unos 2 mm.
+---
 
-### Variación de la carilla interna
+### Músculos motores del pie sobre la pierna
 
-La superficie articular anterointerna del calcáneo se divide con frecuencia en dos carillas secundarias:
+#### Flexores
+- [[Tibial-Anterior|Tibial anterior]], [[Extensor-Comun-De-Los-Dedos|extensor común de los dedos]], [[Extensor-Propio-Del-Dedo-Gordo|extensor propio del dedo gordo]].
 
-- una anterior;
-- una media.
+#### Extensores
+- [[Gemelos|Gemelos]], [[Soleo|sóleo]], [[Plantar-Delgado|plantar delgado]], [[Tibial-Posterior|tibial posterior]], [[Flexor-Largo-Comun-De-Los-Dedos|flexor largo común de los dedos]], [[Flexor-Largo-Del-Dedo-Gordo|flexor largo del dedo gordo]], [[Peroneos-Laterales|peroneos laterales]].
 
-Cuando existen, quedan separadas por un espacio rugoso situado cerca de las fibras del [[Ligamento Calcaneoescafoideo Inferior]].
+#### Aductores y rotatorios hacia dentro
+- Tibial anterior, tibial posterior, extensor propio del dedo gordo.
 
-Esta duplicidad es más frecuente en el lado izquierdo que en el derecho y, en conjunto, aparece aproximadamente en el 40 % de los casos.
-
-## 2. Medios de unión
-
-El astrágalo y el calcáneo se mantienen unidos por tres ligamentos:
-
-- el **[[Ligamento Calcaneoastragalino Interóseo]]**;
-- el **[[Ligamento Calcaneoastragalino Externo]]**;
-- el **[[Ligamento Calcaneoastragalino Posterior]]**.
-
-### Ligamento calcaneoastragalino interóseo
-
-El **ligamento calcaneoastragalino interóseo** ocupa el [[Seno del Tarso]].
-
-Se inserta:
-
-- por arriba, en la [[Ranura Astragalina]];
-- por abajo, en la [[Ranura Calcánea]].
-
-Está formado por fascículos cortos, muy resistentes, que se extienden vertical u oblicuamente entre los dos huesos.
-
-Por su disposición en tabique, recibe también el nombre de **[[Ligamento en Seto]]**.
-
-En su espesor puede encontrarse una pequeña bolsa serosa.
-
-### Ligamento calcaneoastragalino externo
-
-El **ligamento calcaneoastragalino externo** es un fascículo ordinariamente débil.
-
-Puede ser:
-
-- aplanado y en forma de cinta;
-- o cilindroideo.
-
-Se dirige oblicuamente desde la cara externa del astrágalo hasta la cara externa del calcáneo.
-
-Su trayecto es casi paralelo al del [[Ligamento Peroneocalcáneo]] de la articulación tibiotarsiana, aunque situado en un plano algo más posterior.
-
-### Ligamento calcaneoastragalino posterior
-
-El **ligamento calcaneoastragalino posterior** es aplanado, delgado y cuadrilátero.
-
-Se inserta:
-
-- por arriba, en el tubérculo externo que limita la corredera del [[Flexor Largo del Dedo Gordo]];
-- por abajo, en la parte correspondiente de la cara superior del calcáneo.
-
-## 3. Sinoviales
-
-La articulación astragalocalcánea presenta dos sinoviales:
-
-- una para la artrodia posterioexterna;
-- otra para la artrodia anterointerna.
-
-La sinovial posterior es independiente.
-
-La sinovial anterior se continúa con la sinovial de la [[Articulación Astragaloescafoidea]].
-
-## 4. Arterias
-
-Las arterias de la articulación astragalocalcánea proceden de:
-
-- la [[Arteria Tibial Posterior]] y sus ramas plantares;
-- la [[Arteria Dorsal del Tarso]];
-- la [[Arteria Peronea]].
-
-## 5. Nervios
-
-Los nervios proceden de:
-
-- la rama externa del [[Nervio Tibial Anterior]];
-- el [[Nervio Tibial Posterior]] o sus ramas de bifurcación.
-
-## 6. Movimientos
-
-En la **articulación subastragalina** se efectúan sobre todo:
-
-- [[Aducción del Pie]];
-- [[Abducción del Pie]];
-- [[Rotación del Pie]].
-
-Estos movimientos se realizan sobre el astrágalo, que queda solidario con la mortaja tibioperonea.
-
-La aducción y la abducción se ejecutan casi exclusivamente en la articulación astragalocalcánea. La rotación participa tanto en esta articulación como en la [[Articulación Mediotarsiana]].
-
-## 7. Músculos motores
-
-Los músculos motores corresponden al conjunto motor descrito para los movimientos del pie:
-
-- [[Tibial Anterior]];
-- [[Tibial Posterior]];
-- [[Extensor Propio del Dedo Gordo]];
-- [[Extensor Común de los Dedos del Pie]];
-- [[Peroneo Lateral Largo]];
-- [[Peroneo Lateral Corto]].
+#### Abductores y rotatorios hacia fuera
+- [[Peroneo-Lateral-Largo|Peroneo lateral largo]], [[Peroneo-Lateral-Corto|peroneo lateral corto]], extensor común de los dedos.

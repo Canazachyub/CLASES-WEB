@@ -1,243 +1,155 @@
 ---
-subtema: "Peroné - Conformación exterior y estructura"
-seccion: "01_OSTEOLOGIA"
-fuente: "Testut & Latarjet - Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, osteologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
-# Peroné - Conformación exterior y estructura
+# Peroné — Conformación exterior y estructura
 
-#### C. Peroné
+El **[[Perone|peroné]]** (del griego *περονη*, "broche" o "hebilla"; latín *fibula*) es el **hueso externo de la pierna**. Se sitúa por fuera y detrás de la [[Tibia|tibia]]: su extremo superior queda por debajo del nivel de la [[Articulacion-De-La-Rodilla|articulación de la rodilla]], mientras que su extremo inferior desciende más que la tibia a nivel de la [[Articulacion-Talocrural|articulación de la garganta del pie]]. Es un hueso largo y relativamente muy delgado en comparación con el [[Femur|fémur]] o la tibia. Se describen en él un **cuerpo** y dos **extremos** (superior e inferior).
 
-- El **[[Peroné]]**, o **[[Fíbula]]**, es el hueso externo de la pierna.
-- Se sitúa por fuera y detrás de la tibia.
-- Es menos elevado que la tibia por arriba, en la región de la rodilla.
-- Desciende más que la tibia por abajo, a nivel de la articulación de la garganta del pie.
-- Es un hueso largo y relativamente delgado.
-- En él se consideran:
-  - cuerpo;
-  - extremo superior;
-  - extremo inferior.
+---
 
-#### 1. Cuerpo
+## Cuerpo
 
-- El **[[Cuerpo del peroné]]** sigue un trayecto casi rectilíneo y vertical.
-- Difiere de la tibia, que describe una doble curva.
-- En algunos peronés existe una incurvación longitudinal de concavidad anterior.
-- El cuerpo es prismático triangular.
-- Presenta:
-  - tres caras;
-  - tres bordes.
+El cuerpo del peroné sigue un trayecto casi rectilíneo y vertical, a diferencia de la tibia que describe una doble curva. En algunos ejemplares se observa una incurvación longitudinal de concavidad anterior. Su forma es **prismática triangular**, con tres caras y tres bordes.
 
-#### A. Caras
+![FIG.445](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.445_Corte_transversal_del_perone_derecho_A_en_el_tercio_medio_B_en_el_tercio_inferio.png)
+> *Corte transversal del peroné derecho en el tercio medio (A) y en el tercio inferior (B); muestra la disposición triangular de las tres caras y la cresta interósea en la cara interna, referencia para identificar las inserciones musculares en sección.*
 
-- Las caras del peroné tienen la misma orientación y denominación que las de la tibia:
-  - externa;
-  - interna;
-  - posterior.
-- La **[[Cara externa del peroné]]**:
-  - es redondeada en su parte superior;
-  - presenta en su parte media, y a veces en sus dos tercios superiores, una excavación longitudinal para los músculos peroneos laterales.
-- Por debajo de esta excavación, la cara externa es lisa, uniforme y convexa transversalmente.
-- En el quinto inferior del cuerpo, una cresta oblicua divide la cara externa en dos porciones:
-  - una porción posterior, excavada en canal para los tendones de los peroneos laterales;
-  - una porción anterior, casi plana, triangular y subcutánea.
-- La porción posterior forma el **[[Canal de los peroneos]]**.
-- La cara externa presta inserción:
-  - por arriba, al peroneo lateral largo;
-  - por abajo, al peroneo lateral corto.
-- La **[[Cara interna del peroné]]**:
-  - es estrecha en las partes superior e inferior;
-  - es más ancha en la parte media.
-- Cerca del borde anterior presenta la **[[Cresta interósea del peroné]]**.
-- En esta cresta se inserta la membrana interósea.
-- La cresta interósea puede seguir un trayecto casi paralelo al borde anterior.
-- Más frecuentemente:
-  - nace arriba en el borde anterior;
-  - se separa de él formando un ángulo agudo;
-  - se une abajo al borde interno, poco por encima del maléolo.
-- La cresta interósea divide la cara interna en dos porciones:
-  - porción anterior;
-  - porción posterior.
-- La porción anterior:
-  - es menor;
-  - es más o menos rugosa;
-  - recibe el extensor común de los dedos, el peroneo anterior y el extensor propio del dedo gordo.
-- La porción posterior:
-  - es más extensa;
-  - es lisa en su tercio inferior;
-  - está excavada en canal en sus dos tercios superiores;
-  - recibe el tibial posterior.
-- La **[[Cara posterior del peroné]]**:
-  - es rugosa y convexa;
-  - recibe por arriba al sóleo;
-  - recibe en su parte media al flexor propio del dedo gordo.
-- En sus tres cuartos superiores mira directamente atrás.
-- En su cuarto inferior cambia de dirección y tiende a hacerse interna.
-- Al mismo tiempo, la cara externa y el borde externo se desvían hacia atrás para formar el canal de los peroneos.
-- Esta disposición da a la parte inferior del peroné una apariencia de torsión, aunque no existe torsión real.
-- El **[[Agujero nutricio del peroné]]** suele situarse en la cara posterior, en su tercio medio.
-- Se dirige oblicuamente hacia abajo y adelante.
-- También puede encontrarse en la cara interna.
+### Caras
 
-#### B. Bordes
+#### Cara externa
 
-- Los bordes del peroné son:
-  - anterior;
-  - interno;
-  - externo.
-- El **[[Borde anterior del peroné]]**:
-  - es delgado y cortante;
-  - se denomina **[[Cresta del peroné]]**;
-  - se bifurca en su parte inferior.
-- Entre las ramas de bifurcación del borde anterior queda la superficie articular inferior.
-- La rama interna se dirige hacia el borde anterior del maléolo.
-- La rama externa forma el labio anterior del canal de los peroneos.
-- El **[[Borde interno del peroné]]**:
-  - es poco acentuado arriba;
-  - es muy saliente en la parte media;
-  - puede borrarse en el tercio inferior.
-- En él se insertan:
-  - tibial posterior;
-  - tabique fibroso entre tibial posterior y flexor largo propio del dedo gordo.
-- El **[[Borde externo del peroné]]**:
-  - es redondeado y obtuso en su mitad superior;
-  - es más delgado, marcado y casi cortante en su mitad inferior.
-- Recibe un tabique fibroso que separa los músculos de la región externa de los de la región posterior.
-- En el quinto inferior del hueso forma el labio posterior del canal de los peroneos.
+La **[[Cara-Externa-Del-Perone|cara externa]]** es redondeada en su parte superior, donde presenta una excavación longitudinal para los **[[Musculos-Peroneos-Laterales|músculos peroneos laterales]]**. Por debajo de esta excavación es lisa, uniforme y convexa en sentido transversal. En el quinto inferior del cuerpo, una cresta oblicua —de arriba abajo y de delante atrás— la divide en dos porciones:
 
-#### 2. Extremo superior
+- **[[Canal-De-Los-Peroneos|Canal de los peroneos]]** (porción posteroinferior, excavada): aloja los tendones de los peroneos laterales.
+- **Superficie triangular subcutánea** (porción anteroinferior, casi plana, vértice superior): en relación directa con la piel.
 
-- El **[[Extremo superior del peroné]]** o **[[Cabeza del peroné]]** presenta en su parte interna una carilla articular plana, redonda u oval.
-- Esta carilla mira hacia arriba y adentro.
-- En el esqueleto articulado corresponde a la carilla de la tuberosidad externa de la tibia.
-- Por fuera y detrás de la carilla articular se eleva la **[[Apófisis estiloides del peroné]]**.
-- La apófisis estiloides:
-  - tiene forma piramidal;
-  - presenta borde posterior delgado, oblicuo hacia abajo y adentro;
-  - presenta borde anterior más ancho, prolongado hacia la parte anterior de la epífisis.
-- El borde anterior reviste la forma de una carilla triangular o semilunar: la **[[Cara prestiloidea del peroné]]**.
-- En la apófisis estiloides y en la cara prestiloidea se insertan:
-  - tendón inferior del bíceps crural;
-  - ligamento lateral externo de la rodilla, por dentro del tendón del bíceps.
-- Por delante de la apófisis estiloides puede existir un tubérculo para el peroneo lateral largo.
-- Por detrás se encuentra una superficie rugosa para el sóleo.
-- Las rugosidades preestiloideas y retroestiloideas también reciben ligamentos tibioperoneos superiores.
+Inserciones: **[[Peroneo-Lateral-Largo|peroneo lateral largo]]** (arriba) y **[[Peroneo-Lateral-Corto|peroneo lateral corto]]** (abajo).
 
-#### 3. Extremo inferior
+![FIG.446](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.446_.png)
+> *Peroné derecho visto por su cara externa: cabeza con apófisis estiloides, borde anterior (cresta del peroné), superficie triangular subcutánea, canal de los peroneos y maléolo externo.*
 
-- El **[[Extremo inferior del peroné]]** forma el **[[Maléolo externo]]**.
-- El maléolo externo se sitúa en el lado externo de la articulación de la garganta del pie.
-- Hace simetría funcional con el maléolo interno.
-- En el esqueleto articulado:
-  - desciende más que el maléolo tibial;
-  - se sitúa en un plano más posterior.
-- Tiene forma de pirámide de base triangular.
-- En él se consideran:
-  - tres caras;
-  - tres bordes;
-  - base;
-  - vértice.
+#### Cara interna
 
-#### A. Caras del maléolo externo
+La **[[Cara-Interna-Del-Perone|cara interna]]** es estrecha arriba y abajo, más ancha en la zona media. Cerca del borde anterior porta la **[[Cresta-Interosea-Del-Perone|cresta interósea]]**, donde se inserta el [[Ligamento-Interoseo|ligamento interóseo]] (membrana interósea). Su trayecto habitual: nace en el borde anterior, se separa de él formando un ángulo agudo y termina en el borde interno por encima del maléolo. La cresta divide la cara interna en:
 
-- Las caras del maléolo externo son:
-  - interna;
-  - anteroexterna;
-  - posteroexterna.
-- La **[[Cara interna del maléolo externo]]** presenta, de arriba abajo:
-  - una superficie rugosa para fascículos fibrosos tibioperoneos;
-  - una carilla lisa y articular para la tibia y el astrágalo;
-  - una excavación profunda, oval y vertical, para el ligamento peroneoastragalino posterior.
-- La **[[Cara anteroexterna del maléolo externo]]**:
-  - es convexa y lisa;
-  - se relaciona directamente con la piel.
-- La **[[Cara posteroexterna del maléolo externo]]** presenta un canal vertical.
-- Este canal continúa el canal de los peroneos.
+- **Porción anterior** (más pequeña, rugosa): inserciones del **[[Extensor-Comun-De-Los-Dedos|extensor común de los dedos del pie]]**, el **[[Peroneo-Anterior|peroneo anterior]]** y el **[[Extensor-Propio-Del-Dedo-Gordo|extensor propio del dedo gordo]]**.
+- **Porción posterior** (más extensa): lisa en su tercio inferior; excavada en canal en sus dos tercios superiores para el **[[Tibial-Posterior|tibial posterior]]**.
 
-#### B. Bordes del maléolo externo
+![FIG.447](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.447_.png)
+> *Peroné derecho visto por su cara interna: cresta interósea, canal del tibial posterior, carilla articular astragalina del maléolo y agujero nutricio en cara posterior.*
 
-- Los bordes del maléolo externo son:
-  - anterior;
-  - externo;
-  - posterior.
-- El **[[Borde anterior del maléolo externo]]** es rugoso.
-- Recibe:
-  - arriba, el ligamento anterior de la articulación tibioperonea inferior;
-  - abajo, el ligamento peroneoastragalino anterior.
-- El **[[Borde externo del maléolo externo]]** forma el labio anterior del canal de los peroneos.
-- El **[[Borde posterior del maléolo externo]]** recibe ligamentos posteriores de la articulación tibioperonea inferior.
+#### Cara posterior
 
-#### C. Base
+La **[[Cara-Posterior-Del-Perone|cara posterior]]** es rugosa y convexa, mirando directamente atrás en sus tres cuartos superiores. Recibe, por arriba, al **[[Soleo|músculo sóleo]]** y, en su parte media, al **[[Flexor-Propio-Del-Dedo-Gordo|flexor propio del dedo gordo]]**. En su cuarto inferior cambia de dirección hacia adentro, mientras la cara externa y el borde externo se desvían hacia atrás formando el canal de los peroneos: esto confiere una aparente *torsión sobre el eje* que no existe en realidad. El **[[Agujero-Nutricio|agujero nutricio]]** se localiza habitualmente en esta cara, en el tercio medio, con dirección oblicua hacia abajo y adelante (igual que en la tibia); ocasionalmente se encuentra en la cara interna.
 
-- La **[[Base del maléolo externo]]** se confunde con el hueso.
+### Bordes
 
-#### D. Vértice
+- **[[Borde-Anterior-Del-Perone|Borde anterior]]** (*cresta del peroné*): delgado y cortante; en la parte inferior se bifurca flanqueando la superficie articular maleolar:
+    - Rama interna: hacia el borde anterior del maléolo.
+    - Rama externa: forma el labio anterior del canal de los peroneos.
+- **[[Borde-Interno-Del-Perone|Borde interno]]**: poco acentuado arriba, muy saliente en la parte media, puede borrarse en el tercio inferior. Inserciones: **tibial posterior** y tabique fibroso entre éste y el flexor largo propio del dedo gordo.
+- **[[Borde-Externo-Del-Perone|Borde externo]]**: redondeado y obtuso en su mitad superior; más delgado y casi cortante en la inferior. Inserciones: tabique fibroso que separa los músculos de la región externa de los de la región posterior. En el quinto inferior forma el labio posterior del canal de los peroneos.
 
-- El **[[Vértice del maléolo externo]]** se dirige hacia abajo y atrás.
-- Está dividido en dos eminencias por una escotadura.
-- En esa escotadura se inserta el ligamento peroneocalcáneo.
-- A diferencia del maléolo tibial, en el maléolo externo la eminencia posterior desciende más que la anterior.
+---
 
-#### 4. Conformación interior y arquitectura
+## Extremo superior (Cabeza del peroné)
 
-- El peroné está formado como los huesos largos:
-  - tejido compacto en el cuerpo;
-  - tejido esponjoso en los extremos.
-- El cuerpo representa un cilindro compacto.
-- Este cilindro circunscribe un conducto medular estrecho, más amplio por arriba que por abajo.
-- Los extremos contienen una masa continua de tejido esponjoso dentro de una capa compacta.
-- El tejido esponjoso se continúa gradualmente con el tejido reticular del conducto medular.
-- La mayoría de las trabéculas óseas se disponen longitudinalmente.
-- Son más gruesas y apretadas en la epífisis superior que en la inferior.
+![FIG.448](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.448_Extremo_superior_del_perone_visto_por_su_parte_interna._1._carilla_articular_par.png)
+> *Extremo superior del peroné visto por su cara interna: carilla articular plana tibial y apófisis estiloides de forma piramidal, con la cara prestiloidea bien visible.*
 
-#### Conexiones
+La **[[Cabeza-Del-Perone|cabeza del peroné]]** presenta los siguientes elementos:
 
-- El peroné se articula con dos huesos:
-  - por dentro, con la tibia;
-  - por abajo, con el astrágalo.
+- **Carilla articular** (cara interna): plana, redonda u oval, orientada hacia arriba y adentro; articula con la carilla de la [[Tuberosidad-Externa-De-La-Tibia|tuberosidad externa de la tibia]].
+- **[[Apofisis-Estiloides-Del-Perone|Apófisis estiloides del peroné]]**: eminencia piramidal, por fuera y detrás de la carilla articular.
+    - Borde posterior: delgado, oblicuo hacia abajo y adentro, confluye con el reborde posterior de la carilla.
+    - Borde anterior (**[[Cara-Prestiloidea-Del-Perone|cara prestiloidea]]**): carilla triangular o semilunar que se prolonga hasta la parte más anterior de la epífisis.
+    - Inserciones en apófisis estiloides y cara prestiloidea: **[[Biceps-Femoral|tendón inferior del bíceps femoral]]** (crural) y, medialmente, el **[[Ligamento-Lateral-Externo-De-La-Rodilla|ligamento lateral externo de la articulación de la rodilla]]**.
+- **Superficie rugosa preestiloidea**: con tubérculo ocasional para inserción del **peroneo lateral largo**.
+- **Superficie rugosa retroestiloidea**: para inserción del **sóleo** y los ligamentos de la articulación peroneotibial superior.
 
-#### Inserciones musculares
+---
 
-- En el peroné se insertan nueve músculos.
-- Uno pertenece al muslo y ocho pertenecen a la pierna.
-- En el **[[Extremo superior del peroné]]** se insertan:
-  - bíceps crural;
-  - sóleo;
-  - peroneo lateral largo.
-- En la **[[Cara externa del peroné]]** se insertan:
-  - peroneo lateral largo;
-  - peroneo lateral corto.
-- En la **[[Cara interna del peroné]]** se insertan:
-  - extensor común de los dedos;
-  - peroneo anterior;
-  - extensor propio del dedo gordo;
-  - tibial posterior.
-- En la **[[Cara posterior del peroné]]** se insertan:
-  - sóleo;
-  - flexor largo del dedo gordo.
+## Extremo inferior (Maléolo externo)
 
-#### Desarrollo
+El extremo inferior forma el **[[Maleolo-Externo|maléolo externo]]** (o *maléolo peroneo*). Cabe destacar que, en el esqueleto articulado, el maléolo externo desciende más que el [[Maleolo-Interno|maléolo tibial]] y se sitúa en un plano más posterior. Tiene forma de pirámide de base triangular, con tres caras, tres bordes, una base y un vértice.
 
-- El peroné se desarrolla por tres puntos de osificación:
-  - un punto primitivo para el cuerpo;
-  - dos puntos complementarios, uno para cada extremo.
-- El **[[Punto primitivo del peroné]]** o diafisario aparece ordinariamente entre los días 35 y 40 de la vida fetal.
-- Aparece poco después del punto tibial o al mismo tiempo que él.
-- Forma:
-  - el cuerpo del hueso;
-  - parte del extremo superior.
-- El **[[Punto epifisario superior del peroné]]** aparece a los 2 años.
-- Se une a la diáfisis a los 18 o 19 años.
-- El **[[Punto epifisario inferior del peroné]]** aparece a los 4 años.
-- Se suelda a la diáfisis entre los 19 y 22 años.
+![FIG.449](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.449_Extremo_inferior_del_perone_visto_por_su_parte_interna.png)
+> *Maléolo externo visto por su cara interna: carilla articular astragalina, fosa oval para el ligamento peroneoastragalino posterior y vértice maleolar.*
 
-#### Variedades
+### Caras del maléolo externo
 
-- En casos de desarrollo incompleto de los miembros inferiores, el peroné puede faltar total o parcialmente aunque exista la tibia.
-- Esta disposición recuerda, según Meckel, la soldadura de ambos huesos en algunos animales.
-- En las caras del peroné pueden existir excavaciones longitudinales en forma de canales: los **[[Peronés acanalados]]**.
-- Los canales aumentan la superficie de inserción muscular.
-- Esta disposición se relaciona con gran desarrollo del sistema muscular.
-- Fue frecuente en las razas de Cro-Magnon y también se ha observado en sujetos procedentes de dólmenes.
-- Los peronés acanalados suelen coexistir con **[[Tibias platicnémicas]]**.
-- En razas actuales pueden observarse casos similares, pero son raros y los canales son menos profundos que en restos prehistóricos.
+- **[[Cara-Interna-Del-Maleolo-Externo|Cara interna]]** (de arriba abajo):
+    - Superficie rugosa superior: inserciones de los haces fibrosos de la [[Sindesmosis-Peroneotibial|sindesmosis peroneotibial inferior]].
+    - **[[Carilla-Articular-Astragalina|Carilla articular]]**: lisa; en relación con la cara externa de la tibia y la cara externa del [[Astragalo|astrágalo]].
+    - Excavación oval (eje mayor vertical), por debajo y detrás de la carilla: inserción del **[[Ligamento-Peroneoastragalino-Posterior|ligamento peroneoastragalino posterior]]**.
+- **[[Cara-Anteroexterna-Del-Maleolo|Cara anteroexterna]]**: convexa y lisa; en relación directa con la piel.
+- **[[Cara-Posteroexterna-Del-Maleolo|Cara posteroexterna]]**: canal vertical, continuación del canal de los peroneos.
+
+### Bordes del maléolo externo
+
+- **Borde anterior** (rugoso):
+    - Parte superior: inserción del **[[Ligamento-Peroneotibial-Anterior|ligamento anterior de la articulación peroneotibial inferior]]**.
+    - Parte inferior: inserción del **[[Ligamento-Peroneoastragalino-Anterior|ligamento peroneoastragalino anterior]]**.
+- **Borde externo**: labio anterior del canal de los peroneos.
+- **Borde posterior**: inserciones de los **ligamentos posteriores de la articulación peroneotibial inferior**.
+
+### Base y vértice
+
+- **Base**: se continúa con el cuerpo del peroné sin límite neto.
+- **Vértice**: dirigido hacia abajo y atrás. Dividido en dos eminencias por una escotadura donde se inserta el **[[Ligamento-Peroneocalcaneo|ligamento peroneocalcáneo]]**; la eminencia posterior desciende más que la anterior (al contrario del maléolo tibial).
+
+---
+
+## Conformación interior y arquitectura
+
+El peroné sigue la estructura general de los huesos largos:
+
+- **Cuerpo**: cilindro de **[[Tejido-Compacto|tejido compacto]]** que circunscribe un **[[Conducto-Medular|conducto medular]]** muy estrecho, más amplio arriba que abajo.
+- **Extremos**: capa compacta periférica que contiene una masa continua de **[[Tejido-Esponjoso|tejido esponjoso]]** que se confunde progresivamente con el tejido reticular del conducto medular. Las trabéculas se disponen predominantemente en sentido longitudinal; son más gruesas y compactas en la epífisis superior que en la inferior.
+
+---
+
+## Conexiones
+
+El peroné se articula con dos huesos:
+
+- **Medialmente**: con la [[Tibia|tibia]] (articulaciones peroneotibiales superior e inferior + membrana interósea).
+- **Inferiormente**: con el [[Astragalo|astrágalo]] (a través de la carilla maleolar).
+
+---
+
+## Inserciones musculares
+
+Se insertan en el peroné **nueve músculos**: uno del muslo ([[Biceps-Femoral|bíceps femoral]]) y ocho de la pierna.
+
+![FIG.450](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.450_.png)
+> *Inserciones musculares en la cara externa del peroné: territorios del peroneo lateral largo (superior) y peroneo lateral corto (inferior).*
+
+![FIG.451](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.451_.png)
+> *Inserciones musculares en la cara interna: extensor común de los dedos, peroneo anterior y extensor propio del dedo gordo (porción anterior a la cresta interósea); tibial posterior (porción posterior).*
+
+![FIG.452](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.452_.png)
+> *Inserciones musculares en la cara posterior del peroné: sóleo (arriba) y flexor propio del dedo gordo (parte media).*
+
+---
+
+## Desarrollo
+
+El peroné se desarrolla a partir de **tres puntos de osificación** (fig. 453):
+
+- **Punto primitivo** (diafisario): para el cuerpo; aparece entre los días 35-40 de vida fetal, simultáneamente al punto tibial o poco después.
+- **Punto complementario superior** (epífisis superior): aparece hacia los 2 años; se fusiona a los 18-19 años.
+- **Punto complementario inferior** (epífisis inferior): aparece hacia los 4 años; se suelda entre los 19-22 años.
+
+![FIG.453](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.453_.png)
+> *Esquema de osificación del peroné: punto primitivo diafisario (1) y dos puntos epifisarios complementarios (2 y 3), con sus líneas de soldadura superior (4) e inferior (5).*
+
+---
+
+## Variedades
+
+Si bien el peroné suele ser constante, en casos de desarrollo incompleto del miembro inferior puede faltar total o parcialmente aun existiendo la tibia. Asimismo, en las caras del peroné pueden presentarse excavaciones longitudinales en forma de canales (**[[Perones-Acanalados|peronés acanalados]]**), que amplían la superficie de inserción muscular; esta variedad fue frecuente en la raza de Cro-Magnon y suele coexistir con **[[Tibias-Platicnemicas|tibias platicnémicas]]**. En razas actuales los casos son raros y los canales menos profundos que en restos prehistóricos.

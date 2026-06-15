@@ -1,461 +1,228 @@
 ---
-subtema: "Articulación coxofemoral - Medios de unión, relaciones y movimientos"
-seccion: "02_ARTROLOGIA"
-fuente: "Testut & Latarjet - Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, artrologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
-# Articulación coxofemoral - Medios de unión, relaciones y movimientos
+# Articulación Coxofemoral — Medios de unión, relaciones y movimientos
 
-<!-- meta: tipo=texto | pag_impresa=660-674 | titulillo=ARTICULACIÓN COXOFEMORAL | figura=si -->
+## Generalidades
 
-## Articulación coxofemoral
+La **[[Articulacion-Coxofemoral|articulación coxofemoral]]**, denominada también *articulación de la cadera* (*Hip-joint*), une el **[[Femur|fémur]]** al **[[Hueso-Coxal|hueso coxal]]** y constituye el tipo más perfecto de las **[[Enartrosis|enartrosis]]**. Sus superficies articulares son la **[[Cabeza-del-Femur|cabeza del fémur]]** (esférica convexa) y la **[[Cavidad-Cotiloidea|cavidad cotiloidea]]** (acetábulo, esférica cóncava).
 
-- La **[[Articulación Coxofemoral]]** o **[[Articulación de la Cadera]]** une el [[Fémur]] con el [[Hueso Coxal]].
-- Es una [[Enartrosis]] muy desarrollada: la cabeza femoral es convexa y el acetábulo es cóncavo.
-- Su función exige movilidad amplia y coaptación firme.
+---
 
 ## Superficies articulares
 
-- Las superficies articulares son:
-  - **[[Cabeza del Fémur]]**, superficie esférica y convexa.
-  - **[[Cavidad Cotiloidea]]** o acetábulo del hueso coxal, superficie esférica y cóncava.
-
 ### Cabeza del fémur
 
-- La cabeza femoral es redondeada, lisa y representa aproximadamente dos tercios de una esfera.
-- Su radio medio es de 25 mm en el hombre y de 20 mm en la mujer.
-- Mira hacia arriba, adentro y algo adelante.
-- Por debajo del centro de la superficie articular presenta una depresión rugosa, redondeada, triangular u oval: la **[[Fosilla de la Cabeza del Fémur]]** o [[Fovea Capitis]].
-- En la fosilla se inserta el [[Ligamento Redondo]].
-- En el fondo de la fosilla se abren pequeños orificios vasculares, principalmente venosos.
-- La cabeza se continúa lateralmente con el **[[Cuello Anatómico del Fémur]]**.
-- El límite entre cabeza y cuello no corresponde a todo el borde aparente de la cabeza, sino a una línea que pasa por el contorno de la fosilla del ligamento redondo.
-- El cuello femoral es cilindroideo y aplanado de delante atrás.
+La [[Cabeza-del-Femur|cabeza del fémur]] es redondeada y lisa; representa aproximadamente los dos tercios de una esfera de radio 25 mm (hombre) o 20 mm (mujer). Mira oblicuamente hacia arriba, adentro y un poco adelante. En la unión de su tercio inferior con sus dos tercios superiores presenta la **[[Fosilla-de-la-Cabeza|fosilla de la cabeza]]** (*fovea capitis*), pequeña depresión rugosa de eje mayor anteroposterior donde se inserta el [[Ligamento-Redondo|ligamento redondo]]; en su fondo se abren pequeños orificios vasculares (principalmente venosos). La cabeza se apoya lateralmente en el **[[Cuello-Anatomico|cuello anatómico]]**, un cilindroide aplanado de adelante atrás cuyo límite con la cabeza pasa por el contorno de la fosilla, no por el borde aparente de la articulación.
 
-### Cavidad cotiloidea
+![FIG.668](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.668_Cabeza_del_femur_lado_derecho_con_su_collar_capsular_y_el_repliegue_pectineofove.png)
+> *Cabeza del fémur derecho con collar capsular y repliegue pectíneo-foveal de Amantini. Muestra la fovea capitis (sitio de inserción del ligamento redondo) y la transición cabeza-cuello.*
 
-- La **[[Cavidad Cotiloidea]]** presenta una porción articular y una porción no articular.
-- En el acetábulo se reconocen tres escotaduras relacionadas con las piezas primitivas del coxal:
-  - [[Escotadura Iliopubiana]].
-  - [[Escotadura Ilioisquiática]].
-  - [[Escotadura Isquiopubiana]].
-- La escotadura isquiopubiana es la más ancha y profunda.
+### Cavidad cotiloidea (acetábulo)
 
-### Trasfondo cotiloideo
+![FIG.669](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.669_Cavidad_cotiloidea_lado_derecho_con_su_rodete_y_su_collar_capsular.png)
+> *Cavidad cotiloidea derecha con rodete fibrocartilaginoso y collar capsular. Se identifican el trasfondo (fovea acetabuli), el ligamento transverso y la entrada del ligamento redondo.*
 
-- La porción no articular corresponde al **[[Trasfondo de la Cavidad Cotiloidea]]** o [[Fovea Acetabuli]].
-- Está situada en el fondo del acetábulo.
-- Tiene forma cuadrilátera, con un lado aproximado de 35 mm.
-- Su borde inferior corresponde al fondo de la escotadura isquiopubiana.
-- En estado fresco está cubierto por periostio y por un paquete celuloadiposo amarillento o rojizo.
+El acetábulo presenta en su contorno tres escotaduras correspondientes a las líneas de unión de las tres piezas primitivas del coxal:
 
-### Porción articular
+- **[[Escotadura-Iliopubiana|Escotadura iliopubiana]]** — cara anterior
+- **[[Escotadura-Ilioísquiática|Escotadura ilioísquiática]]** — cara posterior e inferior
+- **[[Escotadura-Isquiopubiana|Escotadura isquiopubiana]]** — cara inferior y anterior (la más ancha y profunda)
 
-- La porción articular rodea al trasfondo en forma de herradura o media luna.
-- Sus dos extremidades terminan en la escotadura isquiopubiana.
-- En estado fresco está cubierta por cartílago hialino.
-- El espesor del cartílago aumenta desde el centro hacia la periferia.
+Su superficie interna se divide en dos porciones:
 
-## Rodete cotiloideo
+- **Porción articular** — en herradura ("media luna"), rodea la porción no articular; el cartílago aumenta de espesor del centro a la periferia.
+- **[[Trasfondo-Cotilóideo|Trasfondo cotilóideo]]** (*fovea acetabuli*) — cuadrilátero de ~35 mm de lado, no articular, tapizado de periostio y cojinete celuloadiposo amarillento o rojizo.
 
-- El **[[Rodete Cotiloideo]]** es un cordón fibrocartilaginoso situado en el contorno del acetábulo.
-- Aumenta la profundidad de la cavidad cotiloidea y participa en la contención de la cabeza femoral.
-- Tiene forma prismática triangular y presenta tres caras:
-  - **[[Cara Adherente del Rodete Cotiloideo]]** o base: se une al contorno acetabular.
-  - **[[Cara Externa del Rodete Cotiloideo]]**: se relaciona con la cápsula y con la sinovial.
-  - **[[Cara Interna del Rodete Cotiloideo]]**: lisa y cóncava, se aplica a la cabeza femoral.
-- La cara interna del rodete continúa la curvatura de la cavidad cotiloidea.
-- El rodete mide en promedio 5 a 6 mm de altura.
-- Es más alto en la parte posterior y superior del cotilo.
-- Su máximo corresponde a la extremidad posterior de la escotadura isquiopubiana, donde mide 10 a 12 mm.
-- El rodete hace que la cavidad cotiloidea represente algo más de dos tercios de una esfera.
-- A diferencia del rodete glenoideo, el rodete cotiloideo no solo amplía la cavidad: también contribuye a retener la cabeza femoral.
+### Rodete cotilóideo
+
+El **[[Rodete-Cotilóideo|rodete cotilóideo]]** es un anillo fibrocartilaginoso prismático triangular que circunda el acetábulo y amplía la cavidad. Presenta tres caras:
+
+- **Cara adherente (base)** — fusionada al contorno del acetábulo
+- **Cara externa** — relacionada con la cápsula y la sinovial
+- **Cara interna** — cóncava, lisa, articulada con la cabeza femoral; continúa la curvatura cotiloidea
+
+Mide en promedio 5–6 mm de altura (hasta 10–12 mm en la extremidad posterior de la escotadura isquiopubiana). Su circunferencia interna es mayor que la externa, de modo que "abraza" la cabeza femoral. A diferencia del [[Rodete-Glenoideo|rodete glenoideo]] (que solo amplía la cavidad), el rodete cotilóideo actúa simultáneamente como **aparato de agrandamiento** y **aparato de contención**.
+
+![FIG.670](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.670_Corte_transversal_del_cotilo_con_su_rodete.png)
+> *Corte transversal del cotilo con su rodete. Sección triangular del rodete, su relación con sinovial y cápsula, y continuidad de la cara interna con la concavidad cotiloidea.*
+
+---
 
 ## Medios de unión
 
-- El fémur y el coxal se unen por:
-  - **[[Cápsula Articular Coxofemoral]]**, ligamento periférico reforzado por fascículos.
-  - **[[Ligamento Redondo de la Cabeza Femoral]]**, ligamento intraarticular.
+Los medios de unión son dos: el **[[Ligamento-Capsular|ligamento capsular]]** (periférico) y el **[[Ligamento-Redondo|ligamento redondo]]** (intraarticular).
 
-## Cápsula articular
+### A. Ligamento capsular (cápsula)
 
-- La **[[Cápsula Articular Coxofemoral]]** tiene forma de manguito cónico.
-- Su base proximal se fija al hueso coxal; su extremo distal rodea el cuello del fémur.
+La **[[Capsula-Coxofemoral|cápsula coxofemoral]]** reviste forma de manguito cónico. Se inserta proximalmente en el contorno de la ceja cotiloidea y en la cara externa del rodete (en el agujero obturador se fija solo en el [[Ligamento-Transverso-del-Acetábulo|ligamento transverso del acetábulo]], dejando paso a la *[[Glándula-Cotiloidea|glándula cotiloidea]]*). Distalmente se inserta en la **[[Línea-Oblicua-del-Femur|línea oblicua del fémur]]** por delante y en la base del cuello por detrás, dejando el tercio externo de la cara posterior del cuello *fuera de la cápsula*: por ello, una fractura del cuello externo puede ser intracapsular por delante y extracapsular por detrás.
 
-### Inserción coxal
+Constitucionalmente comprende:
+- **Fibras circulares (anulares)** — plano profundo; perpendiculares al eje del cuello; en la cara inferior forman la **[[Zona-Orbicular|zona orbicular]]** o *ligamento anular de Weber* (fibras con y sin inserción ósea).
+- **Fibras longitudinales** — plano superficial; cruzan las circulares y se continúan con los fascículos de refuerzo.
 
-- En el coxal se inserta:
-  - En el contorno de la ceja cotiloidea.
-  - En la cara externa del rodete, cerca del hueso.
-  - En el [[Ligamento Transverso del Acetábulo]] a nivel de la escotadura isquiopubiana.
-- En la escotadura isquiopubiana la cápsula no se fija directamente al rodete.
-- Allí queda paso para el paquete celuloadiposo del trasfondo, descrito por algunos autores como [[Glándula Cotiloidea]].
+La cápsula es mucho más gruesa y menos laxa que la del hombro: permite apenas ~1,5 cm de separación articular (vs. 3 cm en el hombro). Su espesor máximo se sitúa en la parte superior, a nivel del fascículo iliopretrocantéreo; su mínimo, en la parte anteroinferior (zona en relación con la bolsa del psoasíliaco, que puede comunicar con la sinovial).
 
-### Inserción femoral
+#### Fascículos de refuerzo capsular
 
-- La inserción femoral se extiende más sobre la cara anterior del cuello que sobre la posterior.
-- En la cara posterior, el tercio externo del cuello queda fuera de la cápsula.
-- Por ello, una fractura externa del cuello femoral puede ser intracapsular por delante y extracapsular por detrás.
+La cápsula está reforzada por tres fascículos que, aunque se confunden con ella en su trayecto, conservan cierta independencia en su origen: el **[[Ligamento-Iliofemoral|ligamento iliofemoral]]**, el **[[Ligamento-Isquiofemoral|ligamento isquiofemoral]]** y el **[[Ligamento-Pubofemoral|ligamento pubofemoral]]**.
 
-### Constitución fibrosa
+![FIG.671](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.671_Articulacion_coxofemoral_parte_anterior_cavidad_articular_inyectada_con_sebo.png)
+> *Vista anterior de la articulación coxofemoral (cavidad inyectada con sebo). Se identifican el ligamento iliofemoral en Y de Bigelow con sus fascículos superior (iliopretrocantéreo) e inferior (iliopretrocantíneo), el ligamento pubofemoral y la zona anular de Weber.*
 
-- La cápsula contiene dos grupos de fibras:
-  - **[[Fibras Circulares de la Cápsula Coxofemoral]]**.
-  - **[[Fibras Longitudinales de la Cápsula Coxofemoral]]**.
-- Las fibras circulares ocupan el plano profundo.
-- Rodean el cuello femoral con dirección perpendicular a su eje.
-- Muchas son independientes y no tienen inserción ósea directa.
-- En la parte externa e inferior forman la **[[Zona Orbicular]]** o [[Ligamento Anular de Weber]].
-- Según Welcker, las fibras circulares son:
-  - Fibras con inserción ósea, que nacen de la ceja cotiloidea y vuelven a terminar cerca de su origen.
-  - Fibras propias, sin inserción ósea, que forman anillos completos paralelos al borde cotiloideo.
-- Las fibras longitudinales ocupan el plano superficial.
-- Cruzan las fibras circulares y se continúan con los fascículos de refuerzo capsular.
+#### Ligamento iliofemoral (de Bertin / en Y de Bigelow)
 
-## Fascículos de refuerzo de la cápsula
+El **[[Ligamento-Iliofemoral|ligamento iliofemoral]]** (*ligamento de Bertin*, *ligamento en Y de Bigelow*) es el fascículo más potente. Nace por debajo de la espina ilíaca anteroinferior, se despliega en abanico y termina en la línea oblicua del fémur. Sus dos fascículos:
 
-- La cápsula coxofemoral está reforzada por tres fascículos principales:
-  - **[[Ligamento Iliofemoral]]**.
-  - **[[Ligamento Isquiofemoral]]**.
-  - **[[Ligamento Pubofemoral]]**.
+- **[[Fascículo-Iliopretrocantéreo|Fascículo superior o iliopretrocantéreo]]** — trayecto casi horizontal; 8–10 mm de espesor (a veces más); inserción en el borde anterior del [[Trocánter-Mayor|trocánter mayor]] (tubérculo pretrocantéreo); limita la *abducción* y la *rotación externa*.
+- **[[Fascículo-Iliopretrocantíneo|Fascículo inferior o iliopretrocantíneo]]** — trayecto casi vertical; 4–5 mm de espesor; inserción en la parte interna de la línea oblicua por delante del [[Trocánter-Menor|trocánter menor]]; limita la *extensión* y la retroversión pélvica.
 
-### Ligamento iliofemoral
+#### Ligamento isquiofemoral
 
-- El **[[Ligamento Iliofemoral]]**, [[Ligamento de Bertin]] o ligamento en Y de Bigelow, nace por debajo de la [[Espina Ilíaca Anteroinferior]].
-- Se sitúa por debajo del tendón directo del [[Recto Femoral]].
-- Desciende hacia abajo y afuera, se abre en abanico y termina en la [[Línea Intertrocantérica]] del fémur.
-- Es delgado en su parte media y muy grueso en sus bordes superior e inferior.
+![FIG.672](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.672_Articulacion_coxofemoral_parte_posterior_cavidad_articular_inyectada_con_sebo.png)
+> *Vista posterior de la articulación coxofemoral (cavidad inyectada). Muestra el ligamento isquiofemoral con su fascículo superior isquiosupracervical y la zona anular de Weber abrazando el cuello femoral.*
 
-#### Fascículo superior
+El **[[Ligamento-Isquiofemoral|ligamento isquiofemoral]]** ocupa la cara posterior e inferior. Sus fibras nacen en el canal subcotilóideo y la ceja cotiloidea posterior; se enrollan oblicuamente sobre la cara superior del cuello y terminan en el borde anterior de la cavidad digital del trocánter mayor, por delante del tendón del [[Obturador-Interno|obturador interno]]. Las fibras inferiores se mezclan con las fibras circulares (*porción isquiocapsular*). Limita la *rotación interna*.
 
-- El **[[Fascículo Iliopretrocantéreo]]** sigue un trayecto casi horizontal.
-- Recorre la parte superior de la cápsula.
-- Se inserta en el borde anterior del [[Trocánter Mayor]], por debajo del tendón del [[Glúteo Menor]].
-- Puede marcarse por un [[Tubérculo Pretrocantéreo]].
-- Mide 8 a 10 mm de espesor, a veces más.
-- Limita la abducción y la rotación lateral.
+#### Ligamento pubofemoral
 
-#### Fascículo inferior
+El **[[Ligamento-Pubofemoral|ligamento pubofemoral]]** nace por delante de la articulación en la eminencia iliopectínea, cresta pectínea, rama horizontal del pubis y membrana obturatriz. Sus fibras convergen hacia la fosa rugosa anterior al trocánter menor y la porción capsular adyacente; pueden formar un repliegue membranoso que fija el ligamento redondo al trocánter menor.
 
-- El **[[Fascículo Iliopretrocantíneo]]** desciende casi verticalmente.
-- Se fija en la parte interna de la línea intertrocantérica, por delante del [[Trocánter Menor]].
-- Es más delgado que el fascículo superior, con 4 a 5 mm de espesor.
-- Es resistente y limita sobre todo la extensión del muslo sobre la pelvis.
+### B. Ligamento redondo
 
-### Ligamento isquiofemoral
+El **[[Ligamento-Redondo|ligamento redondo]]** es una cinta fibrosa intraarticular de 30–35 mm de longitud, 8–10 mm de anchura en la extremidad femoral y 14–16 mm en la extremidad acetabular.
 
-- El **[[Ligamento Isquiofemoral]]** está situado en la parte posterior e inferior de la articulación.
-- Sus fibras nacen en el canal subcotiloideo y en la porción de la ceja cotiloidea situada por encima de la cavidad articular.
-- Se dirigen oblicuamente hacia arriba.
-- Sus fibras principales se enrollan como una cinta sobre la cara superior del cuello femoral.
-- Terminan en el borde anterior de la [[Fosa Digital del Trocánter Mayor]], por delante del tendón terminal del [[Obturador Interno]].
-- Las fibras inferiores se mezclan con las fibras circulares de la cápsula y forman el **[[Ligamento Isquiocapsular]]**.
-- Limita la rotación medial del miembro.
+#### Inserciones
 
-### Ligamento pubofemoral
+- **Femoral** — en la parte anterior de la *fovea capitis* (la parte posterior, en forma de canal, sirve de receptáculo sin inserción).
+- **Coxal** — tres contingentes:
+    - **Fibras medias** — en el ligamento transverso del acetábulo
+    - **[[Fascículo-Pubiano|Fascículo pubiano]]** — extremidad anterior de la escotadura isquiopubiana
+    - **[[Fascículo-Isquiático|Fascículo isquiático]]** — borde posterior de la escotadura (más grueso)
+    - De la cara interna nacen tractos conjuntivos hacia el trasfondo del cotilo, cubiertos por sinovial, que pueden formar un **repliegue falciforme** (*repliegue membranoso*)
 
-- El **[[Ligamento Pubofemoral]]** nace por delante de la articulación.
-- Sus orígenes principales son:
-  - [[Eminencia Iliopectínea]].
-  - [[Cresta Pectínea]].
-  - [[Rama Superior del Pubis]].
-  - Parte interna de la [[Membrana Obturatriz]].
-- Sus fibras convergen hacia la región inferointerna de la cápsula.
-- Terminan:
-  - En la fosa rugosa situada por delante del [[Trocánter Menor]].
-  - En la porción capsular situada delante y debajo de esa fosa.
-- Algunos fascículos conjuntivos, cubiertos por la sinovial, pueden formar un repliegue membranoso que une el ligamento redondo al trocánter menor.
+![FIG.673](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.673_Inscrcion_del_ligamento_redondo_en_la_cabeza_femoral.png)
+> *Inserción del ligamento redondo en la fovea capitis femoral. La arteria acetabular desciende por el ligamento y los orificios del fondo de la fosilla son principalmente venosos.*
 
-### Grosor y resistencia capsular
+![FIG.674](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.674_Ligamento_redondo_fuertemente_traccionado_hacia_arriba_por_una_erina_para_poner_.png)
+> *Ligamento redondo traccionado hacia arriba para exponer su inserción coxal: fascículo pubiano, fascículo isquiático e inserciones en el ligamento transverso del acetábulo.*
 
-- La cápsula de la cadera es gruesa y resistente.
-- Es mucho más fuerte que la cápsula escapulohumeral.
-- Su laxitud es menor: abierta la articulación, permite separar las superficies aproximadamente 1,5 cm, frente a los 3 cm de la cápsula del hombro.
-- Su máximo espesor se encuentra en la parte superior, a nivel del fascículo iliopretrocantéreo.
-- Es muy delgada en la parte anterior entre el ligamento pubofemoral y el ligamento iliofemoral.
-- En esa zona se relaciona con la bolsa serosa del [[Psoas Ilíaco]] y puede presentar una abertura por la que la sinovial articular comunica con dicha bolsa.
+![FIG.675](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.675_Ligamento_redondo_vuelto_hacia_abajo_por_una_erina_para_poner_de_manifiesto_el_r.png)
+> *Ligamento redondo vuelto hacia abajo para mostrar el repliegue falciforme que lo une al trasfondo cotilóideo y al trocánter menor.*
 
-## Ligamento redondo
+#### Variaciones y significado funcional
 
-- El **[[Ligamento Redondo de la Cabeza Femoral]]** es una cinta fibrosa intraarticular.
-- Se extiende desde la cabeza femoral hasta la escotadura isquiopubiana del acetábulo.
-- Mide 30 a 35 mm de longitud.
-- Su anchura es de 8 a 10 mm en la extremidad femoral y de 14 a 16 mm en la extremidad acetabular.
+El ligamento redondo presenta amplias variaciones: robusto en algunos sujetos, reducido a un simple repliegue sinovial en otros, incluso ausente bilateralmente (Palleta). La anatomía comparada (caballo, elefante, avestruz; SUPPEY) y el desarrollo embrionario (MOSER) lo señalan como un **órgano rudimentario**, secundariamente invaginado en la cavidad articular. Funcionalmente actúa como **ligamento de detención** (Tillaux): restringe la flexión combinada con abducción y conduce la arteria acetabular hacia la cabeza femoral.
 
-### Inserción femoral
-
-- En el fémur se fija en la parte anterior de la [[Fosilla de la Cabeza del Fémur]].
-- La parte posterior de la fosilla es más profunda, lisa y excavada en canal.
-- Esa porción posterior recibe el ligamento, pero no le da inserción.
-
-### Inserción coxal
-
-- En el coxal, las fibras se distribuyen en tres grupos:
-  - Fibras medias, terminadas en el [[Ligamento Transverso del Acetábulo]].
-  - Fibras superiores, agrupadas en el **[[Fascículo Pubiano del Ligamento Redondo]]**, insertadas en la extremidad anterior de la escotadura isquiopubiana.
-  - Fibras inferiores, más fuertes, agrupadas en el **[[Fascículo Isquiático del Ligamento Redondo]]**, insertadas en el borde posterior de la escotadura.
-- De su parte interna nacen tractos conjuntivos que van al [[Trasfondo Cotiloideo]].
-- Estos tractos, cubiertos por sinovial, pueden formar repliegues membranosos.
-
-### Relaciones
-
-- Con las superficies articulares en contacto, el ligamento presenta:
-  - Una cara inferior cóncava, aplicada contra la cabeza femoral.
-  - Una cara interna convexa, relacionada con el cojinete celuloadiposo del trasfondo cotiloideo.
-- Los vasos que lo acompañan se dirigen en gran parte hacia la cabeza femoral.
-- Algunos vasos pertenecen al propio ligamento.
-
-### Variaciones
-
-- El ligamento redondo varía mucho entre individuos.
-- Puede ser fuerte, reducido a un repliegue sinovial con tractos conjuntivos o faltar por completo.
-- La ausencia puede ser bilateral.
-
-### Significación morfológica y función
-
-- El ligamento redondo fue interpretado como:
-  - Ligamento limitante de movimientos.
-  - Vaina portavasos para los vasos de la cabeza femoral.
-  - Ligamento de retención.
-  - Formación rudimentaria relacionada con estructuras capsulares o musculares en anatomía comparada.
-- En vertebrados inferiores puede relacionarse con un músculo de inserción pubiana homólogo del [[Pectíneo]].
-- Moser lo consideró una porción capsular que se introdujo secundariamente en la cavidad articular.
-- Vialleton objetó esa interpretación y defendió una formación in situ durante la ontogénesis.
-- Sea cual fuere su origen, el ligamento redondo actúa como ligamento de detención.
-- Restringe sobre todo la flexión del fémur cuando se acompaña de abducción.
+---
 
 ## Sinovial
 
-- La sinovial coxofemoral comprende dos partes:
-  - **[[Sinovial Propiamente Dicha de la Cadera]]**, relacionada con la cápsula.
-  - **[[Sinovial del Ligamento Redondo]]**, que envuelve el ligamento intraarticular.
+La sinovial consta de dos porciones:
 
-### Sinovial propiamente dicha
+- **Sinovial propiamente dicha** — nace en el borde libre del rodete cotilóideo, tapiza su cara externa, se refleja sobre la cara interna de la cápsula y recorre el cuello femoral hasta el borde del cartílago cefálico. A nivel del cuello forma pequeños repliegues falciformes (*frénula* o *retinacula capsulae*) elevados por vasos y fibras recurrentes capsulares, variables en número y tamaño.
+- **Sinovial del ligamento redondo** — vaina propia del ligamento; termina superiormente en el contorno de la *fovea capitis* e inferiormente en el borde del trasfondo y en el borde interno del ligamento transverso; puede formar 1–2 pequeños fondos de saco en la entrada de la escotadura isquiopubiana.
 
-- Nace en el borde libre del rodete cotiloideo.
-- Desciende sobre la cara externa del rodete y lo cubre parcialmente.
-- Se refleja sobre la cara interna de la cápsula fibrosa.
-- Luego abandona la cápsula y se extiende de fuera adentro sobre el cuello femoral.
-- Termina en el contorno de la zona cartilaginosa de la cabeza femoral.
-- En el cuello femoral puede levantarse por vasos o por fibras profundas recurrentes de la cápsula.
-- Estos levantamientos forman repliegues falciformes variables: **[[Frénula de la Cápsula Coxofemoral]]** o [[Retinacula Capsulae]].
-- Los repliegues varían en número, situación, dimensiones e importancia.
-- Uno de los repliegues más constantes se dirige desde la región pectínea hacia la fosilla femoral y contiene una pequeña arteria.
-
-### Sinovial del ligamento redondo
-
-- La **[[Sinovial del Ligamento Redondo]]** forma una vaina alrededor del ligamento.
-- En la cabeza femoral termina en el contorno de la fosilla de inserción.
-- En el cotilo se extiende sobre el cojinete adiposo del trasfondo.
-- Termina en el borde cartilaginoso de la porción articular del cotilo y en el borde interno del ligamento transverso del acetábulo.
-- En la entrada de la escotadura isquiopubiana puede formar uno o dos pequeños fondos de saco.
+---
 
 ## Relaciones
 
-### Por delante
+#### Por delante
 
-- La cara anterior de la cápsula se relaciona con el [[Psoas Ilíaco]] y su bolsa serosa.
-- También se relaciona con el [[Recto Femoral]], el [[Sartorio]] y el [[Tensor de la Fascia Lata]] en planos vecinos.
-- La bolsa del psoas ilíaco puede comunicar con la sinovial articular.
+La cápsula, reforzada por el ligamento iliofemoral, está en relación con el **[[Músculo-Psoasíliaco|músculo psoasíliaco]]** y su bolsa serosa, que frecuentemente comunica con la sinovial articular. En planos más superficiales: [[Recto-Femoral|recto femoral]], [[Sartorio|sartorio]] y [[Tensor-de-la-Fascia-Lata|tensor de la fascia lata]].
 
-### Por detrás
+#### Por detrás
 
-- La cápsula posterior es delgada.
-- Está cubierta por dos planos musculares:
-  - Plano profundo: [[Músculo Piramidal]], [[Obturador Interno]], [[Géminos]] y [[Cuadrado Crural]].
-  - Plano superficial: parte inferior del [[Glúteo Menor]].
-- Entre el isquion y el trocánter mayor desciende el tendón del [[Obturador Externo]] hacia la [[Fosa Trocantérica]].
+La cápsula posterior, delgada, está cubierta por dos capas musculares:
+- **Capa profunda** — [[Músculo-Piriforme|piriforme]], [[Obturador-Interno|obturador interno]], **[[Músculos-Géminos|géminos]]** y **[[Cuadrado-Crural|cuadrado crural]]** (*músculos pelvitrocantéreos*; dirección transversal). Entre el isquion y el trocánter mayor desciende verticalmente el tendón del **[[Obturador-Externo|obturador externo]]** hacia la fosa trocantérica.
+- **Capa superficial** — parte inferior del **[[Glúteo-Menor|glúteo menor]]**.
 
-### Por abajo y adentro
+#### Por abajo y por dentro
 
-- La cápsula es delgada.
-- Está reforzada por el [[Obturador Externo]], que cruza oblicuamente de dentro afuera y de abajo arriba hacia la fosa digital del trocánter mayor.
+La cápsula, muy delgada, está reforzada por el obturador externo, que cruza oblicuamente de dentro afuera e infero-superiormente hacia la cavidad digital del trocánter mayor.
 
-### Por arriba y afuera
+#### Por arriba y por fuera
 
-- La articulación se relaciona con el [[Glúteo Menor]].
-- En un plano más superficial se relaciona con el [[Glúteo Mediano]].
+La articulación se relaciona con el glúteo menor y, en plano más superficial, con el **[[Glúteo-Mediano|glúteo mediano]]**.
 
-## Arterias
+---
 
-- Las arterias de la articulación coxofemoral son numerosas.
-- Proceden principalmente de:
-  - **[[Arteria Femoral Profunda]]**.
-  - **[[Arteria Ilíaca Interna]]**.
+## Vascularización
 
-### Ramas de la femoral profunda
+### Arterias
 
-- La femoral profunda irriga la articulación por las arterias [[Circunfleja Femoral Anterior]] y [[Circunfleja Femoral Posterior]].
-- Estas arterias se anastomosan alrededor del cuello femoral y forman un círculo arterial.
-- De ese círculo nacen ramas ascendentes para la parte inferior y articular de la cápsula.
-- Son frecuentes:
-  - Una rama de la circunfleja anterior que perfora el ligamento iliofemoral cerca de su inserción femoral.
-  - Una rama de la circunfleja posterior que entra por la escotadura isquiopubiana, alcanza el fondo del cotilo y termina en el ligamento redondo, el tejido celuloadiposo o la cabeza femoral.
+Las **[[Arterias-de-la-Cadera|arterias de la cadera]]** provienen de dos fuentes principales.
 
-### Ramas de la ilíaca interna
+En cuanto a su vascularización, la **[[Arteria-Femoral-Profunda|femoral profunda]]** irriga la articulación mediante las arterias **[[Arteria-Circunfleja-Anterior|circunfleja femoral anterior]]** y **[[Arteria-Circunfleja-Posterior|circunfleja femoral posterior]]**. Anastomosadas entre sí, describen alrededor del cuello femoral un *círculo arterial pericervical* (análogo al círculo circunflejo del húmero), del que parten ramas ascendentes articulares. Las más constantes son: una rama de la circunfleja anterior que perfora el ligamento iliofemoral cerca de su inserción femoral (MOSER), y una rama de la circunfleja posterior que penetra por la escotadura isquiopubiana, alcanza el trasfondo y termina en el ligamento redondo o la cabeza femoral.
 
-- La ilíaca interna contribuye por tres ramas:
-  - [[Arteria Obturatriz]].
-  - [[Arteria Isquiática]].
-  - [[Arteria Glútea]].
-- La arteria obturatriz da la **[[Rama Acetabular]]**.
-- La rama acetabular entra por la escotadura isquiopubiana y se divide en:
-  - Rama para el fondo de la cavidad cotiloidea.
-  - Rama que sigue el ligamento redondo hacia la cabeza femoral.
-- Esta última suele terminar en el ligamento redondo, pero puede penetrar en la cabeza femoral y comunicar con la red arterial intraósea.
-- La arteria isquiática da arteriolas para la cara posterior de la articulación.
-- La arteria del cuadrado crural puede enviar ramas capsulares entre los géminos y el obturador interno.
-- La arteria glútea, por su rama profunda, envía ramas que llegan a la articulación atravesando la parte inferior del glúteo menor.
+Por su parte, la **[[Arteria-Iliaca-Interna|iliaca interna]]** contribuye por tres colaterales:
+
+- **[[Arteria-Obturatriz|Obturatriz]]** — su rama de bifurcación externa da la *[[Rama-Acetabular|rama acetabular]]*, que penetra por la escotadura isquiopubiana y se bifurca en: una rama para el trasfondo y la **arteria del ligamento redondo** (vía más constante hacia la cabeza femoral; puede penetrar en ella y comunicar con la red arterial intraósea).
+- **[[Arteria-Isquiática|Isquiática]]** — arteriolas para la cara posterior; la arteria del cuadrado crural da ramitas capsulares entre géminos y obturador interno (Morris).
+- **[[Arteria-Glútea|Glútea]]** — su rama profunda envía arteriolas a la articulación perforando la parte inferior del glúteo menor.
+
+![FIG.676](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.676_Corte_frontal_de_la_articulacion_coxofemoral_que_pasa_por_la_fosilla_del_ligamen.png)
+> *Corte frontal de la articulación coxofemoral pasando por la fovea capitis (cadáver congelado, segmento posterior). Muestra el ligamento redondo con su vaina sinovial, la bolsa del psoasíliaco y la red vascular pericervical.*
+
+---
 
 ## Nervios
 
-- Los nervios articulares se dividen en posteriores y anteriores.
+Los **[[Nervios-de-la-Cadera|nervios articulares]]** se dividen en anteriores y posteriores.
 
-### Nervios posteriores
+Los **nervios posteriores** proceden del **[[Plexo-Sacro|plexo sacro]]** (directamente o vía ciático menor o mayor); incluyen una ramita del nervio del cuadrado crural para la cápsula posteroinferior. Los **nervios anteriores** emanan del **[[Plexo-Lumbar|plexo lumbar]]**: el **[[Nervio-Crural|crural]]** envía ramas a la cápsula antero-superior (y Duzéa describió dos *ramas lumbares* adicionales dentro de la vaina del psoas); el **[[Nervio-Obturador|obturador]]** da múltiples ramas articulares, una de las cuales penetra por la escotadura isquiopubiana hasta el ligamento redondo (Morris, 1879; Duzéa).
 
-- Los **[[Nervios Articulares Posteriores de la Cadera]]** proceden del [[Plexo Sacro]].
-- Pueden llegar directamente o por medio del [[Nervio Ciático Mayor]] y del [[Nervio Ciático Menor]].
-- El [[Nervio del Cuadrado Crural]] da una pequeña rama articular para la parte posterior e inferior de la cápsula.
+![FIG.677](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.677_Corte_horizontal_de_la_cadera_que_pasa_por_la_fosilla_del_ligamento_redondo_cada.png)
+> *Corte horizontal de la cadera pasando por la fovea capitis (cadáver congelado, segmento inferior). Permite ver las relaciones con glúteos, obturadores, psoasíliaco, vasos femorales, ciático menor y ganglio linfático.*
 
-### Nervios anteriores
+---
 
-- Los **[[Nervios Articulares Anteriores de la Cadera]]** proceden del [[Plexo Lumbar]].
-- Sus ramas principales vienen del [[Nervio Femoral]] y del [[Nervio Obturador]].
-- El nervio femoral da una o varias ramas a la parte anterior y superior de la cápsula.
-- También se describen pequeños filetes encerrados en la vaina del psoas, probablemente derivados del femoral.
-- El nervio obturador envía varias ramas articulares.
-- Una de ellas penetra en el fondo de la cavidad cotiloidea por la escotadura isquiopubiana y se distribuye en el ligamento redondo.
+## Bolsas serosas periarticulares
 
-## Bolsas serosas de la cadera
+#### Por delante
+- **[[Bolsa-del-Psoasíliaco|Bolsa del psoasíliaco]]** — entre el músculo y la cápsula anterior; comunica frecuentemente con la sinovial articular.
 
-- Alrededor de la cadera existen numerosas bolsas serosas destinadas a facilitar el deslizamiento muscular.
+#### Por detrás
+- **Bolsa del obturador interno** — entre el tendón y la cápsula posterior, nivel de la escotadura ciática menor.
+- **Bolsa del obturador externo** — entre el tendón y la cara posterior del cuello femoral.
+- **Bolsa del cuadrado crural** (Morris) — entre el músculo y el trocánter menor.
 
-### Por delante
+#### Por fuera
+- **Bolsa del glúteo menor**, **bolsa del glúteo mediano** y **bolsa trocantérea del glúteo mayor** — entre los respectivos músculos y el trocánter mayor (~11 de cada 15 casos para la del glúteo mayor).
+- Por debajo de la bolsa del glúteo mayor existe a menudo una segunda bolsa que lo separa del [[Vasto-Externo|vasto externo]].
 
-- La **[[Bolsa Serosa del Psoas Ilíaco]]** está situada entre el psoas ilíaco y la cara anterior de la cápsula.
-- Puede comunicar con la sinovial articular.
-
-### Por detrás
-
-- Se describen:
-  - **[[Bolsa del Obturador Interno]]**, entre el obturador interno y la cara posterior de la cápsula, cerca de la escotadura ciática menor.
-  - **[[Bolsa del Obturador Externo]]**, entre el tendón del obturador externo y la cara posterior del cuello femoral.
-  - **[[Bolsa del Cuadrado Crural]]**, entre el cuadrado crural y el trocánter menor.
-
-### Por fuera
-
-- Se encuentran bolsas relacionadas con:
-  - [[Glúteo Menor]].
-  - [[Glúteo Mediano]].
-  - [[Glúteo Mayor]].
-- La bolsa trocantérica del glúteo mayor aparece aproximadamente en once de cada quince casos.
-- Por debajo de ella suele existir otra bolsa entre el glúteo mayor y el [[Vasto Externo]].
+---
 
 ## Movimientos
 
-- El fémur puede realizar:
-  - Flexión y extensión.
-  - Abducción y aducción.
-  - Circunducción.
-  - Rotación lateral y medial.
+La cadera es una enartrosis que permite movimientos en los tres planos del espacio.
 
 ### Flexión y extensión
 
-- La **[[Flexión de la Cadera]]** eleva la cara anterior del muslo y la aproxima a la pared abdominal anterior.
-- La **[[Extensión de la Cadera]]** eleva la cara posterior del muslo hacia la región glútea.
-- En ambos movimientos, el fémur gira sobre un eje transversal que pasa por la fosilla del ligamento redondo y por el vértice del trocánter mayor.
-- En la flexión se relaja la parte anterior de la cápsula, incluido el ligamento de Bertin.
-- En la extensión extrema se tensa el ligamento de Bertin y se limita el movimiento.
-- La flexión es mucho más amplia que la extensión.
-- La amplitud conjunta aproximada es de 130 grados.
+La **[[Flexión-de-la-Cadera|flexión]]** aproxima la cara anterior del muslo a la pared abdominal; la **[[Extensión-de-la-Cadera|extensión]]** es el movimiento opuesto. El fémur gira sobre un **eje transversal** que pasa por la *fovea capitis* y el vértice del trocánter mayor. En la flexión, el ligamento de Bertin se relaja; en la extensión máxima se tensa y limita el movimiento. La flexión es mucho más amplia que la extensión; el recorrido combinado alcanza ~130°.
 
-### Abducción y aducción
+### Abducción y adducción
 
-- La **[[Abducción de la Cadera]]** separa el muslo de la línea media.
-- La **[[Aducción de la Cadera]]** lo aproxima a la línea media.
-- Estos movimientos se hacen sobre un eje anteroposterior que pasa por el centro de la cadera.
-- En la abducción, la cabeza femoral se desliza de arriba abajo dentro del acetábulo.
-- En la aducción se desliza de abajo arriba.
-- La abducción puede llevar el muslo a una posición casi horizontal.
-- Su límite se relaciona con el choque del cuello femoral contra la parte superior de la ceja cotiloidea.
-- La aducción es más limitada en extensión por el contacto con el muslo opuesto.
-- Si el muslo está ligeramente flexionado, la aducción aumenta y el miembro puede cruzar la línea media.
-- La amplitud de abducción y aducción es de 85 a 90 grados.
+La **[[Abducción-de-la-Cadera|abducción]]** separa el muslo de la línea media; la **[[Adducción-de-la-Cadera|adducción]]** lo aproxima. El fémur se mueve sobre un **eje anteroposterior**. La abducción puede llevar el muslo a posición casi horizontal (limitada por el choque del cuello con la ceja cotiloidea superior); la adducción es más limitada en posición neutra por el muslo opuesto, pero si el muslo está en ligera flexión el miembro cruza la línea media. Amplitud conjunta ~85–90°.
 
 ### Circunducción
 
-- La **[[Circunducción de la Cadera]]** combina flexión, abducción, extensión y aducción.
-- La cabeza femoral gira dentro de la cavidad cotiloidea.
-- El extremo inferior del fémur describe un círculo.
-- El cuerpo del fémur genera un cono.
+La **[[Circunducción-de-la-Cadera|circunducción]]** combina secuencialmente flexión → abducción → extensión → adducción. La cabeza femoral gira dentro del cotilo; el extremo distal del fémur describe un círculo y el cuerpo del hueso genera un cono.
 
 ### Rotación
 
-- La **[[Rotación Lateral de la Cadera]]** hace girar el fémur alrededor de un eje vertical que pasa por el centro del acetábulo.
-- En ella, el trocánter mayor se dirige hacia atrás y el pie hacia fuera.
-- La **[[Rotación Medial de la Cadera]]** es menos extensa.
-- En ella, la cabeza femoral se desliza de delante atrás en el cotilo, el trocánter mayor se dirige hacia delante y el pie hacia dentro.
+- **[[Rotación-Externa-de-la-Cadera|Rotación externa]]** — el fémur rueda sobre un eje vertical; el trocánter mayor se dirige hacia atrás y el pie hacia fuera.
+- **[[Rotación-Interna-de-la-Cadera|Rotación interna]]** — menor amplitud; el trocánter mayor avanza y el pie se dirige hacia dentro.
 
 ### Papel de los ligamentos
 
-- Los ligamentos se tensan cuando los músculos no bastan para controlar el movimiento.
-- El ligamento de Bertin participa en el sostén contra la extensión del fémur.
-- Sin embargo, la estabilidad del tronco en posición vertical depende también de la contracción muscular.
-- La acción ligamentosa no reemplaza la acción de los músculos periarticulares.
+Cabe destacar que el **ligamento de Bertin** es el principal freno de la extensión y contribuye al mantenimiento de la estática en bipedestación; no obstante, los ligamentos solo se tensan cuando la musculatura ha fallado y son complemento, no sustituto, de los músculos periarticulares. El **ligamento redondo** frena la flexión combinada con abducción.
 
-### Coaptación articular
+### Presión atmosférica y coaptación
 
-- La cabeza femoral permanece firmemente aplicada contra el acetábulo durante los movimientos.
-- Weber atribuyó esta coaptación principalmente a la presión atmosférica.
-- Los experimentos clásicos mostraban que, al abrir un orificio en el acetábulo, la cabeza femoral se desalojaba y el miembro caía.
-- Henke y otros autores redujeron el alcance de esta explicación.
-- En el vivo, la elasticidad, tonicidad y masa de los músculos periarticulares son factores decisivos de coaptación.
-- Atkins de Bourns atribuyó la contigüidad articular sobre todo al rodete cotiloideo y después a la cápsula.
-- La presión atmosférica queda como factor discutido, no como explicación única.
+Desde el punto de vista biomecánico, los hermanos Weber demostraron experimentalmente que la **presión atmosférica** es un factor decisivo de coaptación: al seccionar todos los tejidos blandos incluyendo la cápsula, el miembro queda suspendido; basta perforar la pared acetabular para que la cabeza salga y el miembro caiga por su propio peso. Si se ocluye el orificio, el miembro vuelve a sostenerse. Si bien este experimento fue recibido con aceptación universal, HENKE demostró posteriormente que el efecto es más reducido de lo estimado; la separación de superficies en el vivo requiere tracciones de 60–70 kg, y la tonicidad muscular desempeña un papel de primera magnitud.
 
-## Músculos motores
-
-- Los músculos motores de la cadera se agrupan según su acción sobre el fémur.
-
-### Flexores
-
-- **[[Psoas Ilíaco]]**.
-- Accesorios: [[Sartorio]] y [[Recto Femoral]].
-
-### Extensores
-
-- **[[Glúteo Mayor]]**.
-- Fascículos posteriores del [[Glúteo Mediano]].
-- [[Bíceps Femoral]].
-- [[Semimembranoso]].
-- [[Semitendinoso]].
-
-### Abductores
-
-- **[[Glúteos]]**.
-- [[Músculo Piramidal]].
-- [[Tensor de la Fascia Lata]].
-
-### Aductores
-
-- **[[Pectíneo]]**.
-- [[Aductor Menor]].
-- [[Aductor Mediano]].
-- [[Aductor Mayor]].
-- [[Recto Interno]].
-
-### Rotadores mediales
-
-- Fascículos anteriores del [[Glúteo Menor]].
-- Fascículos anteriores del [[Glúteo Mediano]].
-
-### Rotadores laterales
-
-- **[[Glúteo Mayor]]**.
-- Fascículos posteriores del glúteo mediano y del glúteo menor.
-- [[Músculo Piramidal]].
-- [[Obturador Interno]].
-- [[Obturador Externo]].
-- [[Gémino Superior]].
-- [[Gémino Inferior]].
-- [[Cuadrado Crural]].

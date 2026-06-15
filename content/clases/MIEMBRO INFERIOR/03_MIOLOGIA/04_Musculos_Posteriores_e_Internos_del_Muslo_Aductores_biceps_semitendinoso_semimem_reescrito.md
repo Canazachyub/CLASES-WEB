@@ -1,1020 +1,339 @@
 ---
-subtema: "Músculos Posteriores e Internos del Muslo - Aductores, bíceps, semitendinoso, semimembranoso"
-seccion: "03_MIOLOGIA"
-fuente: "Testut & Latarjet — Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, miologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
-# Músculos Posteriores e Internos del Muslo - Aductores, bíceps, semitendinoso, semimembranoso
+# Músculos Posteriores e Internos del Muslo: Aductores, Bíceps Crural, Semitendinoso y Semimembranoso
 
-<!-- meta: tipo=texto | seccion=MIOLOGIA | figura=no -->
+## Región Posterointerna del Muslo — Generalidades
 
-## Región posterointerna del muslo
+La **región posterointerna** del muslo agrupa ocho músculos: [[Recto-Interno]] (*gracilis*), [[Pectíneo]], tres [[Músculos-Aductores]] ([[Aductor-Mediano]], [[Aductor-Menor]] y [[Aductor-Mayor]]), [[Bíceps-Crural]], [[Semitendinoso]] y [[Semimembranoso]]. Todos nacen de la cara interna y posterior del hueso coxal — isquion, rama isquiopúbica y pubis — siguiendo un orden topográfico constante de fuera a dentro: semimembranoso, bíceps y semitendinoso en la [[Tuberosidad-Isquiática]], y luego aductor mayor, recto interno, aductor menor, aductor mediano y pectíneo a lo largo de la [[Rama-Isquiopúbica]] hasta la [[Cresta-Pectínea]].
 
-La **[[Región Posterointerna del Muslo]]** comprende ocho músculos:
+---
 
-- [[Recto Interno]];
-- [[Pectíneo]];
-- [[Aductor Mediano]];
-- [[Aductor Menor]];
-- [[Aductor Mayor]];
-- [[Bíceps Crural]];
-- [[Semitendinoso]];
-- [[Semimembranoso]].
+## 1. Recto Interno (Gracilis)
 
-Sus inserciones superiores se ordenan alrededor del isquion, la rama isquiopubiana y el pubis.
-
-En la [[Tuberosidad Isquiática]] se insertan:
-
-- el semimembranoso;
-- el bíceps crural y el semitendinoso, por dentro y algo más abajo.
-
-En la rama isquiopubiana se insertan:
-
-- el aductor mayor, en una depresión amplia;
-- el recto interno, en una superficie estrecha situada por dentro;
-- el aductor menor, por encima y cerca de la sínfisis pubiana.
-
-En el pubis se insertan:
-
-- el aductor mediano, sobre una impresión ancha;
-- el pectíneo, sobre una superficie en V horizontal situada en la rama horizontal del pubis.
-
-# 1. Recto interno
-
-El **[[Recto Interno]]**, o **[[Grácil]]**, es un músculo delgado, en forma de cinta.
-
-Está situado en la parte interna del muslo.
-
-Se extiende desde la pelvis anterior hasta la parte interna de la pierna.
-
-## Inserciones
-
-Se inserta por arriba:
-
-- a los lados de la sínfisis del pubis;
-- en el ángulo del pubis, por dentro de los aductores mediano y menor;
-- en la parte anterior del labio externo del borde inferior de la rama isquiopubiana.
-
-Sus fascículos descienden verticalmente.
-
-Desde la parte media del muslo terminan en un tendón largo y delgado.
-
-Este tendón rodea de atrás adelante el cóndilo interno del fémur y la tuberosidad interna de la tibia.
-
-Termina en la parte superior de la cara interna de la tibia.
-
-Contribuye al plano profundo de la **[[Pata de Ganso]]**, junto con el semitendinoso.
-
-El sartorio forma el plano superficial de esa estructura.
-
-## Relaciones
-
-Por su cara superficial o interna se relaciona con:
-
-- la aponeurosis;
-- la piel;
-- el sartorio en su parte inferior;
-- la vena safena interna, que lo cruza de atrás adelante y de abajo arriba.
-
-Por su cara profunda o externa se relaciona sucesivamente con:
-
-- el borde interno de los aductores;
-- el cóndilo interno del fémur;
-- el ligamento lateral interno de la rodilla.
-
-Sobre el ligamento lateral interno se desliza mediante una bolsa serosa común con el semitendinoso.
-
-## Vascularización
-
-Recibe cuatro pedículos escalonados en su cara externa:
-
-- el superior, procedente de la circunfleja interna;
-- el segundo, procedente de la arteria de los aductores;
-- el tercero, procedente de la femoral superficial por debajo del conducto de Hunter;
-- el cuarto, formado por una o dos arteriolas femorales a la altura del conducto de Hunter.
-
-## Inervación
-
-Está inervado por el [[Nervio Obturador]], rama del plexo lumbar.
-
-El nervio penetra por su cara profunda, poco por encima de la parte media del músculo.
-
-## Acción
-
-El recto interno:
-
-- flexiona la pierna sobre el muslo;
-- lleva la pierna ligeramente hacia dentro;
-- contribuye a la aducción del muslo.
-
-## Variedades
-
-Puede variar en volumen y extensión.
-
-Algunos fascículos pueden terminar en la aponeurosis femoral, en las aponeurosis de la pierna o en el aductor mayor.
-
-# 2. Pectíneo
-
-El **[[Pectíneo]]** es un músculo aplanado y cuadrilátero.
-
-Está situado en la parte superior e interna del muslo, delante del aductor menor y por dentro del psoas ilíaco.
-
-Se extiende desde el pubis hasta la porción superior de la diáfisis femoral.
-
-## Inserciones
-
-La superficie pubiana de origen tiene forma de V horizontal.
-
-El músculo se organiza en dos planos:
-
-- superficial;
-- profundo.
-
-### Plano superficial
-
-El plano superficial nace:
-
-- de la [[Cresta Pectínea]];
-- del [[Ligamento de Cooper]];
-- de la cara profunda de la aponeurosis que cubre el músculo.
-
-### Plano profundo
-
-El plano profundo se inserta en el labio anterior del canal subpubiano.
-
-Se une al ligamento pubofemoral por una aponeurosis resistente.
-
-### Inserción inferior
-
-Los fascículos descienden hacia abajo y afuera.
-
-Terminan mediante una aponeurosis tendinosa aplanada, de unos 5 a 6 cm, en la **[[Cresta del Pectíneo]]** del fémur.
-
-Durante su trayecto, el músculo se tuerce ligeramente:
-
-- su cara anterior superior se vuelve anteroexterna por abajo;
-- su cara posterior superior se vuelve posterointerna.
-
-## Relaciones
-
-La cara anterior, cubierta por una aponeurosis, forma la parte interna del suelo del [[Triángulo de Scarpa]].
-
-Se relaciona con:
-
-- el ligamento de Gimbernat;
-- la vena femoral y los linfáticos femorales;
-- el aductor mediano.
-
-La cara posterior cubre:
-
-- la parte superointerna de la cápsula coxofemoral;
-- el aductor menor;
-- el obturador externo;
-- los vasos y nervios obturadores a su salida del conducto subpubiano.
-
-El borde interno se relaciona con el aductor mediano.
-
-El borde externo sigue el borde interno del psoas ilíaco y forma con él un canal para la arteria femoral.
-
-## Vascularización
-
-Está irrigado por la [[Arteria de los Aductores]].
-
-## Inervación
-
-Está inervado por el [[Nervio Musculocutáneo Interno]], rama del nervio crural.
-
-Puede recibir además un ramo del nervio obturador o del nervio obturador accesorio.
-
-Cuando recibe dos ramos, puede dividirse en dos cuerpos musculares.
-
-## Acción
-
-El pectíneo:
-
-- aduce el muslo;
-- lo rota hacia fuera;
-- lo flexiona.
-
-Con el fémur fijo, flexiona la pelvis sobre el muslo.
-
-## Variedades
-
-Puede ser doble.
-
-Puede enviar fascículos al aductor mediano o al obturador externo.
-
-Puede recibir un fascículo de refuerzo del músculo ilíaco.
-
-# 3. Aductores del muslo
-
-Los **[[Aductores del Muslo]]** forman un abanico muscular.
-
-Sus fascículos irradian desde la columna isquiopubiana hasta el borde posterior del fémur, principalmente hacia la línea áspera.
-
-En el ser humano son tres:
-
-- [[Aductor Mediano]] o primer aductor;
-- [[Aductor Menor]] o segundo aductor;
-- [[Aductor Mayor]] o tercer aductor.
-
-De delante atrás se ordenan como primero, segundo y tercero.
-
-Por tamaño se reconocen como mediano, menor y mayor.
-
-Todos siguen una dirección oblicua de arriba abajo y de dentro afuera.
-
-## A. Aductor mediano
-
-El **[[Aductor Mediano]]** es aplanado y triangular.
-
-Está situado debajo del pectíneo, en el mismo plano que este, pero delante de los aductores menor y mayor.
-
-Se extiende desde el pubis hasta la parte media de la línea áspera.
+El **recto interno** es un músculo en forma de cinta, muy delgado, situado en la parte interna del muslo. Se extiende de la pelvis a la cara interna de la pierna.
 
 ### Inserciones
 
-Nace de la superficie angular del pubis, comprendida entre la espina y la sínfisis.
+- **Inserción superior** (en el pubis):
+    - A ambos lados de la [[Sínfisis-Púbica]]
+    - En el ángulo del pubis, medial a los aductores mediano y menor
+    - En el labio externo del borde inferior de la rama isquiopúbica
+- **Inserción inferior:**
+    - Tendón largo y delgado que rodea el cóndilo interno del fémur y la tuberosidad interna de la tibia
+    - Termina en la parte superior de la cara interna de la tibia, formando con el sartorio y el semitendinoso la **[[Pata-de-Ganso]]** (el recto interno y el semitendinoso forman el plano profundo; el sartorio, el superficial)
 
-Desde allí se dirige hacia abajo y atrás.
-
-Se ensancha progresivamente y termina en la parte media del labio interno de la línea áspera.
-
-Su lámina terminal se relaciona:
-
-- por delante, con la aponeurosis de origen del vasto interno;
-- por detrás, con las láminas de inserción de los otros aductores.
+![FIG.1030](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1030_Relaciones_de_los_tendones_musculares_en_la_cara_interna_de_la_rodilla.png)
+> *Relaciones de los tendones del recto interno, sartorio y semitendinoso en la cara interna de la rodilla, mostrando la constitución de la pata de ganso y su relación con el ligamento lateral interno.*
 
 ### Relaciones
 
-La cara anterior es primero superficial y se relaciona con:
+- **Cara superficial (interna):** aponeurosis y piel; en la parte inferior cubierta parcialmente por el sartorio y cruzada por la [[Vena-Safena-Interna]]
+- **Cara profunda (externa):** borde interno de los aductores, cóndilo interno del fémur y ligamento lateral interno de la rodilla (sobre el que se desliza mediante una bolsa serosa compartida con el semitendinoso)
 
-- la aponeurosis femoral;
-- la vena safena interna;
-- la piel.
+### Vascularización e Inervación
 
-En la parte superior, el tendón de origen es cruzado por el cordón espermático.
+En cuanto a su vascularización, el recto interno recibe cuatro pedículos escalonados en su cara externa: el primero, de la [[Circunfleja-Interna]]; el segundo, de la [[Arteria-de-los-Aductores]] (con ramas ascendente y descendente); el tercero, de la [[Femoral-Superficial]] por debajo del conducto de Hunter; y el cuarto, una o dos arteriolas de la femoral a la altura del mismo conducto. Su inervación depende del **[[Nervio-Obturador]]** (plexo lumbar), que penetra por su cara profunda, algo por encima de la parte media.
 
-Más abajo, esta cara se hace profunda y se relaciona con los vasos femorales.
+### Acción y Variedades
 
-La cara posterior cubre:
+Es flexor de la pierna (con leve rotación interna) y aductor del muslo. Puede presentar variaciones de volumen y extensión; algún fascículo puede terminar en la aponeurosis femoral o de la pierna. BRANCHE describió un fascículo que termina en el aductor mayor.
 
-- el fascículo inferior del aductor menor;
-- la porción externa del aductor mayor.
+---
 
-El borde superior contacta con el borde inferior del pectíneo.
+## 2. Pectíneo
 
-El borde externo limita por dentro el triángulo de Scarpa.
-
-### Vascularización
-
-Recibe ramos:
-
-- de la circunfleja interna;
-- de la arteria de los aductores;
-- de la femoral superficial.
-
-### Inervación
-
-Está inervado por:
-
-- el nervio musculocutáneo, rama del crural;
-- una rama del nervio obturador.
-
-## B. Aductor menor
-
-El **[[Aductor Menor]]** forma el plano medio de la musculatura interna del muslo.
-
-Está situado detrás y debajo del aductor mediano, y delante del aductor mayor.
-
-Se extiende desde el pubis hasta la mitad superior del cuerpo femoral.
+El **pectíneo** es un músculo aplanado y cuadrilátero, situado en la parte superointerna del muslo, por delante del aductor menor y medial al [[Psoasiliaco]]. Se extiende del pubis a la diáfisis femoral superior.
 
 ### Inserciones
 
-Nace de la superficie angular del pubis por una línea de 4 a 5 cm.
-
-Esta línea se sitúa entre:
-
-- el ángulo del pubis;
-- el fascículo del recto interno, por dentro;
-- el fascículo anterior del aductor mayor, por fuera.
-
-Su tendón de origen es aplanado y puede adherirse al tendón del recto interno.
-
-El cuerpo muscular se divide en dos fascículos:
-
-- superior;
-- inferior.
-
-El fascículo superior se inserta en el fémur, por fuera del labio externo de la rama media de la línea áspera, detrás de la cresta del pectíneo.
-
-El fascículo inferior termina en la parte superior de la línea áspera mediante una lámina tendinosa estrecha.
-
-Esta lámina puede confundirse con las del pectíneo, el aductor mediano y el aductor mayor.
+- **Inserción superior** (en forma de V acostada):
+    - **Plano superficial:** cresta pectínea, [[Ligamento-de-Cooper]] y cara profunda de la aponeurosis que lo cubre
+    - **Plano profundo:** labio anterior del canal subpúbico, unido al [[Ligamento-Pubofemoral]]
+- **Inserción inferior:**
+    - Aponeurosis tendinosa de 5-6 cm sobre la **[[Cresta-del-Pectíneo]]** (línea rugosa del fémur entre la línea áspera y el trocánter menor)
+    - El músculo sufre una torsión en su trayecto: cara anterior superior → anterioexterna inferior
 
 ### Relaciones
 
-El pectíneo y el aductor mediano lo cubren.
+El pectíneo presenta dos caras y dos bordes. Su *cara anterior*, cubierta por aponeurosis, constituye la parte interna del suelo del **[[Triángulo-de-Scarpa]]**; se relaciona con el ligamento de Gimbernat, la vena y linfáticos femorales, y el aductor mediano. Su *cara posterior* cubre la cápsula de la cadera, el aductor menor, el [[Obturador-Externo]] y los vasos-nervios obturadores. El *borde interno* contacta con el aductor mediano; el *borde externo* forma con el psoasiliaco el canal por donde corre la arteria femoral.
 
-Descansa sobre el aductor mayor.
+### Vascularización e Inervación
 
-Su borde superior es cruzado por la circunfleja interna.
+Está irrigado por la arteria de los aductores. Su inervación principal proviene del **[[Nervio-Musculocutáneo-Interno]]** (rama del crural), que penetra por su cara anterior; puede recibir adicionalmente un ramo del nervio obturador accesorio. PATERSON encontró esta doble inervación con duplicidad muscular en 3 de 20 casos.
 
-La primera perforante pasa ordinariamente entre sus dos fascículos.
+### Acción y Variedades
 
-El borde inferior se insinúa entre el aductor mayor y el aductor mediano.
+Es aductor, rotador externo y flexor del muslo; al tomar punto fijo en el fémur, flexiona la pelvis sobre el muslo. Puede ser doble. Puede enviar al aductor mediano un fascículo anastomótico que cruza la arteria femoral por detrás.
 
-El borde superior se relaciona con el psoas ilíaco y el obturador externo.
+---
 
-### Vascularización
+## 3. Aductores del Muslo
 
-Recibe:
+Los tres aductores forman en conjunto un extenso abanico que irradia de la [[Columna-Isquiopúbica]] hacia la [[Línea-Áspera]] del fémur, con dirección oblicua de arriba-abajo y de dentro-fuera. Por orden de superposición (anterior a posterior): aductor mediano (primero), aductor menor (segundo) y aductor mayor (tercero).
 
-- ramos de la rama superficial de la circunfleja interna;
-- ramos de la arteria de los aductores;
-- ramos de la rama posterior de la obturatriz;
-- ramos de la femoral profunda.
+![FIG.1021](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1021_Aductores_del_muslo_primer_plano._Las_ramas_horizontal_del_pubis_e_isquiopubica_.png)
+> *Primer plano de los aductores del muslo con pubis e isquiopúbica seccionados y cabeza femoral luxada, mostrando la disposición en abanico y las relaciones con el pectíneo, recto interno y músculos posteriores.*
 
-### Inervación
+![FIG.1022](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1022_Aductores_del_muslo_segundo_plano_igual_presentacion_que_la_figura_1021.png)
+> *Segundo plano de los aductores tras seccionar el pectíneo y el aductor mediano, exponiendo el aductor menor y el plano del aductor mayor.*
 
-Está inervado por un ramo del [[Nervio Obturador]].
+![FIG.1023](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1023_Los_aductores_del_muslo_y_las_ramas_del_obturador_plano_profundo_igual_presentac.png)
+> *Plano profundo de los aductores con las ramas anterior y posterior del nervio obturador, mostrando su distribución al aductor mediano, menor, mayor y recto interno.*
 
-Puede recibir un filete del nervio musculocutáneo interno, rama del crural.
+### a) Aductor Mediano (Primero)
 
-## C. Aductor mayor
+Músculo aplanado y triangular, en el mismo plano que el pectíneo pero anterior a los aductores menor y mayor. Se extiende del pubis a la parte media de la línea áspera.
 
-El **[[Aductor Mayor]]** es un músculo ancho y triangular.
+#### Inserciones
 
-Su origen se sitúa en la rama isquiopubiana y en la tuberosidad isquiática.
+- **Superior:** superficie oval oblicua del pubis (entre espina y sínfisis); tendón grueso medial al pectíneo, con fibras que se mezclan con la masa tendinosa prepúbica
+- **Inferior:** parte media del labio interno de la [[Línea-Áspera]], con íntimas relaciones con la aponeurosis del vasto interno (por delante) y las láminas de los otros aductores (por detrás)
 
-Su base se extiende por la línea áspera del fémur hasta el tubérculo del tercer aductor.
+#### Relaciones
 
-### Inserciones superiores
+Su *cara anterior* (primero superficial, luego profunda) corresponde a la aponeurosis femoral, vena safena interna, piel y — por arriba — al cordón espermático; más abajo se relaciona con los vasos femorales. La *cara posterior* cubre el fascículo inferior del aductor menor y, más abajo, la porción externa del aductor mayor. El *borde externo* delimita por dentro el triángulo de Scarpa.
 
-Se inserta:
+#### Vascularización e Inervación
 
-- en los dos tercios inferiores de la rama isquiopubiana, por encima de las inserciones del obturador externo;
-- en la cara externa de la tuberosidad isquiática, por debajo del cuadrado crural;
-- en la parte posterointerna del isquion.
+Está vascularizado por la circunfleja interna, la arteria de los aductores (rama de la femoral profunda) y la femoral superficial. Está inervado por dos nervios: el musculocutáneo (rama del crural) y una rama del nervio obturador.
 
-Desde este origen forma una masa muscular gruesa que se divide en dos porciones:
+### b) Aductor Menor (Segundo)
 
-- externa;
-- interna.
+Músculo aplanado, triangular y grueso que constituye el plano medio de la musculatura interna. Se extiende del pubis a la mitad superior del cuerpo femoral.
 
-### Porción externa
+#### Inserciones
 
-La porción externa está formada por fascículos que se insertan en la línea áspera.
+- **Superior:** lineal de 4-5 cm en la superficie angular del pubis, entre el recto interno (medial) y el fascículo anterior del aductor mayor (lateral); tendón aplanado que a veces se adhiere al del recto interno
+- **Inferior:** se divide en dos fascículos:
+    - **Fascículo superior:** labio externo de la rama media de bifurcación de la línea áspera, tras el pectíneo
+    - **Fascículo inferior:** parte superior de la línea áspera, por una lámina tendinosa estrecha, difícil de aislar
 
-Su fascículo superior nace en el tercio medio de la rama isquiopubiana y termina en la rama externa de trifurcación de la línea áspera.
+#### Relaciones
 
-Su fascículo inferior o medio se dispone en abanico y termina a lo largo del intersticio de la línea áspera.
+El pectíneo y el aductor mediano lo cubren por delante; descansa sobre el aductor mayor. La primera perforante pasa ordinariamente entre sus dos fascículos. La circunfleja interna cruza su borde superior; el obturador externo corresponde a su borde superior.
 
-Los vasos perforantes atraviesan esta zona por orificios limitados por el fémur y los arcos fibrosos del aductor mayor.
+#### Vascularización e Inervación
 
-El orificio más importante, situado unos 8 cm por encima del cóndilo interno, es el **[[Anillo del Tercer Aductor]]**.
+Su parte superior está irrigada por la rama superficial de la circunfleja interna; la parte media recibe ramos de la arteria de los aductores; la cara posterior recibe ramos de la rama posterior de la [[Obturatriz]] y de la femoral profunda. Su inervación proviene del nervio obturador y, según BOURGEKY, también del nervio musculocutáneo interno.
 
-Por este anillo pasa la arteria femoral.
+### c) Aductor Mayor (Tercero)
 
-### Porción interna
+El **aductor mayor** es el más voluminoso de los tres. Tiene forma triangular amplia: su vértice truncado nace de la rama isquiopúbica y la tuberosidad isquiática; su base recorre toda la línea áspera del fémur desde el extremo de la rama externa de bifurcación hasta el tubérculo lateral del cóndilo interno.
 
-La porción interna, llamada también fascículo inferior del aductor mayor, forma el borde interno del músculo.
+#### Inserciones
 
-Sus fibras descienden verticalmente desde el isquion hasta el **[[Tubérculo del Tercer Aductor]]**.
+- **Superior:**
+    - Dos tercios inferiores de la rama isquiopúbica (sobre el obturador externo)
+    - Cara externa de la tuberosidad isquiática (bajo el cuadrado crural)
+    - Parte posterointerna del vértice del isquion
+- **Inferior — Porción externa** (tres fascículos):
+    - **Fascículo superior:** tercio medio de la rama isquiopúbica → labio interno de la rama externa de la línea áspera (fibras aponeuróticas cortas)
+    - **Fascículo medio:** masa en abanico que se inserta en toda la altura del intersticio de la línea áspera; los **[[Vasos-Perforantes]]** atraviesan sus arcos fibrosos; el más ancho, el **[[Anillo-del-Tercer-Aductor]]** (~8 cm sobre el cóndilo interno), da paso a la arteria femoral
+    - **Fascículo inferior (porción interna):** fibras verticales isquiocondíleas, que descienden hasta el **[[Tubérculo-del-Cóndilo-Interno]]** por un tendón redondeado palpable en aducción
 
-Termina por un tendón redondeado y potente.
+![FIG.1026](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1026_Musculos_aductores_del_muslo._Plano_de_los_aductores_menor_y_mayor_con_las_relac.png)
+> *Plano de los aductores menor y mayor con la distribución del nervio obturador (ramas anterior y posterior) y su relación con el aductor mayor y el recto interno.*
 
-Este tendón puede palparse cuando el músculo está en aducción.
+#### Relaciones
 
-## Relaciones del aductor mayor
+El pectíneo, aductor mediano y aductor menor cubren su cara anterior. Por debajo del aductor mediano, la cara anterior del aductor mayor forma la pared posterior del **[[Conducto-de-Hunter]]**. La cara posterior corresponde al bíceps, semimembranoso y semitendinoso. Las perforantes lo atraviesan en sus inserciones femorales.
 
-La cara anterior está cubierta por:
+#### Vascularización e Inervación
 
-- pectíneo;
-- aductor mediano;
-- aductor menor.
+La vascularización es doble. Por delante recibe ramos de la [[Obturatriz]] y de la femoral profunda — que emite la **arteria principal del tercer aductor** —, además de ramos de la femoral superficial y de la anastomótica magna a nivel del conducto de Hunter. Por detrás recibe ramos de la circunfleja interna, de las perforantes y de la poplítea. La inervación es igualmente doble: el **[[Nervio-Obturador]]** (que se desliza entre el aductor mediano y el mayor) y el **[[Nervio-Ciático-Mayor]]** (para los fascículos más largos, en el tercio inferior).
 
-Por debajo del aductor mediano, contribuye con este a formar la pared posterior del [[Conducto de Hunter]].
+![FIG.1026 bis](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1026_bis_Vascularizacion_de_los_aductores_del_muslo_segun_Salmon.png)
+> *Vascularización de los aductores del muslo según SALMON: arteria femoral, circunfleja interna, arteria principal del aductor mayor y perforantes.*
 
-La cara posterior se relaciona con:
+### Acción de los Tres Aductores
 
-- bíceps crural;
-- semimembranoso;
-- semitendinoso.
+Los tres aductores llevan el muslo en **aducción** e imprimen al fémur **rotación externa**. No obstante, el fascículo inferior del aductor mayor — el isquiocondíleo — produce **rotación interna** cuando el muslo ha sido previamente rotado hacia fuera; es el fascículo activo en el jinete que aprieta los ijares sin usar la espuela.
 
-Su inserción femoral es atravesada por las arterias perforantes.
+### Variedades
 
-## Vascularización del aductor mayor
+El aductor mediano puede ser doble; MAISSIAT lo describió descendiendo hasta la rodilla. Los fascículos superiores del aductor mayor pueden diferenciarse como músculo aparte (*adductor minimus* de GÜNTER, *adductor quartus* de DENNENBROCK). El fascículo isquiocondíleo puede separarse para formar un *músculo condíleo* supernumerario — presente en casi todas las especies animales. También se han descrito fusiones entre los distintos aductores y con el pectíneo o el cuadrado crural.
 
-Por delante recibe ramos de:
+---
 
-- la arteria obturatriz;
-- la femoral profunda;
-- la arteria principal del tercer aductor;
-- la femoral superficial;
-- la anastomótica magna.
+## Triángulo de Scarpa
 
-Por detrás recibe ramos de:
+El **[[Triángulo-de-Scarpa]]** es una región triangular de base superior y vértice inferior, en la parte anterior del muslo.
 
-- la circunfleja interna;
-- las perforantes;
-- la poplítea, en su porción inferior.
+### Límites
 
-## Inervación del aductor mayor
+- **Bordes:**
+    - **Superior (base):** pliegue inguinal = arco femoral
+    - **Externo:** sartorio
+    - **Interno:** aductor mediano (primero)
+- **Ángulos:**
+    - **Superiores:** espina ilíaca anterosuperior (externo) y espina del pubis (interno)
+    - **Inferior:** convergencia del sartorio y el aductor mediano
 
-Su inervación es doble:
+### Suelo (Área)
 
-- una rama del nervio obturador;
-- una rama del nervio ciático mayor.
+Formado en su parte externa por el psoasiliaco y en su parte interna por el pectíneo, ambos yuxtapuestos formando una gotera longitudinal por donde corre la arteria femoral.
 
-La rama obturatriz se desliza entre los aductores mediano y mayor.
+### Pared Anterior
 
-La rama ciática, delgada, llega al tercio inferior e inerva sobre todo los fascículos largos.
+- Piel (delgada y móvil)
+- Fascia superficialis con tejido celular, ganglios linfáticos superficiales, nervios y venas subcutáneas
+- **[[Fascia-Cribiforme]]:** porción de la aponeurosis femoral acribillada de orificios vasculonerviosos
 
-## Acción de los aductores
+### Contenido
 
-Los tres aductores llevan el muslo hacia la aducción.
+- Arteria femoral y sus colaterales principales
+- Vena femoral y afluentes principales
+- Vasos y ganglios linfáticos profundos
+- Ramo crural del nervio genitocrural
+- Nervio crural y sus ramas (separado del anillo por la cintilla iliopectínea, directamente sobre el psoasiliaco)
 
-También imprimen rotación lateral al fémur.
+---
 
-El fascículo inferior del aductor mayor puede actuar como rotador medial cuando el muslo ha sido colocado previamente en rotación lateral.
+## 4. Bíceps Crural
 
-## Variedades de los aductores
+El **bíceps crural** es un músculo biporcionado situado en la cara posterior y externa del muslo.
 
-El aductor mediano puede duplicarse.
+### Inserciones
 
-El aductor mayor puede diferenciar fascículos superiores como un músculo independiente:
+#### Porción Larga (Isquiática)
 
-- [[Aductor Cuarto]];
-- [[Aductor Mínimo]].
+Nace de la cara más externa y elevada de la [[Tuberosidad-Isquiática]] por un tendón grueso compartido con el semimembranoso. Los fascículos carnosos, dispuestos en abanico, cruzan en diagonal la parte superior de la cara posterior del muslo y se unen a la porción corta.
 
-El fascículo isquiocondíleo del aductor mayor puede separarse y formar un **[[Músculo Condíleo]]**.
+#### Porción Corta (Femoral)
 
-También pueden presentarse fusiones entre:
+Se origina en el tabique intermuscular externo y en el labio externo de la línea áspera (parte inferior). Forma un cuerpo carnoso aplanado que se une a la porción larga.
 
-- aductor mayor y aductor menor;
-- aductor menor y aductor mediano;
-- aductor mediano y pectíneo;
-- aductor mayor y cuadrado crural.
+#### Inserción Terminal
 
-# Triángulo de Scarpa
+Un tendón común grueso y cilíndrico se fija:
+- **Principalmente:** en la apófisis estiloides del **[[Peroné]]** (rodeando y ocultando el ligamento lateral externo de la rodilla)
+- **Accesoriamente:** en la tuberosidad externa de la tibia (expansiones fibrosas superiores) y en la aponeurosis tibial (fascículos inferiores)
 
-El **[[Triángulo de Scarpa]]** es una región triangular de la parte anterior del muslo.
+Así, el bíceps termina a la vez en los dos huesos de la pierna y en la aponeurosis tibial.
 
-Tiene base superior y vértice inferior.
+#### Significación Filogenética (VALLOIS)
 
-## Límites
+El fascículo isquiático forma parte del grupo de flexores de la pierna; el fascículo femoral parece derivar de la musculatura glútea. En los antropoides se comprueba la progresiva fusión de estos dos músculos primitivamente separados. En el feto humano ambos fascículos se muestran menos fusionados que en el adulto.
 
-Sus límites son:
+### Relaciones
 
-- borde superior o base: [[Arco Femoral]];
-- borde externo: [[Sartorio]];
-- borde interno: primer aductor o aductor mediano.
+- **Cara posterior (superficial):** cubierta por el glúteo mayor (arriba) y luego por aponeurosis y piel
+- **Cara anterior (profunda):** cubre el aductor mayor y el vasto externo, separada de ellos por el **[[Nervio-Ciático-Mayor]]**
+- **Borde externo:** cubierto primero por el glúteo mayor, luego relación con la piel
+- **Borde interno:** contacta con el semitendinoso en los dos tercios superiores; en el tercio inferior se separa para formar el borde superior y externo del **[[Hueco-Poplíteo]]**, relacionándose con los vasos poplíteos, el gemelo externo y el plantar delgado; el **[[Nervio-Ciático-Poplíteo-Externo]]** desciende siguiendo el borde interno del bíceps hasta el peroné
 
-## Suelo
+Cabe destacar que una **bolsa serosa del bíceps** facilita el deslizamiento del tendón en la parte externa de la articulación de la rodilla.
 
-El suelo está formado:
+### Vascularización e Inervación
 
-- por fuera, por el [[Psoas Ilíaco]];
-- por dentro, por el [[Pectíneo]].
+La porción larga está irrigada por arriba por la primera perforante y por abajo por la segunda; la porción corta recibe sus vasos de la tercera perforante. La inervación procede del **[[Nervio-Ciático-Mayor]]**: el nervio de la porción larga penetra por su cara anterior y borde interno en el tercio medio; el filete de la porción corta llega al tercio superior tras un trayecto más largo.
 
-Estos músculos forman una gotera longitudinal abierta hacia delante.
+### Acción y Variedades
 
-Por esta gotera corre la arteria femoral.
+El bíceps es **flexor de la pierna** con leve rotación externa; accesoriamente, por su porción larga, extiende el muslo sobre la pelvis. Las dos porciones pueden ser ordinariamente independientes (normal en algunos cuadrumanos; MACALISTER observó ausencia de la porción corta). Se han descrito fascículos supernumerarios nacidos del cóndilo externo, la línea áspera, la línea rugosa del trocánter mayor, la fascia lata, el vasto externo o el aductor mayor. TESTUT describió un *tensor fasciae poplitealis*. El tendón puede contener un hueso sesamoideo.
 
-## Pared anterior
+---
 
-La pared anterior presenta tres planos:
+## 5. Semitendinoso
 
-- piel;
-- fascia superficial y tejido celular subcutáneo;
-- aponeurosis femoral perforada, llamada **[[Fascia Cribriforme]]**.
+El **semitendinoso** ocupa la parte interna y superficial de la región posterior del muslo. Es carnoso por arriba y tendinoso por abajo; se extiende del isquion a la tibia.
 
-La fascia cribriforme comunica la región subcutánea con el contenido profundo del triángulo.
+### Inserciones
 
-## Contenido
+- **Superior:** cara posterior del isquion, confundiéndose con la porción larga del bíceps
+- **Inferior:** tendón redondeado que nace en la parte media del muslo e inserta en la parte interna del extremo superior de la tibia, formando — con el recto interno y el sartorio — la [[Pata-de-Ganso]]
 
-El triángulo contiene:
+Los fascículos carnosos presentan una **intersección tendinosa** oblicua (hacia abajo y afuera) en la unión del tercio superior con el tercio medio; SOEMMERING la encontró doble en un caso.
 
-- la arteria femoral y sus ramas colaterales;
-- la vena femoral y sus afluentes;
-- vasos y ganglios linfáticos profundos;
-- el ramo crural del nervio genitocrural;
-- el nervio crural y sus ramas.
+### Relaciones
 
-El nervio crural queda separado del anillo crural por la cintilla iliopectínea y descansa sobre el psoas ilíaco.
+Por detrás está cubierto por el glúteo mayor (arriba) y la aponeurosis y piel (abajo). Hacia delante cubre el aductor mayor y el semimembranoso. Hacia fuera limita con el bíceps, del que se separa hacia abajo para constituir el borde superior e interno del [[Hueco-Poplíteo]]. Hacia dentro se relaciona con el aductor mayor y luego con el semimembranoso. A nivel de la rodilla, su tendón se desliza sobre el ligamento lateral interno mediante una bolsa serosa compartida con el recto interno.
 
-# 4. Bíceps crural
+### Vascularización e Inervación
 
-El **[[Bíceps Crural]]** presenta dos porciones:
+Recibe dos arterias: una superior de la circunfleja interna y una inferior de la primera perforante. Está inervado por dos ramos del **[[Nervio-Ciático-Mayor]]**: uno superior (a menudo común con el nervio de la porción larga del bíceps) y uno inferior.
 
-- porción larga o isquiática;
-- porción corta o femoral.
+### Acción y Variedades
 
-## Inserciones
+Tomando punto fijo en el isquion, dobla la pierna sobre el muslo con leve rotación interna; secundariamente, extiende el muslo sobre la pelvis. Si toma punto fijo en la pierna, extiende la pelvis sobre el muslo y dobla éste sobre la pierna. TESTUT observó terminación en tendón único con el semimembranoso. LUSCHKA describió un fascículo supernumerario desde la línea áspera al cóndilo interno y la cápsula posterior de la rodilla.
 
-### Porción larga
+---
 
-La porción larga nace en la parte externa y superior de la tuberosidad isquiática.
+## 6. Semimembranoso
 
-Lo hace mediante un tendón potente, común con el semitendinoso.
+El **semimembranoso** debe su nombre a que su tercio superior está constituido por una ancha membrana tendinosa. Situado por debajo del semitendinoso, se extiende igualmente del isquion al lado interno de la articulación de la rodilla.
 
-Algunas fibras se fijan también en el ligamento sacrotuberoso.
+### Inserciones
 
-Desde allí desciende en la cara posterior del muslo y se une a la porción corta.
+- **Superior:** tendón ancho y potente en la cara posterior de la parte externa del isquion, entre el cuadrado crural (lateral) y el tendón común al bíceps y al semitendinoso (medial); los fascículos musculares nacen primero de la cara anterior y luego de la cara posterior de la lámina tendinosa, lo que da el aspecto semiaponeurótico del tercio superior
+- **Inferior:** el tendón terminal en semicono se divide a nivel de la interlínea articular en **tres fascículos**:
+    - **Fascículo descendente (directo):** baja verticalmente a la parte posterior de la tuberosidad interna de la tibia, bajo la cavidad glenoidea
+    - **Fascículo recurrente:** triangular, se dirige arriba y afuera a la cápsula del cóndilo externo y al fémur intercondíleo
+    - **Fascículo anterior (reflejo):** horizontal, rodea la tuberosidad interna de la tibia pasando bajo el ligamento lateral interno, en el canal óseo infraglenoidea, terminando en la cara anteroexterna de la tuberosidad; lo acompaña la **bolsa propia del semimembranoso**
 
-### Porción corta
+![FIG.1032](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1032_Inserciones_inferiores_del_semimembranoso.png)
+> *Los tres fascículos terminales del semimembranoso — tendón directo, reflejo y recurrente — y su relación con el poplíteo y los gemelos en la cara posterior de la rodilla.*
 
-La porción corta nace:
+### Relaciones
 
-- del tabique intermuscular externo;
-- de la parte inferior del labio externo de la línea áspera.
+Su *cara posterior (superficial)* está cubierta sucesivamente por el glúteo mayor, el semitendinoso y la aponeurosis femoral. Su *cara anterior (profunda)* cubre el cuadrado crural, el aductor mayor, el extremo superior del gemelo interno, el cóndilo interno del fémur y la tuberosidad interna de la tibia (deslizándose sobre esta última mediante la bolsa ya citada). El *borde interno* corresponde al aductor mayor y al recto interno. El *borde externo* es seguido por el nervio ciático mayor y la porción larga del bíceps; más abajo, junto con el semitendinoso, forma el borde superior e interno del [[Hueco-Poplíteo]]; en su parte más inferior se separa del gemelo interno mediante la **bolsa común al gemelo interno y al semimembranoso**.
 
-Su cuerpo muscular se une a la porción larga.
+### Vascularización e Inervación
 
-### Inserción terminal
+Está irrigado por las tres arterias perforantes. SALMON señala la presencia, en el 25% de los casos, de una cuarta perforante nacida de la femoral superficial en el conducto de Hunter. La inervación corre a cargo del **[[Nervio-Ciático-Mayor]]**: el ramo — a menudo doble — penetra por la cara profunda a la altura de la parte media; existe a veces un segundo nervio para el tercio inferior.
 
-Ambas porciones terminan por un tendón común, grueso y cilíndrico.
+### Acción y Variedades
 
-Este tendón se fija:
+La acción es idéntica a la del semitendinoso: flexión de la pierna con leve rotación interna y extensión secundaria del muslo; con punto fijo en la tibia, extensión de la pelvis y flexión del muslo. El semimembranoso puede remontar sus inserciones al ligamento sacroilíaco mayor. LUSCHKE y DE SOUZA describieron ausencia del músculo; CALORI y BLANCHI observaron, cada uno, un caso de duplicidad.
 
-- en la apófisis estiloides del peroné;
-- en la tuberosidad externa de la tibia, por expansiones superiores;
-- en la aponeurosis tibial, por fascículos inferiores.
+---
 
-La inserción principal es peronea y rodea el ligamento lateral externo de la rodilla.
+## Aponeurosis del Muslo (Fascia Lata)
 
-## Significación
+La [[Fascia-Lata]] rodea al muslo a modo de manguito cilíndrico, desde la pelvis hasta la rodilla. Es comparable, en estructura y disposición, a la aponeurosis braquial.
 
-La porción larga pertenece al grupo de los flexores de la pierna.
+### Extremos
 
-La porción corta se relaciona con la musculatura de la nalga desde el punto de vista comparativo.
+- **Superior:** inserción anterior en el arco femoral, cresta del pubis y rama isquiopúbica; continuación posterior con la aponeurosis glútea (límites convencionales)
+- **Inferior:** inserciones firmes en el peroné, tuberosidades de la tibia y cara anterior de la rótula; continuación sin demarcación con la aponeurosis tibial
 
-En el ser humano adulto ambas porciones están fusionadas.
+### Superficies y Tabiques
 
-## Relaciones
+- **Superficie exterior:** en relación con la piel, separada de ella por ramos nerviosos superficiales y venas (la más importante: la safena interna)
+- **Superficie interior + tabiques intermusculares:**
+    - El sartorio está contenido en una vaina aponeurótica individualizada por desdoblamiento de la fascia lata
+    - **Tabique intermuscular interno:** fascia → fémur (línea rugosa trocánter menor → línea áspera → rama inferior interna → tubérculo condíleo del tercer aductor)
+    - **Tabique intermuscular externo:** fascia → fémur (línea rugosa trocánter mayor → labio externo de la línea áspera → rama inferior externa → cóndilo externo)
+    - Estos tabiques dividen la cavidad femoral en **compartimiento anterior** (sartorio, tensor de la fascia lata, cuádriceps) y **compartimiento posterior** (restantes músculos); un tercer tabique delgado aísla dentro del posterior al bíceps, semitendinoso y semimembranoso de los aductores y el recto interno
 
-La cara posterior está cubierta:
+### Estructura
 
-- por arriba, por el glúteo mayor;
-- por abajo, por la aponeurosis y la piel.
+La fascia lata, más gruesa por fuera que por dentro, está constituida por **fibras longitudinales** (paralelas al eje del miembro) y **fibras circulares** (perpendiculares a las anteriores). Las expansiones tendinosas del glúteo mayor, semitendinoso y semimembranoso se pierden en ella reforzándola.
 
-La cara anterior cubre:
+### Vaina de los Vasos Femorales
 
-- el aductor mayor;
-- el vasto externo.
+Al salir de la pelvis por el [[Anillo-Crural]], los vasos femorales penetran en una vaina fibrosa dependiente de la fascia lata que los acompaña hasta el anillo del tercer aductor, más allá del cual reciben el nombre de vasos poplíteos. Esta vaina presenta tres porciones:
 
-Entre esta cara y los planos profundos discurre el nervio ciático mayor.
+#### Conducto Crural (Porción Superior)
 
-El borde interno contacta con el semitendinoso en sus dos tercios superiores.
+Prismático triangular, correspondiente al triángulo de Scarpa. Sus paredes:
+- **Anterior (fascia cribriforme):** aponeurosis femoral con múltiples orificios vasculonerviosos; el más importante da paso a la vena safena interna
+- **Posteroexterna:** hoja profunda de la aponeurosis femoral, fusionada con la fascia iliaca sobre el psoasiliaco
+- **Posterointerna:** aponeurosis que une el borde externo del aductor mediano con la aponeurosis pectínea
 
-En el tercio inferior se separa y forma el borde superior externo del [[Hueco Poplíteo]].
+El **[[Anillo-Crural]]** (extremo superior, triangular) está limitado por: arco crural (anterior), cintilla iliopectínea (posteroexterno) y cresta pectínea + ligamento de Cooper (posterior). Contiene la arteria femoral (parte externa), la vena femoral (medial a la arteria) y los troncos linfáticos con el **[[Ganglio-de-Cloquet]]**. El espacio libre entre los vasos y el ligamento de Gimbernat es obliterado parcialmente por el **séptum crural**.
 
-En su porción inferior, el borde interno acompaña al [[Nervio Ciático Poplíteo Externo]].
+El **contenido** del conducto: arteria femoral en el tercio externo, vena femoral en el tercio medio, vasos linfáticos en el tercio interno — el **embudo crural** o **infundíbulum**, espacio de las hernias crurales, delimitado lateralmente por la vena femoral, medialmente por el pectíneo y anteriormente por la fascia cribriforme.
 
-El tendón se desliza en la rodilla mediante la **[[Bolsa del Bíceps]]**.
+#### Porción Media
 
-## Vascularización
+Vaina casi celulosa de configuración triangular: pared anterior = hoja aponeurótica sobre la cara profunda del sartorio; pared interna = tabique intermuscular interno; pared externa = vaina del vasto interno.
 
-La porción larga recibe ramos de:
+#### Conducto de Hunter (Porción Inferior)
 
-- la primera perforante;
-- la segunda perforante.
-
-La porción corta recibe ramos de la tercera perforante.
-
-## Inervación
-
-Está inervado por el [[Nervio Ciático Mayor]].
-
-La porción larga recibe un ramo que alcanza el músculo por su cara anterior y borde interno.
-
-La porción corta recibe un filete que nace alto y llega al tercio superior del músculo.
-
-## Acción
-
-El bíceps crural:
-
-- flexiona la pierna sobre el muslo;
-- imprime rotación lateral a la pierna;
-- por su porción larga, extiende el muslo sobre la pelvis.
-
-## Variedades
-
-Las dos porciones pueden permanecer independientes.
-
-La porción corta puede faltar.
-
-Puede recibir fascículos supernumerarios desde:
-
-- el cóndilo externo;
-- la parte superior de la línea áspera;
-- la línea glútea del fémur;
-- la fascia lata;
-- el vasto externo;
-- el aductor mayor;
-- el cóccix.
-
-Algunos fascículos pueden dirigirse hacia la aponeurosis poplítea, el tendón de Aquiles o el calcáneo.
-
-El tendón del bíceps puede contener un hueso sesamoideo.
-
-# 5. Semitendinoso
-
-El **[[Semitendinoso]]** ocupa la parte interna y superficial de la región posterior del muslo.
-
-Es carnoso por arriba y tendinoso por abajo.
-
-Se extiende desde el isquion hasta la tibia.
-
-## Inserciones
-
-Nace en la cara posterior del isquion, confundido con la porción larga del bíceps.
-
-Desciende verticalmente y termina hacia la parte media del muslo en un tendón redondeado.
-
-Este tendón se inserta en la parte interna del extremo superior de la tibia.
-
-Forma parte de la **[[Pata de Ganso]]**, junto con el recto interno y el sartorio.
-
-Los fascículos carnosos están interrumpidos por una intersección tendinosa oblicua hacia abajo y afuera.
-
-## Relaciones
-
-Por detrás está cubierto:
-
-- por arriba, por el glúteo mayor;
-- por abajo, por la aponeurosis y la piel.
-
-Por delante cubre:
-
-- el aductor mayor;
-- el semimembranoso.
-
-Por fuera contacta primero con el bíceps.
-
-Más abajo se separa de él y forma el borde superior interno del hueco poplíteo.
-
-Por dentro se relaciona con:
-
-- el aductor mayor;
-- el semimembranoso.
-
-En la rodilla, su tendón se desliza sobre el ligamento lateral interno mediante una bolsa común con el recto interno.
-
-## Vascularización
-
-Recibe dos arterias:
-
-- una superior, de la circunfleja interna;
-- una inferior, de la primera perforante.
-
-## Inervación
-
-Recibe dos ramos del nervio ciático mayor:
-
-- uno superior, a menudo común con el de la porción larga del bíceps;
-- uno inferior, destinado al tercio inferior.
-
-## Acción
-
-Con el isquion fijo:
-
-- flexiona la pierna sobre el muslo;
-- imprime rotación medial ligera a la pierna;
-- extiende secundariamente el muslo sobre la pelvis.
-
-Con la pierna fija:
-
-- extiende la pelvis sobre el muslo;
-- flexiona el muslo sobre la pierna.
-
-## Variedades
-
-Puede terminar unido al semimembranoso por un tendón común.
-
-Puede presentar fascículos supernumerarios destinados a la aponeurosis de la pierna.
-
-Puede existir un fascículo accesorio relacionado con el cóndilo interno y la cápsula posterior de la rodilla.
-
-# 6. Semimembranoso
-
-El **[[Semimembranoso]]** está situado debajo del semitendinoso.
-
-Su tercio superior está constituido por una lámina fibrosa ancha.
-
-Se extiende desde el isquion hasta el lado interno de la rodilla.
-
-## Inserciones
-
-Nace por un tendón ancho y potente en la cara posterior de la parte externa del isquion.
-
-Esta inserción está entre:
-
-- el cuadrado crural, por fuera;
-- el tendón común del bíceps y el semitendinoso, por dentro.
-
-Desde allí desciende verticalmente.
-
-Los fascículos musculares nacen primero de la cara anterior y luego de la cara posterior de la lámina tendinosa.
-
-El tendón terminal pasa por detrás del cóndilo interno y se divide, a nivel de la interlínea articular, en tres fascículos:
-
-- descendente;
-- recurrente;
-- anterior u horizontal.
-
-### Fascículo descendente
-
-El fascículo descendente se dirige verticalmente hacia abajo.
-
-Se fija en la parte posterior de la tuberosidad interna de la tibia, debajo de la cavidad glenoidea.
-
-También se denomina tendón directo.
-
-### Fascículo recurrente
-
-El fascículo recurrente tiene forma triangular o de abanico.
-
-Se dirige hacia arriba y afuera.
-
-Se inserta:
-
-- en la cápsula fibrosa que cubre el cóndilo externo;
-- en el fémur, entre los dos cóndilos.
-
-### Fascículo anterior
-
-El fascículo anterior u horizontal se llama también **[[Tendón Reflejo del Semimembranoso]]**.
-
-Rodea de atrás adelante la tuberosidad interna de la tibia.
-
-Pasa por debajo del ligamento lateral interno, dentro de un canal infraglenoideo.
-
-Termina en la parte anteroexterna de la tuberosidad interna.
-
-Lo acompaña una sinovial generalmente independiente: la **[[Bolsa Propia del Semimembranoso]]**.
-
-## Relaciones
-
-La cara posterior o superficial está cubierta por:
-
-- el glúteo mayor;
-- el semitendinoso;
-- la aponeurosis femoral.
-
-La cara anterior o profunda cubre:
-
-- el cuadrado crural;
-- el aductor mayor;
-- la extremidad superior del gemelo interno;
-- el cóndilo interno del fémur;
-- la tuberosidad interna de la tibia.
-
-El borde interno se relaciona con:
-
-- el aductor mayor;
-- el recto interno.
-
-El borde externo acompaña en gran parte al nervio ciático mayor y a la porción larga del bíceps.
-
-Más abajo forma, con el semitendinoso, el borde superior interno del hueco poplíteo.
-
-En su parte inferior se relaciona con el gemelo interno, separado por la **[[Bolsa Común del Gemelo Interno y del Semimembranoso]]**.
-
-## Vascularización
-
-Está irrigado por las tres arterias perforantes.
-
-En algunos casos recibe una cuarta perforante nacida de la femoral superficial en el conducto de Hunter.
-
-## Inervación
-
-Está inervado por el [[Nervio Ciático Mayor]].
-
-El ramo, a menudo doble, penetra por la cara profunda y por la parte media.
-
-Puede existir un segundo ramo para el tercio inferior.
-
-## Acción
-
-Tiene acción semejante al semitendinoso.
-
-Con el isquion fijo:
-
-- flexiona la pierna sobre el muslo;
-- imprime rotación medial ligera;
-- extiende secundariamente el muslo sobre la pelvis.
-
-Con la tibia fija:
-
-- extiende la pelvis sobre el muslo;
-- flexiona el muslo sobre la pierna.
-
-## Variedades
-
-Puede extender sus inserciones hasta el ligamento sacrotuberoso.
-
-Puede faltar.
-
-Puede emitir fascículos accesorios hacia el hueco poplíteo.
-
-Puede duplicarse.
-
-# Aponeurosis del muslo
-
-La **[[Aponeurosis Femoral]]**, o **[[Fascia Lata]]**, rodea al muslo como un manguito.
-
-Su extremo superior se relaciona con la pelvis y su extremo inferior con la rodilla.
-
-## Extremo superior
-
-Por delante y afuera se inserta:
-
-- en el borde anterior del arco femoral;
-- en la cresta del pubis;
-- en la rama isquiopubiana.
-
-Por detrás y afuera se continúa con la aponeurosis glútea.
-
-## Extremo inferior
-
-En la rodilla se fija:
-
-- en el peroné;
-- en las tuberosidades externa e interna de la tibia;
-- en la cara anterior de la rótula.
-
-Luego se continúa con la aponeurosis tibial.
-
-## Superficie exterior
-
-La superficie cutánea se relaciona con la piel.
-
-Entre ambas pasan nervios superficiales y venas, especialmente la [[Vena Safena Interna]].
-
-## Superficie interior
-
-La superficie muscular se relaciona con los músculos del muslo y les proporciona vainas de contención.
-
-El sartorio queda incluido en una vaina propia, formada por el desdoblamiento de la fascia lata.
-
-## Tabiques intermusculares
-
-La fascia lata envía al fémur dos tabiques principales:
-
-- tabique intermuscular interno;
-- tabique intermuscular externo.
-
-El **[[Tabique Intermuscular Interno]]** se fija:
-
-- en la línea rugosa que va del trocánter menor a la línea áspera;
-- en el labio interno de la línea áspera;
-- en su rama inferior e interna de bifurcación;
-- en el tubérculo condíleo del tercer aductor.
-
-El **[[Tabique Intermuscular Externo]]** se fija:
-
-- en la línea rugosa que desciende del trocánter mayor;
-- en el labio externo de la línea áspera;
-- en su rama inferior y externa, hasta el cóndilo externo.
-
-## Compartimientos musculares
-
-La fascia lata, el fémur y los tabiques intermusculares dividen el muslo en dos compartimientos:
-
-- anterior;
-- posterior.
-
-El compartimiento anterior contiene:
-
-- sartorio;
-- tensor de la fascia lata;
-- cuádriceps.
-
-El compartimiento posterior contiene los demás músculos del muslo.
-
-Un tercer tabique, más delgado, separa el bíceps, semitendinoso y semimembranoso del recto interno y de los aductores.
-
-## Estructura
-
-La fascia lata es más gruesa por fuera que por dentro.
-
-Está formada por:
-
-- fibras longitudinales, paralelas al eje del miembro;
-- fibras circulares, perpendiculares a las anteriores.
-
-La refuerzan expansiones tendinosas del glúteo mayor, semitendinoso y semimembranoso.
-
-# Vaina de los vasos femorales
-
-La **[[Vaina de los Vasos Femorales]]** es una dependencia de la aponeurosis femoral.
-
-Acompaña a los vasos femorales desde el anillo crural hasta el anillo del tercer aductor.
-
-Más allá de este punto, los vasos pasan a llamarse poplíteos.
-
-Se divide en:
-
-- porción superior o conducto crural;
-- porción media;
-- porción inferior o conducto de Hunter.
-
-## Porción superior: conducto crural
-
-El **[[Conducto Crural]]** corresponde a la porción superior de la vaina, en relación con el triángulo de Scarpa.
-
-Tiene forma prismática triangular.
-
-Presenta:
-
-- pared anterior;
-- pared posteroexterna;
-- pared posterointerna.
-
-### Pared anterior
-
-La pared anterior está formada por la aponeurosis femoral.
-
-Se extiende entre el sartorio y el primer aductor.
-
-Está perforada por numerosos orificios vasculares, linfáticos y nerviosos.
-
-Por eso recibe el nombre de **[[Fascia Cribriforme]]**.
-
-Su orificio más importante da paso a la vena safena interna.
-
-### Pared posteroexterna
-
-La pared posteroexterna es oblicua hacia atrás y adentro.
-
-Está formada por la hoja profunda de la aponeurosis femoral.
-
-Se extiende desde el borde interno del tendón del sartorio hasta el psoas ilíaco y se fusiona con la fascia ilíaca.
-
-### Pared posterointerna
-
-La pared posterointerna se desprende de la aponeurosis femoral superficial en el borde externo del aductor mediano.
-
-Se une a la aponeurosis anterior del pectíneo.
-
-## Extremos del conducto crural
-
-El conducto crural tiene:
-
-- un extremo superior: [[Anillo Crural]];
-- un extremo inferior o vértice.
-
-El anillo crural es triangular.
-
-Está limitado por:
-
-- delante, el arco crural;
-- posteroexternamente, la cintilla iliopectínea;
-- detrás, la cresta pectínea y el ligamento de Cooper.
-
-Por el anillo pasan:
-
-- la arteria femoral, por fuera;
-- la vena femoral, por dentro de la arteria;
-- vasos linfáticos y el ganglio de Cloquet, en la parte interna.
-
-El espacio interno queda parcialmente cerrado por el **[[Séptum Crural]]**.
-
-El vértice corresponde a la desembocadura de la vena safena interna en la vena femoral.
-
-## Contenido del conducto crural
-
-El conducto contiene:
-
-- en el tercio externo, la arteria femoral;
-- en el tercio medio, la vena femoral;
-- en el tercio interno, vasos linfáticos.
-
-El tercio interno forma el **[[Embudo Crural]]** o **[[Infundíbulo Crural]]**, sitio de las hernias crurales.
-
-## Porción media
-
-La porción media de la vaina es menos resistente y casi celulosa.
-
-Está formada:
-
-- por delante, por la hoja aponeurótica que tapiza la cara profunda del sartorio;
-- por dentro, por el tabique intermuscular interno;
-- por fuera, por la vaina del vasto interno.
-
-## Porción inferior: conducto de Hunter
-
-La porción inferior forma el **[[Conducto de Hunter]]** o **[[Conducto de los Aductores]]**.
-
-Su pared anterior está reforzada por fibras arciformes resistentes.
-
-La arteria y la vena femorales discurren por este conducto antes de atravesar el anillo del tercer aductor.
-
-El conducto mide 5 a 10 cm.
-
-En su extremo inferior presenta pequeños orificios para:
-
-- la rama superficial de la arteria anastomótica mayor;
-- el nervio safeno interno.
+La pared anterior se refuerza con fibras arciformes que van del tabique intermuscular interno a la cara interna del vasto mayor, constituyendo el **[[Conducto-de-Hunter]]** (conducto de los aductores de TILLAUX), de 5-10 cm de altura. Presenta hacia abajo uno o dos pequeños orificios para la rama superficial de la arteria anastomótica mayor y el **[[Nervio-Safeno-Interno]]**, antes de terminar en el anillo del tercer aductor.

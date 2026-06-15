@@ -1,144 +1,89 @@
 ---
-subtema: "Rótula - Conformación exterior y estructura"
-seccion: "01_OSTEOLOGIA"
-fuente: "Testut & Latarjet - Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, osteologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
-# Rótula - Conformación exterior y estructura
+# Rótula — Conformación exterior y estructura
 
-#### A. Rótula
+La **[[Rotula|rótula]]** es un hueso corto situado en la parte anterior de la [[Articulacion-De-La-Rodilla|articulación de la rodilla]], aplanado de delante atrás y más ancho por arriba que por abajo. Vista de frente, tiene la forma de un **triángulo curvilíneo de base superior**. Se distinguen en ella cinco elementos de superficie: cara anterior, cara posterior, base, vértice y dos bordes laterales.
 
-- La **[[Rótula]]** es un hueso corto situado en la parte anterior de la rodilla.
-- Está aplanada de delante atrás.
-- Es más ancha por arriba que por abajo.
-- Vista de frente, tiene forma de triángulo curvilíneo de base superior.
-- En ella se describen:
-  - cara anterior;
-  - cara posterior;
-  - base;
-  - vértice;
-  - dos bordes laterales;
-  - conformación interior.
+![FIG.428](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.428_Rotula_derecha_cara_anterior.png)
+> *Cara anterior de la rótula derecha. Se identifican la base (borde superior), el vértice (borde inferior) y los bordes interno y externo.*
 
-#### 1. Cara anterior
+![FIG.429](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.429_Rotula_derecha_cara_posterior.png)
+> *Cara posterior de la rótula derecha. Nótese la asimetría entre la carilla externa (mayor y más excavada) y la carilla interna; ambas separadas por la cresta vertical obtusa central.*
 
-- La **[[Cara anterior de la rótula]]** o cara cutánea es convexa de arriba abajo y transversalmente.
-- En su parte media presenta estrías verticales y paralelas.
-- Estas estrías dan al hueso aspecto fibroide.
-- La cara anterior contiene orificios vasculares variables, ovales y alargados verticalmente.
-- En estado fresco está cubierta por fascículos fibrosos procedentes de:
-  - tendón del cuádriceps;
-  - ligamento rotuliano;
-  - aponeurosis femoral.
-- La separa de la piel la **[[Bolsa prerrotuliana]]**, bolsa serosa más o menos tabicada.
+---
 
-#### 2. Cara posterior
+## Caras, bordes y base
 
-- La **[[Cara posterior de la rótula]]** o cara articular se relaciona con la articulación de la rodilla.
-- Una línea transversal, situada hacia la unión de los tres cuartos superiores con el cuarto inferior, la divide en dos partes.
-- La **[[Parte inferior de la cara posterior de la rótula]]**:
-  - es rugosa;
-  - se relaciona con un paquete celuloadiposo;
-  - queda separada de la sinovial articular por ese paquete.
-- La **[[Parte superior de la cara posterior de la rótula]]**:
-  - es lisa;
-  - se relaciona con los cóndilos femorales;
-  - se articula con la polea femoral.
-- La parte articular presenta una cresta vertical y obtusa.
-- Esta cresta se adapta a la garganta de la tróclea femoral.
-- A cada lado de la cresta existen dos carillas ligeramente cóncavas.
-- Las carillas se relacionan con las caras articulares de los cóndilos.
-- La **[[Carilla externa de la rótula]]**:
-  - es más grande que la interna;
-  - está más excavada;
-  - se relaciona con la vertiente externa de la tróclea femoral y con el cóndilo externo.
-- La **[[Carilla interna de la rótula]]**:
-  - es ligeramente cóncava, casi plana;
-  - se relaciona con la vertiente interna de la tróclea.
-- Una línea oblicua hacia abajo y adentro subdivide la carilla interna en:
-  - una carilla inferoexterna, mayor, llamada por algunos carilla media;
-  - una carilla superointerna, menor.
-- La carilla superointerna corresponde a la impresión producida por el reborde anterior del cóndilo interno durante la flexión marcada de la pierna sobre el muslo.
+### Cara anterior
 
-#### 3. Base
+La **cara anterior** o *cutánea* es convexa en ambos sentidos (vertical y transversal). Presenta en su parte media estrías verticales y paralelas que otorgan al hueso un aspecto fibroide, y un número variable de orificios ovalados en dirección vertical que dan paso a vasos. En estado fresco está cubierta por manojos fibrosos provenientes a la vez del **[[Tendon-Del-Cuadriceps|tendón del cuádriceps]]**, del **[[Ligamento-Rotuliano|ligamento rotuliano]]** y de la [[Aponeurosis-Femoral|aponeurosis femoral]]. La separa de la piel la **[[Bolsa-Prerrotuliana|bolsa prerrotuliana]]**, bolsa serosa más o menos tabicada.
 
-- La **[[Base de la rótula]]** tiene forma de pequeña superficie triangular de vértice superior.
-- Se inclina ligeramente de arriba abajo y de atrás adelante.
-- En sus dos tercios anteriores, o en su mitad anterior, recibe el tendón del cuádriceps crural.
-- Su parte posterior está cubierta por cartílago hialino y se relaciona con la cavidad articular.
+### Cara posterior
 
-#### 4. Vértice
+La **cara posterior** o *articular* se divide mediante una línea transversal (a nivel de la unión de los tres cuartos superiores con el cuarto inferior) en dos partes:
 
-- El **[[Vértice de la rótula]]** se dirige hacia abajo.
-- En algunos sujetos se encorva más o menos hacia atrás.
-- Presta inserción al ligamento rotuliano.
+- **Parte inferior** — rugosa; se relaciona con un paquete celuloadiposo (descrito en artrología) que la separa de la [[Sinovial-Articular|sinovial articular]].
+- **Parte superior** — lisa; se articula con los [[Condilo-Femoral|cóndilos del fémur]] y con la [[Polea-Femoral|polea femoral]]. Posee:
+    - Una **cresta vertical y obtusa** central que encaja en la garganta de la polea.
+    - **[[Carilla-Externa-Rotula|Carilla externa]]** — más grande y más excavada; en relación con la vertiente externa de la polea y el [[Condilo-Externo|cóndilo externo]].
+    - **[[Carilla-Interna-Rotula|Carilla interna]]** — ligeramente cóncava, casi plana; en relación con la vertiente interna de la polea. Subdividida por una línea oblicua hacia abajo y adentro en:
+        - *Carilla media* (inferoexterna) — de mayor tamaño.
+        - *Carilla superointerna* — muy pequeña; es la depresión que deja el reborde anterior del [[Condilo-Interno|cóndilo interno]] al deslizarse sobre ella en cada flexión máxima de la pierna sobre el muslo.
 
-#### 5. Bordes
+![FIG.430](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.430_Rotula_corte_vertical_y_anteroposterior_con_las_inserciones_musculares.png)
+> *Corte vertical y anteroposterior de la rótula con inserciones musculares. Muestra la línea de separación entre la porción articular (superior, lisa) y no articular (inferior, rugosa), la inserción del cuádriceps en la base (a) y la del ligamento rotuliano en el vértice (b).*
 
-- Los **[[Bordes laterales de la rótula]]** son interno y externo.
-- Desde la base se dirigen primero hacia fuera respecto del eje rotuliano.
-- Luego descienden verticalmente en un corto trayecto.
-- Finalmente convergen hacia dentro hasta el vértice.
-- En conjunto describen una semicircunferencia desde la base al vértice.
-- En ellos se insertan:
-  - fascículos inferiores de los músculos vastos;
-  - ligamentos laterales o **[[Aletas de la rótula]]**.
+![FIG.431](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.431_Rotula_corte_horizontal_practicado_en_su_parte_media.png)
+> *Corte horizontal en la parte media de la rótula. Evidencia la asimetría entre la carilla externa (4') y la carilla interna (4''), y la depresión (5) correspondiente al borde del cóndilo interno.*
 
-#### 6. Conformación interior
+### Base
 
-- La rótula pertenece a los huesos cortos.
-- Está formada por una masa central de tejido esponjoso.
-- Esta masa está cubierta por una lámina de tejido compacto.
-- La lámina compacta es más gruesa en la cara anterior que en la posterior.
-- En la cara posterior es algo más gruesa en la carilla externa que en la interna.
+La **base** tiene forma de pequeña superficie triangular de vértice superior, inclinada ligeramente de arriba abajo y de atrás adelante. En sus **dos tercios anteriores** (o mitad anterior según autores) se inserta el **[[Tendon-Del-Cuadriceps-Crural|tendón del cuádriceps crural]]**. Su parte posterior, cubierta de [[Cartilago-Hialino|cartílago hialino]], está en relación con la cavidad articular.
 
-#### Significación morfológica
+### Vértice
 
-- La rótula suele considerarse un hueso sesamoideo desarrollado en el espesor del tendón del cuádriceps.
-- Según esta interpretación, su aparición se debería al roce del tendón contra el extremo inferior del fémur.
-- De Vriesse objetó esta teoría desde la anatomía comparada.
-- Sus investigaciones indican que el desarrollo de la rótula varía ampliamente y no guarda relación necesaria con la fisiología de la locomoción.
-- Bernays y Kazzander señalaron que la rótula no nace en el tendón del cuádriceps.
-- Según ellos, nace por fuera del tendón, a partir de un esbozo esquelético preformado e independiente.
-- Por su génesis y estructura, la rótula tendría significado de hueso corto ordinario.
-- Así, formaría parte del esqueleto de la pierna junto con la tibia y el peroné.
-- Según esta teoría, el esqueleto primitivo de la pierna tendría tres radios:
-  - radio interno o tibial;
-  - radio externo o fibular;
-  - radio intermedio o **[[Intermedium cruris]]**.
-- Los radios tibial y fibular evolucionan hacia tibia y peroné.
-- El radio intermedio sigue una evolución regresiva.
-- Su porción media desaparece como formación esquelética.
-- Persistirían sus extremos:
-  - extremo distal, correspondiente al **[[Os trigonum]]** de Bardeleben, soldado en el hombre a la parte posterior del astrágalo;
-  - extremo proximal, correspondiente a la rótula.
-- En esta interpretación, la rótula representa la extremidad proximal del intermedium cruris.
-- Sería un hueso antiguo en regresión.
-- De ahí que, en ciertos grupos, las rótulas mayores correspondan a representantes más antiguos o a especies extinguidas.
-- También serían proporcionalmente mayores en el embrión que en el adulto.
-- Vallois criticó esta teoría y volvió a considerar la rótula como sesamoideo del tendón del cuádriceps.
-- En ciertos mamíferos, y a veces en el hombre en estado rudimentario, existe una **[[Rótula superior]]** por encima de la ordinaria.
-- Según Retterer y Vallois, esta rótula superior tendría el mismo valor morfológico que la inferior y sería también un sesamoideo del tendón del cuádriceps.
+El **vértice**, dirigido hacia abajo, puede estar más o menos encorvado hacia atrás en algunos sujetos. Presta inserción al **[[Ligamento-Rotuliano|ligamento rotuliano]]** (ver Artrología).
 
-#### Conexiones
+### Bordes laterales
 
-- La rótula se articula con un solo hueso: el **[[Fémur]]**.
+Los **bordes** (interno y externo) parten de la base dirigiéndose primero hacia fuera, luego verticalmente hacia abajo y finalmente hacia dentro, convergiendo al vértice; describen así una especie de **semicircunferencia**. En ellos se insertan:
 
-#### Inserciones musculares
+- Los manojos inferiores de los músculos **[[Musculo-Vasto-Interno|vasto interno]]** y **[[Musculo-Vasto-Externo|vasto externo]]**.
+- Los **[[Aletas-De-La-Rotula|ligamentos laterales o aletas de la rótula]]**.
 
-- La rótula presta inserción a un solo músculo: el **[[Cuádriceps crural]]**.
+---
 
-#### Desarrollo
+## Conformación interior (estructura)
 
-- La rótula se desarrolla como los huesos cortos.
-- Hasta los 2 años está representada por un núcleo cartilaginoso.
-- El punto óseo aparece:
-  - a veces al año;
-  - habitualmente hacia los 2 años;
-  - a veces a los 3 e incluso a los 5 años.
-- El punto óseo se extiende en todas direcciones.
-- Crece más rápido hacia la cara profunda que hacia la cara superficial.
-- La osificación rotuliana no se completa hasta los 15 a 20 años.
-- Cuando la rótula está completamente desarrollada, divide el tendón del cuádriceps crural en dos porciones:
-  - una superior, que corresponde al tendón propiamente dicho del músculo;
-  - una inferior, que corresponde al **[[Ligamento rotuliano]]**.
+La rótula pertenece a la clase de los **huesos cortos**: presenta una masa central de [[Tejido-Esponjoso|tejido esponjoso]] recubierta en todos sus lados por una lámina de [[Tejido-Compacto|tejido compacto]]. Asimismo, dicha lámina es más gruesa en la cara anterior que en la posterior y, dentro de esta última, algo más gruesa en la carilla externa que en la interna.
+
+---
+
+## Desarrollo y significación morfológica
+
+La rótula suele interpretarse como un **hueso sesamoideo** desarrollado en el espesor del tendón del cuádriceps, cuya aparición resultaría de los roces del tendón contra la extremidad inferior del fémur. No obstante, los trabajos de **Bernays** y **Kazzander** sobre el desarrollo de la rodilla muestran que la rótula no nace en el tendón del cuádriceps sino muy por fuera de él, a partir de un esbozo esquelético preformado e independiente.
+
+Por su parte, los estudios de anatomía comparada de Mlle. **De Vriese** proponen que la rótula no es un sesamoideo sino la **extremidad proximal del *[[Intermedium-Cruris|intermedium cruris]]*** — el tercer radio del esqueleto primitivo de la pierna. El esqueleto de la pierna se compondría primitivamente de tres radios:
+
+- **Radio interno** (tibial) → evoluciona en [[Tibia|tibia]].
+- **Radio externo** (fibular) → evoluciona en [[Perone|peroné]].
+- **[[Intermedium-Cruris|Radio intermedio]]** (*intermedium cruris*) → sufre evolución regresiva:
+    - Su porción media desaparece completamente.
+    - Su extremidad distal → ***[[Os-Trigonum|os trigonum]]*** de Bardeleben (se suelda a la parte posterior del [[Astragalo|astrágalo]] en el hombre).
+    - Su extremidad proximal → **rótula**.
+
+![FIG.432](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.432_section_Constitucion_primitiva_del_esqueleto_de_la_pierna_lado_derecho.png)
+> *Constitución primitiva del esqueleto de la pierna (lado derecho). El radio intermedio (rosa, nº 4) representa el intermedium cruris: su extremidad superior (5) da origen a la rótula y su extremidad inferior (6) al os trigonum de Bardeleben.*
+
+Cabe destacar que esta teoría explica tres hechos: que en una clase o un orden dado las mayores rótulas corresponden a representantes más antiguos; que están más desarrolladas en especies extintas que en las actuales; y que en una especie dada son proporcionalmente mayores en el embrión que en el adulto. Si bien la interpretación es sugestiva, **Enrique Vallois** la refuta y defiende la teoría sesamoidea clásica. Asimismo, en ciertos mamíferos — y ocasionalmente en el hombre a modo de esbozo — el tendón del cuádriceps presenta una **[[Rotula-Superior|rótula superior]]** suprarrotuliana, que Retteter y Vallois interpretan como un segundo sesamoideo del mismo tendón.
+
+---
+
+## Conexiones
+
+La rótula se articula con un solo hueso: el **[[Femur|fémur]]**.

@@ -1,97 +1,126 @@
 ---
-subtema: "Venas Superficiales del Miembro Inferior — Safena mayor y safena menor"
-seccion: "04_ANGIOLOGIA"
-fuente: "Testut & Latarjet — Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, angiologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
-# Venas Superficiales del Miembro Inferior — Safena mayor y safena menor
+# Venas Superficiales del Miembro Inferior — Safena Mayor y Safena Menor
 
-Las **[[Venas Superficiales]]** del miembro inferior forman debajo de la piel un plexo de anchas mallas. Los dos troncos principales, [[Vena Safena Interna]] y [[Vena Safena Externa]], recogen toda la sangre superficial de la pierna y el muslo.
-
----
-
-## Venas del pie
-
-### Cara plantar — Suela Venosa
-
-La cara plantar solo posee venas subcutáneas de pequeño calibre pero muy numerosas, dispuestas en red de mallas estrechas y poligonales en la parte media, que se ensanchan hacia la periferia. LEJARS, que inyectó estas venas por las arterias, designó esta red con el nombre de **[[Suela Venosa]]**.
-
-- **Hacia delante**: la red termina en arcos que guarnecen la raíz de los dedos y el borde libre de los espacios interdigitales; a estos arcos desembocan las venas plantares de los dedos, y de cada espacio parte una gruesa anastomosis transversal entre las redes superficiales del dorso y de la planta.
-- **En los dos bordes**: la suela venosa se resuelve en 8-12 troncos gruesos que desaguan:
-  - Por dentro → [[Vena Marginal Interna]], origen de la safena interna.
-  - Por fuera → [[Vena Marginal Externa]].
-  - En los puntos de cruce de los bordes, ramas profundas atraviesan los orificios aponeuróticos a lo largo del 1.er y 5.º metatarsianos para conectar con las venas del sistema profundo.
-- Las venas plantares superficiales están íntimamente adheridas a la cara profunda de la piel, encajadas en canales dérmicos dentro de un tejido de aspecto esponjoso-eréctil.
-
-### Cara dorsal — Arco Dorsal del Pie
-
-La cara dorsal tiene venas numerosas y de grueso calibre, que forman el **[[Arco Dorsal del Pie]]**: arco transversal de concavidad dirigida hacia la pierna, en cuya convexidad desaguan las venas dorsales de los dedos (anastomosadas entre sí) y las venas marginales que rodean los bordes del pie.
-
-De cada extremo del arco parte un tronco:
-- **[[Vena Dorsal Externa]]** → se continúa en la pierna como [[Vena Safena Externa]].
-- **[[Vena Dorsal Interna]]** → se continúa en la pierna como [[Vena Safena Interna]].
+Las **[[Venas-Superficiales-del-Miembro-Inferior]]** forman debajo de la piel un plexo de anchas mallas comparable en riqueza al plexo venoso subcutáneo del miembro torácico. Todos los drenajes superficiales de la pierna y del muslo convergen en dos grandes colectores: la [[Vena-Safena-Interna]] (**safena mayor**) y la [[Vena-Safena-Externa]] (**safena menor**). Ambas nacen del [[Arco-Dorsal-Del-Pie]] y ascienden por trayectos distintos hasta desembocar, la primera en la [[Vena-Femoral]] y la segunda en la [[Vena-Poplitea]].
 
 ---
 
-## Vena Safena Externa (Safena Menor)
+## 1. Venas del Pie
 
-La **[[Vena Safena Externa]]** nace de la vena dorsal externa (extremidad externa del arco dorsal del pie).
+### Cara Plantar — Suela Venosa
 
-- Pasa por detrás del maléolo externo.
-- Cruza el lado externo del tendón de Aquiles.
-- Asciende por el eje longitudinal de los gemelos hasta la parte media del hueco poplíteo.
-- Aquí se dobla hacia delante y se abre en la cara posterior de la [[Vena Poplítea]].
+Las venas superficiales de la cara plantar son de pequeño calibre pero extraordinariamente numerosas, organizadas en una red de mallas estrechas y poligonales en su zona central que se ensanchan hacia la periferia. La presión continua en posición vertical dificulta el retorno, lo que explica el predominio de vasos finos. LEJARS, empleando inyección arterial para su demostración, propuso el término ***[[Suela-Venosa]]*** para designar este conjunto, denominación tan apropiada como pintoresca.
 
-La vena es superficial a nivel del pie; perfora la aponeurosis por detrás del maléolo y desde ese punto asciende por debajo del plano aponeurótico.
+![FIG.381](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/04_ANGIOLOGIA/FIG.381_Red_venosa_de_la_planta_del_pie_segun_una_preparacion_de_Lejars.png)
+> *Red venosa de la planta del pie (preparación de Lejars). Muestra la suela venosa con sus mallas poligonales, los arcos digitales, las anastomosis intermetatarsianas perforantes y las venas marginales interna y externa como orígenes de las safenas.*
 
-Al abrirse en la poplítea emite por lo general un **[[Conducto Anastomótico]]** supraponeurótico que, dirigiéndose hacia arriba y adentro por la cara interna del muslo, desemboca en la safena interna, algo por debajo del cayado de ésta.
+#### Distribución topográfica
 
-En su trayecto recibe venas transversales y oblicuas de los tegumentos de la pierna posterior, acompañada por el [[Nervio Safeno Externo]] y una arteriola procedente de los gemelos.
+- **Borde anterior** — arcos que guardan la raíz de los dedos y el borde libre de los espacios interdigitales; reciben las **venas plantares digitales** y de cada espacio parte una gruesa **anastomosis transversal** que comunica los sistemas superficiales dorsal y plantar.
+- **Bordes laterales** — 8-12 troncos gruesos que desaguan en:
+    - **[[Vena-Marginal-Interna]]** → origen de la [[Vena-Safena-Interna]]
+    - **[[Vena-Marginal-Externa]]** → se continúa con la [[Vena-Safena-Externa]]
+    - En los puntos de cruce, **ramas perforantes** alcanzan las venas profundas por orificios aponeuróticos a lo largo del 1.° y 5.° metatarsianos (**vías anastomóticas**).
+- **Región del talón** — venas transversales sinuosas, frecuentemente tan gruesas como una pluma de ganso; en la punta del talón forman un arco constante alrededor del [[Tendon-De-Aquiles]] a mitad de su altura, continuándose con la red superficial de la pierna.
+- **Estructura dérmica** — todas estas venas están encajadas en canales dérmicos; la dermis profunda forma tabiques entrelazados que alojan dilataciones venosas con disposición similar al tejido eréctil; su preparación cadavérica es muy delicada.
 
-Posee numerosas válvulas (habitualmente 8–15).
+### Cara Dorsal — Arco Dorsal del Pie
+
+En la cara dorsal las venas son numerosas y de grueso calibre, organizadas en el **[[Arco-Dorsal-Del-Pie]]**: arco transversal de concavidad dirigida hacia la pierna. En su convexidad desaguan las venas dorsales de los dedos (profusamente anastomosadas entre sí) y las venas marginales que rodean los bordes del pie. De cada extremo del arco parten dos troncos que cambian de nombre al alcanzar la pierna:
+
+- **[[Vena-Dorsal-Interna]]** → se convierte en [[Vena-Safena-Interna]]
+- **[[Vena-Dorsal-Externa]]** → se convierte en [[Vena-Safena-Externa]]
 
 ---
 
-## Vena Safena Interna (Safena Mayor)
+## 2. Vena Safena Externa (Safena Menor)
 
-La **[[Vena Safena Interna]]** es continuación de la vena dorsal interna (extremidad interna del arco dorsal del pie).
+La **[[Vena-Safena-Externa]]** nace de la vena dorsal externa, extremo externo del arco dorsal del pie. Pasa por detrás del **[[Maleolo-Externo]]**, cruza el lado externo del [[Tendon-De-Aquiles]] y asciende longitudinalmente por el eje de los **[[Musculos-Gemelos]]**, recorriendo la cara posterior de la pierna hasta la parte media del **[[Hueco-Popliteo]]**. Allí forma un codo poco pronunciado hacia delante y desemboca en la cara posterior de la **[[Vena-Poplitea]]**.
 
-### Trayecto
+![FIG.382](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/04_ANGIOLOGIA/FIG.382_Venas_superficiales_de_la_pierna_cara_posterior.png)
+> *Venas superficiales de la pierna, cara posterior. Muestra la safena externa (B) ascendiendo entre los gemelos, su anastomosis con la safena interna (C) y la desembocadura en la vena poplítea (E).*
 
-- Asciende verticalmente por delante del maléolo interno.
-- Sigue la cara interna de la pierna.
-- Recorre el lado interno de la rodilla.
-- Asciende por la cara anterointerna del muslo hasta 3-4 cm por debajo del arco femoral.
-- Aquí se dobla hacia delante, perfora la aponeurosis describiendo el **[[Cayado de la Safena Interna]]** (arco de concavidad inferior) y desemboca en la parte anterosuperior de la [[Vena Femoral]].
+#### Relaciones aponeuróticas
 
-Hasta el cayado, la vena es superficial (tejido celular subcutáneo). Solo el cayado es profundo o subaponeurotico.
+- Superficial a nivel del pie; **perfora la aponeurosis** por detrás del maléolo externo.
+- Desde ese punto hasta su desembocadura discurre **subaponeurotica** (por debajo del plano aponeurótico).
+- La acompañan el **[[Nervio-Safeno-Externo]]** y una arteriola procedente de los gemelos.
 
-### Hiato de la Safena
+#### Conducto anastomótico
 
-El orificio aponeurótico (**[[Hiato de la Safena]]**) está guarnecido por arriba y por abajo por un pliegue semilunar de la fascia — el **[[Ligamento Falciforme]]** (ALLAN BURNS / HEY). El cayado de la safena queda moldeado sobre el cuerno inferior de este ligamento. El hiato es cubierto por la [[Fascia Cribriforme]].
+Al abrirse en la poplítea emite habitualmente un **[[Conducto-Anastomotico-Safenofemoral]]** de trayecto supraaponeurotico que, ascendiendo por la cara interna del muslo, desemboca en la [[Vena-Safena-Interna]] algo por debajo del cayado. Asimismo, recibe en su ascenso numerosas venas transversales u oblicuas de los tegumentos de la pierna posterior.
+
+#### Válvulas
+
+Posee **8 a 15 válvulas** desde su origen hasta su terminación.
+
+---
+
+## 3. Vena Safena Interna (Safena Mayor)
+
+La **[[Vena-Safena-Interna]]** es continuación de la vena dorsal interna y, a través de esta, del extremo interno del arco dorsal del pie. Su trayecto es verticalmente ascendente a lo largo de toda la extremidad: pasa por delante del **[[Maleolo-Interno]]**, sigue la cara interna de la pierna, bordea el lado interno de la rodilla y asciende por la cara anterointerna del muslo hasta situarse 3-4 cm por debajo del **[[Arco-Femoral]]**. Allí se desvía hacia delante, perfora la aponeurosis describiendo el **[[Cayado-De-La-Safena-Interna]]** (arco a gancho de concavidad inferior) y desemboca en la parte anterosuperior de la **[[Vena-Femoral]]**.
+
+![FIG.383](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/04_ANGIOLOGIA/FIG.383_Venas_superficiales_de_la_pierna_cara_anterior.png)
+> *Venas superficiales de la pierna, cara anterior. Destaca la safena interna (A) en la cara medial, el arco dorsal del pie (D) y la anastomosis con la safena externa (C).*
+
+![FIG.384](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/04_ANGIOLOGIA/FIG.384_Venas_superficiales_del_muslo_cara_anterior.png)
+> *Venas superficiales del muslo, cara anterior. La safena interna (C) asciende por la cara anteromedial hacia la vena femoral (D), en relación con la arteria femoral (E) y el nervio ilioabdominogenital (A).*
+
+### Relaciones aponeuróticas e hiato safeno
+
+Hasta el punto en que perfora la **[[Fascia-Cribriformis]]**, la safena interna es completamente superficial (subcutánea); solo su cayado es subaponeurotico. El **[[Hiato-De-La-Safena]]** está guarnecido arriba y abajo por el **[[Ligamento-Falciforme-De-Allan-Burns]]** (o *ligamento de Hey*), pliegue aponeurótico semilunar; el cayado queda moldeado sobre el cuerno inferior de este ligamento.
 
 ### Afluentes
 
-- Venas subcutáneas de la parte anterior e interna de la pierna.
-- Venas subcutáneas del muslo.
-- Conducto anastomótico procedente de la safena externa.
-- **[[Venas Pudendas Externas Superficiales]]** (del escroto o labios mayores).
-- **[[Venas Subcutáneas Abdominales]]** descendentes de la parte anterointerna de la pared abdominal.
-- Ramos oblicuos en pequeño número.
+#### En la pierna
+- **Venas subcutáneas** de la cara anterior e interna.
+
+#### En el muslo y unión safenofemoral
+- **Venas subcutáneas del muslo** (múltiples ramos).
+- **[[Conducto-Anastomotico-Safenofemoral]]** procedente de la [[Vena-Safena-Externa]].
+- **[[Venas-Pudendas-Externas-Superficiales]]** — del escroto o labios mayores.
+- **[[Vena-Epigastrica-Superficial]]** — de la pared anteroinferior del abdomen.
+- **[[Vena-Circunfleja-Iliaca-Superficial]]** — ramo lateral inguinal.
+
+### Desembocadura
+
+![FIG.305](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/04_ANGIOLOGIA/FIG.305_Desembocadura_de_la_safena_interna_en_la_vena_femoral.png)
+> *Desembocadura de la safena interna en la vena femoral. Detalle del cayado safenofemoral: vena femoral (5), safena interna (6) con la vena circunfleja ilíaca superficial (7), vena epigástrica superficial (8) y vena pudenda externa (9), y ramas de la arteria femoral (1-4).*
 
 ### Válvulas
 
-La safena interna es muy rica en válvulas; su número varía según autores. La válvula más importante y constante es la **válvula ostial** (femoral), situada en el cayado; una segunda válvula constante se halla a 2-4 cm de la ostial.
+La safena interna es muy rica en válvulas, aunque su número varía considerablemente: BRAKENEG y WABER cuentan 6-8 en el adulto (12-18 en el recién nacido, algunas destinadas a desaparecer por insuficientes); HOLZ (1919) encontró 11-20. La válvula más constante e importante clínicamente es la **[[Valvula-Ostial-Femoral]]**, situada a 2-4 cm del cayado, siempre presente.
 
 ---
 
-## Anastomosis de las venas superficiales con las profundas
+## 4. Anastomosis entre Venas Superficiales y Profundas
 
-Los dos sistemas (superficial y profundo) están unidos por ramas anastomóticas que los hacen solidarios anatómica y funcionalmente.
+Las redes superficial y profunda están unidas por numerosas **[[Venas-Perforantes]]** que las solidarizan anatómica y funcionalmente, de modo análogo a lo descrito en el miembro superior.
 
-- El arco dorsal del pie y sus ramas comunican con la red venosa subaponeurotica plantar.
-- La safena interna comunica:
-  - A nivel de la garganta del pie: con las venas tibiales anteriores y posteriores.
-  - A lo largo de la pierna: con las mismas venas tibiales y ramos perforantes.
-  - En el muslo: con la vena femoral por 2-3 anastomosis que perforan la aponeurosis por delante del músculo sartorio.
-- La safena externa comunica, en la proximidad de la garganta del pie, con las venas plantares externas y con las venas peroneas anterior y posterior.
+#### Puntos de comunicación
+
+- **Pie** — el arco dorsal y sus afluentes comunican con la red subaponeurotica plantar por varios ramos perforantes.
+- **Safena interna** se comunica con:
+    - [[Venas-Tibiales-Anteriores]] y [[Venas-Tibiales-Posteriores]] a nivel del tobillo.
+    - Venas tibiales y ramos perforantes a lo largo de la pierna.
+    - [[Vena-Femoral]] en el muslo por 2-3 anastomosis que perforan la aponeurosis por delante del músculo sartorio.
+- **Safena externa** se anastomosa, cerca del tobillo, con:
+    - Venas plantares externas.
+    - Venas peroneas anterior y posterior.
+
+---
+
+## 5. Variaciones
+
+No obstante el patrón típico descrito, se han observado variaciones de relevancia clínica:
+
+- La **[[Vena-Poplitea]]** puede ser doble en parte o en toda su longitud; los dos troncos flanquean la arteria y se reúnen por anastomosis transversales; en un caso la duplicidad se extendía hasta el tercio superior del muslo.
+- La poplítea puede resolver su trayecto por la región posterior del muslo, perforar aisladamente el aductor mayor y reunirse con la femoral en la ingle.
+- Raramente la poplítea asciende hasta la pelvis siguiendo la arteria isquiática; en esos casos la vena femoral existe pero es reducida y tiene su origen en la safena.
+- Se han descrito comunicaciones atípicas entre la safena interna y la ilíaca externa a través de venas subcutáneas suprapúbicas (caso HUTCHINSON): una vena subcutánea del volumen del pulgar subía a lo ancho del pubis y terminaba en el triángulo de Scarpa contralateral.

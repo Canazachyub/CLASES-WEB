@@ -1,360 +1,170 @@
 ---
-subtema: "Articulación tibiotarsiana - Medios de unión y movimientos"
-seccion: "02_ARTROLOGIA"
-fuente: "Testut & Latarjet - Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, artrologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
-# Articulación tibiotarsiana - Medios de unión y movimientos
+# Articulación Tibiotarsiana — Medios de unión y movimientos
 
-<!-- meta: tipo=texto | pag_impresa=707-718 | titulillo=ARTICULACIÓN DE LA GARGANTA DEL PIE | figura=si -->
+## Superficies articulares: mortaja y polea
 
-## Articulación tibiotarsiana
+La [[Mortaja-Tibioperonea]] está formada por las dos carillas maleolares y la cara inferior de la tibia. La **carilla del maléolo interno** tiene forma triangular de base anterior; la **carilla del maléolo externo** es más alta, convexa de arriba abajo y triangular de vértice inferior. Ambas carillas se continúan con la pared superior de la mortaja formando un ángulo diedro que mide en promedio **95° en la carilla interna** y **120° en la externa**.
 
-- La **[[Articulación Tibiotarsiana]]**, o **[[Articulación de la Garganta del Pie]]**, une el [[Pie]] con la [[Pierna]].
-- Pertenece al grupo de las articulaciones trocleares.
-- Participan tres huesos:
-  - [[Tibia]].
-  - [[Peroné]].
-  - [[Astrágalo]].
-- La tibia y el peroné forman la **[[Mortaja Tibioperonea]]**.
-- El astrágalo aporta la **[[Polea Astragalina]]**, que actúa como espiga articular.
+Cabe destacar que los dos maléolos no están en el mismo plano: el eje bimaleolar es oblicuo de fuera a dentro y de atrás a delante, lo que dirige la punta del pie hacia fuera, pues el eje anteroposterior del pie es perpendicular al eje bimaleolar.
 
-## Superficies articulares
+La parte superior de la mortaja describe aproximadamente la **cuarta o quinta parte** de una circunferencia, mientras que la [[Polea-Astragalina]] describe la **tercera parte**, por lo que siempre queda una porción de la polea sin contacto con la tibia. Además, la curva de la mortaja no es un arco de círculo regular sino la reunión de varios arcos de radios diferentes, lo que explica que las superficies concuerden exactamente solo en extensión completa. El cartílago hialino que tapiza la mortaja mide en promedio **2 mm en la tibia** y **1–1,5 mm en el peroné**.
 
-### Superficie del pie
+![FIG.699](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.699_Supersicies_articulares_de_la_articulacion_tibiotarsiana_lado_derecho_con_su_col.png)
+> *Superficies articulares de la articulación tibiotarsiana con el collar capsular: muestra la relación entre la mortaja tibioperonea y la polea astragalina, evidenciando la diferencia de arcos entre ambas superficies.*
 
-- La cara superior del astrágalo forma una polea.
-- La polea astragalina es convexa en sentido anteroposterior y cóncava transversalmente.
-- Presenta:
-  - **[[Garganta de la Polea Astragalina]]**, dirigida de delante atrás y algo de fuera adentro.
-  - Dos vertientes, una medial más estrecha y una lateral más ancha.
-  - Borde medial semicircular, redondeado y bajo.
-  - Borde lateral semicircular, más alto y más marcado.
-- El borde lateral se ensancha posteriormente y forma una pequeña carilla triangular.
-- La polea es más larga que ancha.
-- Su amplitud disminuye de delante atrás:
-  - Anteriormente: 28 a 32 mm.
-  - Posteriormente: 23 a 26 mm.
-- El arco de la garganta troclear representa aproximadamente un tercio de una circunferencia de 20 a 25 mm de radio.
-
-### Carillas laterales del astrágalo
-
-- La polea se continúa lateralmente con dos carillas sagitales.
-- La carilla lateral es cóncava de arriba abajo y triangular, de base superior.
-- La carilla medial es menos alta, alargada de delante atrás y con forma de coma.
-- En estado fresco, la polea y las carillas laterales están cubiertas por cartílago hialino.
-- En la polea, el cartílago es más grueso en la garganta y en la vertiente medial, donde alcanza 2 mm.
-- En la vertiente lateral mide cerca de 1,5 mm.
-
-### Superficie de la pierna
-
-- La tibia y el peroné forman una mortaja.
-- La pared superior de la mortaja corresponde a la tibia.
-- Las paredes laterales corresponden a los maléolos.
-- La superficie superior tibial es cuadrilátera.
-- Es algo más ancha por delante que por detrás.
-- Es cóncava de delante atrás y convexa transversalmente.
-- Presenta:
-  - Una cresta anteroposterior obtusa, adaptada a la garganta astragalina.
-  - Dos superficies laterales ligeramente cóncavas, adaptadas a las vertientes de la polea.
-
-### Carillas maleolares
-
-- El **[[Maléolo Interno]]** tiene una carilla casi plana, prolongada de delante atrás y triangular de base anterior.
-- El **[[Maléolo Externo]]** tiene una carilla más alta, convexa de arriba abajo y triangular de vértice inferior.
-- Las carillas maleolares se continúan superiormente con la pared superior de la mortaja.
-- Forman con ella ángulos diedros aproximados:
-  - 95 grados en el lado medial.
-  - 120 grados en el lado lateral.
-- Los maléolos no están en el mismo plano.
-- El eje bimaleolar es oblicuo de fuera adentro y de atrás adelante.
-- Por esta oblicuidad, la pinza tibioperonea orienta la punta del pie hacia fuera.
-
-### Concordancia articular
-
-- La mortaja tibioperonea es menos extensa en sentido sagital que la polea astragalina.
-- Por ello, una parte de la polea no está siempre en contacto con la tibia.
-- En posición de pie existe un pequeño intervalo angular anterior y posterior, ocupado por sinovial.
-- En flexión del pie, las curvas tibial y astragalina se superponen en la parte anterior.
-- En extensión, las superficies concuerdan casi en toda su longitud.
-- La curva articular no es un arco regular único, sino una sucesión de arcos de radios diferentes.
-- En estado fresco, la mortaja tibioperonea está cubierta por cartílago hialino.
-- El cartílago mide aproximadamente 2 mm en la tibia y 1 a 1,5 mm en el peroné.
+---
 
 ## Medios de unión
 
-- La mortaja tibioperonea y la espiga astragalina se mantienen en contacto por:
-  - **[[Cápsula Articular Tibiotarsiana]]**.
-  - **[[Ligamento Lateral Externo del Tobillo]]**.
-  - **[[Ligamento Lateral Interno del Tobillo]]** o [[Ligamento Deltoideo]].
+### Ligamento capsular (cápsula)
 
-## Cápsula articular
+La **[[Capsula-Articular-Tibiotarsiana]]** tiene forma de manguito que se inserta en el contorno de las superficies articulares de tibia, peroné y astrágalo. En la cara anterior la inserción se aleja del cartílago: **6 mm en el borde anterior de la tibia** y **8–10 mm en el cuello del astrágalo**.
 
-- La cápsula fibrosa tiene forma de manguito.
-- Su circunferencia superior se fija en tibia y peroné.
-- Su circunferencia inferior se fija en el astrágalo.
-- Las inserciones se hacen en el contorno de las superficies articulares.
-- En la parte anterior, la línea capsular se aleja del cartílago:
-  - En el borde anterior de la tibia se separa algunos milímetros.
-  - En el cuello del astrágalo se separa 8 a 10 mm.
-- La cápsula es densa en los lados, a nivel de los maléolos.
-- Es laxa en las partes anterior y posterior.
+- **Grosor diferencial**: muy tupida en las zonas maleolares; muy laxa en las partes anterior y posterior.
+- **Refuerzos posteriores**: fascículos desde el borde posterior de la mortaja a la cara posterior del astrágalo, por detrás de la carilla articular.
+- **Refuerzos anteriores**: fascículos desde el borde anterior de la mortaja al cuello del astrágalo; con frecuencia existe un fascículo oblicuo, más ancho por arriba, desde el maléolo interno a la parte externa del cuello del astrágalo.
+- Estos fascículos son muy variables en número, dirección y desarrollo; habitualmente son tan débiles que los términos *ligamento anterior* y *ligamento posterior* no están justificados.
 
-### Refuerzos capsulares
+### Ligamento lateral externo
 
-- Posteriormente, la cápsula recibe fascículos desde el borde posterior de la mortaja tibioperonea hacia la cara posterior del astrágalo.
-- Anteriormente, recibe fascículos desde el borde anterior de la mortaja hacia el cuello del astrágalo.
-- Puede existir un fascículo anterior oblicuo, a veces fuerte, que nace en la parte anterior del maléolo interno y va a la parte lateral del cuello astragalino.
-- Estos fascículos anteriores y posteriores son variables.
-- En muchos casos se reducen a tractos conjuntivos delgados.
-- Por eso los nombres de ligamento anterior y ligamento posterior tienen valor limitado.
-- La estabilidad principal depende de los ligamentos laterales.
+El **[[Ligamento-Lateral-Externo]]** ocupa la cara externa y consta de **tres fascículos independientes**:
 
-## Ligamento lateral externo
+![FIG.701](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.701_Articulacion_tibiotarsiana_del_lado_derecho_parte_externa_cavidad_articular_inye.png)
+> *Vista externa de la articulación tibiotarsiana derecha (inyectada con sebo): muestra los tres fascículos del ligamento lateral externo — peroneostragalino anterior, peroneocalcáneo y peroneostragalino posterior — en su disposición independiente.*
 
-- El **[[Ligamento Lateral Externo del Tobillo]]** está situado en la parte lateral de la articulación.
-- Está formado por tres fascículos independientes:
-  - **[[Ligamento Peroneoastragalino Anterior]]**.
-  - **[[Ligamento Peroneocalcáneo]]**.
-  - **[[Ligamento Peroneoastragalino Posterior]]**.
+#### Fascículo anterior — Ligamento peroneostragalino anterior
+- **Forma**: aplanado, cuadrilátero, relativamente delgado.
+- **Origen**: borde anterior del maléolo externo.
+- **Inserción**: cara externa del astrágalo, porción anterior a la carilla articular.
 
-### Ligamento peroneoastragalino anterior
+#### Fascículo posterior — Ligamento peroneostragalino posterior
+- **Forma**: acintado, mucho más fuerte que el anterior; situado muy profundamente bajo los tendones peroneos.
+- **Origen**: fosilla rugosa de la parte interna y posterior del maléolo externo.
+- **Trayecto**: casi horizontal, de fuera a dentro.
+- **Inserción**: cara posterior del astrágalo, inmediatamente por debajo de la polea; sus fibras más largas alcanzan el labio externo del canal del flexor propio del dedo gordo.
+- **Variante**: con frecuencia nace de su borde superior un **fascículo tibial ascendente** que termina en la cara posterior de la tibia a pocos mm del maléolo interno, cruzando en diagonal la cara posterior de la sinovial.
 
-- Es aplanado, cuadrilátero y relativamente delgado.
-- Se inserta en el borde anterior del maléolo externo.
-- Termina en la cara lateral del astrágalo, por delante de la carilla articular.
+#### Fascículo medio — Ligamento peroneocalcáneo
+- **Forma**: acintado, **3–4 cm de largo × 4–5 mm de ancho**.
+- **Origen**: parte anterior del vértice del maléolo externo (pequeña escotadura descrita en osteología).
+- **Trayecto**: oblicuamente hacia abajo y atrás.
+- **Inserción**: cara externa del calcáneo, **15–20 mm por encima y detrás del tubérculo externo**.
+- **Relaciones**: cara profunda con el ligamento astragalocalcáneo externo (misma dirección, mayor extensión anterior); superficialmente lo cruzan casi en ángulo recto los tendones de los peroneos laterales, la vena y el nervio safenos externos.
 
-### Ligamento peroneoastragalino posterior
+### Ligamento lateral interno (Ligamento deltoideo)
 
-- Es acintado y más fuerte que el anterior.
-- Ocupa la cara posterior de la articulación.
-- Está situado profundamente, por debajo de los tendones peroneos.
-- Nace en la fosilla rugosa de la parte medial y posterior del maléolo externo.
-- Se dirige medialmente casi horizontal.
-- Termina en la cara posterior del astrágalo, por debajo de la polea.
-- Sus fascículos más largos alcanzan el labio lateral del canal del [[Flexor Largo del Dedo Gordo]].
-- Puede emitir un fascículo ascendente hacia la cara posterior de la tibia, cerca del maléolo interno.
-- Este fascículo cruza oblicuamente la parte posterior de la sinovial.
+El **[[Ligamento-Lateral-Interno]]** (deltoideo) ocupa la cara interna y se compone de **dos capas**:
 
-### Ligamento peroneocalcáneo
+![FIG.702](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.702_Articulacion_tibiotarsiana_del_lado_derecho_parte_interna_cavidad_articular_inye.png)
+> *Vista interna de la articulación tibiotarsiana derecha: permite identificar la capa superficial (deltoideo en abanico) y los elementos tendinosos mediales que cruzan la articulación.*
 
-- El **[[Ligamento Peroneocalcáneo]]** se sitúa entre los fascículos peroneoastragalinos.
-- Mide aproximadamente 3 a 4 cm de largo y 4 a 5 mm de ancho.
-- Nace en la parte anterior del vértice del maléolo externo.
-- Se dirige hacia abajo y atrás.
-- Termina en la cara lateral del [[Calcáneo]], 15 a 20 mm por encima y detrás del tubérculo lateral.
-- Por su cara profunda se relaciona con el [[Ligamento Astragalocalcáneo Externo]].
-- Superficialmente lo cruzan los tendones de los [[Peroneos Laterales]], la [[Vena Safena Externa]] y el [[Nervio Safeno Externo]].
+#### Capa superficial — Ligamento deltoideo
+- **Forma**: triangular (△), base inferior de **5–6 cm** irradiada en abanico.
+- **Inserción superior**: borde inferior del maléolo interno, especialmente la fosilla rugosa media.
+- **Fibras posteriores**: oblicuas abajo y atrás → tubérculo posterior de la cara interna del astrágalo (medial al canal del flexor propio del dedo gordo).
+- **Fibras medias anteriores**: oblicuas abajo y adelante → cuello del astrágalo + cara superior del escafoides.
+- **Fibras medias verticales**: apófisis menor del calcáneo; las del intervalo calcáneo-escafoideo se fusionan con el ligamento calcaneoescafoideo inferior.
+- Forma un todo continuo; su división en tres fascículos admitida por algunos autores no está plenamente justificada.
 
-## Ligamento lateral interno
+#### Capa profunda
+- **Forma**: fascículo muy corto, voluminoso y resistente; oval en corte horizontal (**12 mm de largo × 6 mm de ancho**), con diámetro mayor anteroposterior.
+- **Origen**: vértice del maléolo interno, inmediatamente por dentro de la inserción de la capa superficial.
+- **Trayecto**: oblicuamente hacia abajo y adentro.
+- **Inserción**: cara interna del astrágalo, por debajo de la carilla articular.
+- Un intervalo conjuntivo la separa de la capa superficial; en ocasiones la sinovial se insinúa en él y puede formar hernia hacia la parte posterior de la articulación.
 
-- El **[[Ligamento Lateral Interno del Tobillo]]** ocupa la parte medial de la articulación.
-- Está formado por dos capas:
-  - Capa superficial.
-  - Capa profunda.
+![FIG.706](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.706_Corte_frontal_de_la_articulacion_tibiotarsiana_derecha_cadaver_congelado_segment.png)
+> *Corte frontal de la articulación tibiotarsiana derecha: evidencia ambas capas del ligamento lateral interno, la franja sinovial peroneotibial y las relaciones con los tendones flexores mediales y peroneos laterales.*
 
-### Capa superficial
-
-- La capa superficial es el **[[Ligamento Deltoideo]]**.
-- Tiene forma triangular.
-- Se inserta superiormente en el borde inferior del maléolo interno, sobre todo en su fosilla rugosa media.
-- Desde allí, sus fibras descienden hacia el tarso en abanico.
-- Su base distal mide 5 a 6 cm.
-- Las fibras posteriores se dirigen hacia abajo y atrás.
-- Terminan en el tubérculo posterior de la cara medial del astrágalo, junto al canal del flexor largo del dedo gordo.
-- Las fibras anteromedias se dirigen hacia abajo y delante.
-- Se fijan en la parte medial del cuello del astrágalo y en la cara superior del [[Escafoides]].
-- Las fibras verticales descienden hacia la apófisis menor del calcáneo.
-- Las fibras situadas entre calcáneo y escafoides se fusionan con el [[Ligamento Calcaneoescafoideo Inferior]].
-- El deltoideo es un todo continuo.
-- Su división en fascículos anterior, medio y posterior no es tan neta como en el ligamento lateral externo.
-
-### Capa profunda
-
-- La capa profunda está cubierta por la superficial, salvo posteriormente.
-- Es un fascículo corto, grueso y resistente, extendido del maléolo interno al astrágalo.
-- Se inserta superiormente en el vértice del maléolo interno.
-- Se dirige hacia abajo y adentro.
-- Termina en la cara medial del astrágalo, por debajo de la carilla articular.
-- En corte horizontal tiene forma oval.
-- Su diámetro mayor es anteroposterior.
-- Mide aproximadamente 12 mm de longitud y 6 mm de anchura.
-- Un intervalo de tejido conjuntivo la separa de la capa superficial.
-- A veces una prolongación sinovial ocupa este intervalo.
+---
 
 ## Sinovial
 
-- La **[[Sinovial Tibiotarsiana]]** tapiza la cara profunda de la cápsula.
-- Se refleja desde los contornos cartilaginosos de la mortaja y del astrágalo.
+La **[[Sinovial-Tibiotarsiana]]** tapiza la cápsula y se refleja sobre el hueso en el límite exacto del cartílago. Por dentro queda sujeta especialmente por la capa profunda del ligamento lateral interno, a la que envuelve en vaina semicilíndrica. Por fuera tapiza los fascículos peroneostragalinos anterior y posterior, pero habitualmente **no contacta con el peroneocalcáneo** (que queda extraarticular); con frecuencia existe una pequeña prolongación en el ángulo entre el peroneocalcáneo y el peroneostragalino posterior.
 
-### Por dentro
+Por delante la sinovial es muy laxa y forma el **fondo de saco anterior** (rodete transversal irregular por las bridas fibrosas tibioastragalinas). Por detrás forma el **fondo de saco posterior**, habitualmente menos desarrollado que el anterior y también abollado por fibras capsulares; cerca del maléolo externo emite prolongaciones de **5–8 mm** que pasan por encima, por debajo o a través del fascículo peroneostragalino posterior, y pueden comunicar con las vainas serosas de los tendones peroneos.
 
-- Está sujeta por el ligamento lateral interno.
-- La capa profunda del deltoideo forma una vaina semicilíndrica que sobresale en la cavidad articular.
+Asimismo, la sinovial envía una **prolongación ascendente** entre tibia y peroné hacia la [[Articulacion-Peroneotibial-Inferior]]; el labio peroneo de esa hendidura presenta una **franja sinovial** que penetra en la interlínea peroneotibial en la flexión y sale en la extensión, contactando con la pequeña superficie triangular de la cara posterolateral de la polea astragalina durante la extensión.
 
-### Por fuera
+![FIG.704](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.704_La_articulacion_de_la_garganta_del_pie_vista_por_su_cara_anterior_lado_derecho_p.png)
+> *Vista anterior intraarticular de la articulación tibiotarsiana: muestra la cápsula inyectada, el fondo de saco anterior de la sinovial y el ligamento peroneostragalino anterior con las superficies articulares de tibia y astrágalo.*
 
-- Está sujeta por los fascículos del ligamento lateral externo.
-- Tapiza la cara articular del ligamento peroneoastragalino anterior y posterior.
-- Habitualmente no contacta con el ligamento peroneocalcáneo, que queda extraarticular.
-- Puede emitir una prolongación en el ángulo entre el ligamento peroneocalcáneo y el peroneoastragalino posterior.
+![FIG.705](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.705_La_articulacion_de_la_garganta_del_pie_vista_por_delante_lado_derecho_plano_intr.png)
+> *Vista anterior con ligamentos laterales seccionados: permite apreciar separadamente las superficies articulares de astrágalo, tibia y maléolo externo, el ligamento tibioperoneal posterior profundo y el rodete sinovial posterior.*
 
-### Por delante
-
-- Es laxa y distensible.
-- Forma un **[[Fondo de Saco Anterior de la Sinovial Tibiotarsiana]]**.
-- Este fondo de saco aparece como un rodete transversal.
-- Su superficie es irregular por las bridas conjuntivas que descienden de la tibia al astrágalo.
-
-### Por detrás
-
-- También es laxa.
-- Forma un **[[Fondo de Saco Posterior de la Sinovial Tibiotarsiana]]**.
-- Este fondo de saco es menos desarrollado que el anterior.
-- Cerca del maléolo externo emite pequeñas prolongaciones de 5 a 8 mm.
-- Estas prolongaciones pasan por encima o por debajo del ligamento peroneoastragalino posterior, o atraviesan sus fascículos.
-- A veces comunican con las vainas serosas de los tendones posteriores, especialmente con las de los peroneos.
-
-### Prolongación peroneotibial
-
-- La sinovial tibiotarsiana envía una prolongación ascendente hacia la articulación peroneotibial inferior.
-- La hendidura de paso tiene en su labio peroneo una franja sinovial desarrollada.
-- Esta franja penetra en la interlínea peroneotibial durante la flexión del pie.
-- Sale de ella durante la extensión.
-- En extensión se apoya sobre la carilla triangular posterior y lateral de la polea astragalina.
+---
 
 ## Relaciones
 
-### Cara anterior
+### Cara anterior (de dentro a fuera)
 
-- De medial a lateral se encuentran:
-  - [[Tibial Anterior]].
-  - [[Extensor Propio del Dedo Gordo]].
-  - [[Extensor Común de los Dedos del Pie]].
-  - [[Peroneo Anterior]].
-- Estos tendones pasan bajo el retináculo anterior.
-- Entre el extensor propio del dedo gordo y el extensor común pasan:
-  - [[Nervio Tibial Anterior]].
-  - [[Arteria Tibial Anterior]] con sus venas satélites.
-- Superficialmente se encuentran el ligamento anular anterior del tarso, tejido subcutáneo y piel.
-- Bajo la piel corren la [[Vena Safena Interna]] y divisiones del [[Nervio Musculocutáneo]].
+- **[[Tibial-Anterior]]**: oblicuado hacia dentro → primera cuña y primer metatarsiano.
+- **[[Extensor-Propio-Del-Dedo-Gordo]]**: hacia el primer dedo.
+- **[[Extensor-Comun-De-Los-Dedos]]**: cuatro últimos dedos.
+- **[[Peroneo-Anterior]]**: oblicuado hacia fuera → extremidad posterior del quinto metatarsiano.
+- Entre el extensor propio y el extensor común: **nervio tibial anterior** y **arteria tibial anterior** con sus dos venas.
+- Plano superficial: **ligamento anular anterior del tarso** → tejido subcutáneo → piel (con vena safena interna y ramas del nervio musculocutáneo).
 
-### Cara posterior
+### Cara posterior (de dentro a fuera)
 
-- Directamente contra la articulación, de medial a lateral, pasan:
-  - [[Tibial Posterior]].
-  - [[Flexor Largo Común de los Dedos]].
-  - [[Flexor Largo del Dedo Gordo]].
-  - [[Peroneos Laterales]].
-- Con los flexores discurren el [[Nervio Tibial Posterior]], la [[Arteria Tibial Posterior]] y sus venas.
-- Más posteriormente se encuentran:
-  - Aponeurosis profunda.
-  - [[Tendón de Aquiles]].
-  - Tendón del [[Plantar Delgado]].
-  - Vena y nervio safenos externos.
-  - Aponeurosis superficial.
-  - Tejido subcutáneo y piel.
+- **[[Tibial-Posterior]]**, **[[Flexor-Largo-Comun-De-Los-Dedos]]**, **[[Flexor-Propio-Del-Dedo-Gordo]]**, **[[Peroneos-Laterales]]** (adosados entre sí).
+- Los dos primeros se dirigen adelante y afuera sobre la cara externa del calcáneo; los tres últimos se inclinan hacia dentro, alcanzan el **canal calcáneo interno** y se dirigen a la región plantar.
+- Con los flexores corren el **nervio tibial posterior**, la **arteria tibial posterior** y sus venas satélites.
+- Plano posterior: aponeurosis profunda → **[[Tendon-De-Aquiles]]** (con el plantar delgado en su borde interno) → vena y nervio safenos externos → aponeurosis superficial → piel.
 
-## Arterias
+![FIG.700](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.700_Articulacion_tibiotarsiana_del_lado_derecho_vista_por_detras_cavidad_articular_i.png)
+> *Vista posterior de la articulación tibiotarsiana derecha: muestra el ligamento peroneostragalino posterior, el ligamento peroneocalcáneo, la porción posterior del ligamento deltoideo y los tendones retroarticulares con sus relaciones vasculonerviosas.*
 
-- Todas las arterias que rodean la garganta del pie dan ramas a la articulación.
-- Por delante:
-  - La [[Arteria Tibial Anterior]] da dos o tres arteriolas capsulares.
-  - La [[Arteria Maleolar Interna]] envía ramas a los fascículos anteriores del deltoideo.
-  - La [[Arteria Maleolar Externa]] y la [[Arteria Peronea Anterior]] dan ramas a la parte anterior y lateral.
-- Por detrás:
-  - La [[Arteria Tibial Posterior]] da una o dos ramas hacia la parte posterior e inferior del maléolo interno.
-  - La [[Arteria Peronea Posterior]] envía un ramo cerca del ligamento peroneoastragalino posterior.
+---
 
-## Nervios
+## Vascularización e inervación
 
-- Los nervios anteriores proceden del [[Nervio Safeno Interno]] y de la rama lateral del [[Nervio Tibial Anterior]].
-- Los nervios posteriores proceden del [[Nervio Tibial Posterior]].
+En cuanto a su vascularización, todas las arterias que rodean la garganta del pie contribuyen a la articulación:
+
+#### Por delante
+- **[[Arteria-Tibial-Anterior]]**: 2–3 arteriolas a la cápsula anterior.
+- **[[Arteria-Maleolar-Interna]]**: ramos a los fascículos anteriores del ligamento deltoideo.
+- **[[Arteria-Maleolar-Externa]]** y **[[Arteria-Peroneo-Anterior]]**: ramos a la parte anterior y externa.
+
+#### Por detrás
+- **[[Arteria-Tibial-Posterior]]**: 1–2 ramas por la parte posterior e inferior del maléolo interno.
+- **[[Arteria-Peroneo-Posterior]]**: un ramo cerca del ligamento peroneostragalino posterior.
+
+**Nervios**: los del plano anterior proceden del **nervio safeno interno** y de la rama externa del **nervio tibial anterior**; los del plano posterior, del **nervio tibial posterior**.
+
+---
 
 ## Movimientos
 
-- La articulación tibiotarsiana realiza sobre todo:
-  - [[Flexión del Pie]].
-  - [[Extensión del Pie]].
-- Además participa de manera limitada en:
-  - [[Aducción del Pie]].
-  - [[Abducción del Pie]].
-  - [[Circunducción del Pie]].
-  - [[Rotación del Pie]].
+La articulación tibiotarsiana es una [[Trocleartrosis]] que ejecuta principalmente flexión y extensión, y secundariamente aducción, abducción, circunducción y rotación.
 
 ### Flexión y extensión
 
-- La flexión aproxima la cara dorsal del pie a la cara anterior de la pierna.
-- La extensión aleja la cara dorsal del pie de la pierna.
-- El ángulo anterior entre pie y pierna, de unos 90 grados en estación vertical, disminuye en la flexión y aumenta en la extensión.
-- Ambos movimientos se realizan alrededor de un eje transversal que pasa por el centro de curvatura de la polea astragalina.
-- Este eje pasa por los maléolos o ligeramente por debajo de ellos, unos 6 a 8 mm por encima de la cara inferior del astrágalo.
-- No es exactamente transversal: es ligeramente oblicuo de dentro afuera y de delante atrás.
-- Por ello, el plano de movimiento del pie no es perfectamente paralelo al plano medio.
+La **flexión** aproxima la cara dorsal del pie a la cara anterior de la pierna (ángulo < 90°); la **extensión** la aleja (ángulo > 90°). Ambos movimientos se desarrollan alrededor de un **eje transversal** que pasa por el centro de curvatura de la polea astragalina, es decir, a nivel de los maléolos o **6–8 mm por encima de la cara inferior del astrágalo**. No obstante, dicho eje es ligeramente oblicuo de dentro a fuera y de delante atrás, de modo que el plano de movimiento del pie no es estrictamente paralelo al plano medio.
 
-### Mecánica de flexión y extensión
+En la flexión la polea rueda de delante atrás: los fascículos anteriores de los ligamentos laterales se distienden y limitan el movimiento, que también puede ser detenido por el choque del cuello del astrágalo con el borde anterior de la tibia. En la extensión la polea rueda de atrás adelante: los fascículos posteriores limitan el movimiento, y las superficies concuerdan exactamente en toda su longitud. El arco total es de **70–80°**.
 
-- En la flexión, la polea astragalina se mueve de delante atrás dentro de la mortaja.
-- Se tensan los fascículos anteriores de los ligamentos laterales.
-- Si estos fascículos permiten más amplitud, el movimiento queda limitado por el choque del cuello del astrágalo contra el borde anterior de la tibia.
-- En la extensión, la polea se mueve de atrás adelante.
-- El movimiento se limita por la tensión ligamentosa o por el contacto del astrágalo con el borde posterior de la tibia.
-- El arco total entre flexión máxima y extensión extrema mide 70 a 80 grados.
+![FIG.708](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.708_Articulacion_tibiotarsiana_vista_en_un_corte_sagital._A_en_posicion_plana_del_pi.png)
+> *Corte sagital de la articulación tibiotarsiana en posición plana (A), extensión (B) y flexión (C): ilustra el desplazamiento de la polea astragalina sobre la mortaja, el comportamiento de los fondos de saco sinoviales y la congruencia de superficies según la posición.*
 
 ### Aducción y abducción
 
-- La aducción dirige la punta del pie hacia dentro, acercando el dedo gordo a la línea media.
-- La abducción dirige la punta del pie hacia fuera.
-- El eje es vertical y pasa por la carilla lateral del astrágalo.
-- El talón se mueve en sentido inverso a la punta del pie.
-- El arco total de la punta del pie entre abducción y aducción es de 35 a 45 grados.
-- Los movimientos de lateralidad se combinan con rotación:
-  - Aducción con rotación medial.
-  - Abducción con rotación lateral.
+La **aducción** conduce la punta del pie hacia dentro (hacia la línea media); la **abducción** la conduce hacia fuera. El pie rueda alrededor de un **eje vertical** que pasa por la carilla lateral externa del astrágalo; el talón se mueve en sentido inverso a la punta. El arco de aducción–abducción es de **35–45°**. Si bien estos movimientos pueden describirse por separado, la observación clínica demuestra que no son aislados: la aducción se combina siempre con rotación hacia dentro y la abducción con rotación hacia fuera.
 
 ### Circunducción
 
-- La circunducción resulta de la sucesión de flexión, aducción, extensión y abducción.
-- El centro funcional corresponde al astrágalo.
-- La porción anterior y la porción posterior del pie describen conos opuestos.
-- La punta del pie y la extremidad posterior del calcáneo describen círculos simultáneos en sentidos inversos.
+Resulta de la ejecución sucesiva de flexión → aducción → extensión → abducción. Las porciones pretibial y retrotibial del pie describen cada una un cono cuyo vértice coincide con el astrágalo; sus bases son los círculos que describe simultáneamente la punta del pie y la extremidad posterior del calcáneo (en sentidos inversos).
 
 ### Rotación
 
-- La rotación medial eleva el borde medial del pie y dirige la planta hacia el plano medio.
-- La rotación lateral eleva el borde lateral del pie y dirige la planta hacia fuera.
-- Estos movimientos se efectúan alrededor de un eje anteroposterior.
-- En sentido estricto, la rotación, aducción y abducción son limitadas en la tibiotarsiana.
-- Se realizan sobre todo en las articulaciones del tarso:
-  - Aducción y abducción, principalmente en la articulación astragalocalcánea.
-  - Rotación, en la articulación astragalocalcánea y en la mediotarsiana.
+- **Rotación hacia dentro**: el borde interno del pie se eleva y la cara plantar se orienta hacia el plano medio.
+- **Rotación hacia fuera**: el borde externo se eleva y la cara plantar se orienta hacia fuera.
+- Eje: **anteroposterior**.
 
-## Músculos motores
-
-### Flexores
-
-- [[Tibial Anterior]].
-- [[Extensor Común de los Dedos del Pie]].
-- [[Extensor Propio del Dedo Gordo]].
-
-### Extensores
-
-- [[Gemelos]].
-- [[Sóleo]].
-- [[Plantar Delgado]].
-- [[Tibial Posterior]].
-- [[Flexor Largo Común de los Dedos]].
-- [[Flexor Largo del Dedo Gordo]].
-- [[Peroneos Laterales]].
-
-### Aductores y rotadores mediales
-
-- [[Tibial Anterior]].
-- [[Tibial Posterior]].
-- [[Extensor Propio del Dedo Gordo]].
-
-### Abductores y rotadores laterales
-
-- [[Peroneo Lateral Largo]].
-- [[Peroneo Lateral Corto]].
-- [[Extensor Común de los Dedos del Pie]].
+> Observación: la descripción precedente supone la pierna fija y el pie móvil. Estos movimientos pueden invertirse: la mortaja tibioperonea se mueve sobre el astrágalo fijo, con el mismo mecanismo pero con papeles invertidos.

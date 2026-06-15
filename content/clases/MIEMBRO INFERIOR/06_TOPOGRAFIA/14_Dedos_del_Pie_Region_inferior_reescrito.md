@@ -1,64 +1,64 @@
 ---
-subtema: "Dedos del Pie — Región Plantar (Inferior) y Vasos y Nervios"
-seccion: "06_TOPOGRAFIA"
-fuente: "Testut & Latarjet — Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, topografia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
-# Dedos del Pie — Región Plantar (Inferior) y Vasos y Nervios
+# Dedos del Pie — Región Inferior: Plano Esquelético y Vasculonervios
 
-## B) Región Plantar (Inferior)
+## Plano esquelético
 
-### Límites
-
-- Anterior: extremidad libre de los dedos.
-- Laterales y posterior: bordes de las falanges + pliegue digitoplantar. La región inferior es algo más corta que la superior por la oblicuidad de los espacios interdigitales.
-
-### Forma
-
-Convexa transversalmente; cóncava ánteroposterioramente. Termina por delante en una extremidad ensanchada (la única que apoya en el suelo). En los 3-4 últimos dedos esta extremidad puede contactar con el rodete digitoplantar, formando un surco profundo.
-
-### Planos constitutivos
-
-**Piel**: gruesa y poco deslizable; más gruesa en la última falange (apoyo en el suelo). Sin glándulas sebáceas ni pelos. Asiento de [[Ojo de Perdiz]] (papiloma doloroso en los pliegues de flexión).
-
-**Tejido celular subcutáneo**: tractos fibrosos (de la vaina de los flexores a la dermis) con lobulillos adiposos entre ellos; contiene vasos y nervios.
-
-**Lámina fibrosa** = **[[Vaina Fibrosa de los Flexores]]**: resistente; inserciones en los bordes de las falanges; mantiene los tendones flexores contra el esqueleto; termina en la 3.ª falange.
-
-**Tendones flexores**:
-- Cada dedo externo recibe dos tendones: el del **flexor largo común** (perforante) y el del **flexor corto plantar** (perforado). El flexor largo perfora el corto para insertarse en la 3.ª falange; el corto termina en la 2.ª falange.
-- Dedo gordo: tendón del **flexor largo propio** entre los dos sesamoideos → 2.ª falange.
-
-**Plano esquelético**: cara inferior cóncava de las falanges y cara plantar de sus articulaciones.
+El plano esquelético de la región está representado por la **cara inferior** (cóncava) de las [[Falanges-Pie|falanges]] y por la cara plantar de sus [[Articulaciones-Interfalangicas-Pie|articulaciones interfalángicas]].
 
 ---
 
-## Vasos y Nervios de los Dedos
+## Vasos y Nervios de los Dedos del Pie
 
-(Comunes a la región dorsal y plantar.)
+La disposición de arterias, venas, linfáticos y nervios en los dedos del pie es exactamente análoga a la de los dedos de la mano.
 
 ### Arterias
 
-Dos **[[Arterias Colaterales]]** plantares (una interna y otra externa) por dedo; procedentes de las interóseas plantares. Forman una red en el pulpejo. A veces se añaden colaterales dorsales (de las interóseas dorsales), casi siempre de pequeño calibre.
+Cada dedo recibe dos **[[Arterias-Colaterales-Plantares|arterias colaterales plantares]]** — una medial y otra lateral — provenientes de las [[Arterias-Interoseas-Plantares|arterias interóseas plantares]]. Discurren de posterior a anterior bordeando cada lado del dedo y terminan en el **pulpejo** formando una rica red anastomótica. Además, pueden añadirse **[[Arterias-Colaterales-Dorsales-Dedo|colaterales dorsales]]** procedentes de las [[Arterias-Interoseas-Dorsales|interóseas dorsales]], aunque estas son inconstantes y de pequeño calibre cuando existen.
 
 ### Venas
 
-Drenan en dos **[[Venas Colaterales]]** por dedo (interna y externa) → red dorsal del pie.
+Las venas de cada dedo drenan en dos **[[Venas-Colaterales-Dedo|venas colaterales]]** — una medial y otra lateral — que terminan en la [[Red-Venosa-Dorsal-Pie|red venosa dorsal del pie]].
 
 ### Linfáticos
 
-Red superficial abundante en toda la extensión del dedo; mallas más finas en la cara plantar. Cuatro troncos colaterales por dedo (dos a cada lado) → cara dorsal del pie → ganglios superficiales de la ingle.
+Los linfáticos forman en toda la extensión del dedo una rica **red superficial**: sus mallas son más finas y apretadas en la cara plantar que en la cara dorsal.
+
+#### Trayecto y distribución
+
+- **Troncos colaterales** — los tronquitos parten de la red y convergen hacia los bordes medial y lateral del dedo, reuniéndose en cuatro troncos colaterales (dos por lado).
+- **Dirección** — discurren de anterior a posterior, paralelos a las arterias colaterales y por encima de ellas.
+- **Destino** — alcanzan la raíz del dedo, pasan al dorso del pie y terminan en los **[[Ganglios-Inguinales-Superficiales|ganglios inguinales superficiales]]**.
+
+#### Relevancia clínica
+
+Desde el punto de vista clínico, la **[[Linfangitis|linfangitis]]** de los dedos se observa con frecuencia secundaria a excoriaciones o heridas infectadas. Puede complicarse con flemones, adenitis y, especialmente en diabéticos y albuminúricos, con accidentes generales graves.
 
 ### Nervios
 
-Cuatro nervios colaterales por dedo (dos plantares + dos dorsales):
+Cada dedo recibe **cuatro ramos nerviosos colaterales** que discurren dos a dos a lo largo de sus bordes.
 
-**Colaterales plantares** (10 en total):
-- 7 primeros (dedos gordo al 4.º): del [[Nervio Plantar Interno]] (homólogo del mediano).
-- 3 últimos: del [[Nervio Plantar Externo]] (homólogo del cubital).
+#### Colaterales plantares (cara inferior)
 
-**Colaterales dorsales** (10 en total):
-- 7 primeros (a veces 9): del [[Nervio Musculocutáneo]] (rama del CPE).
-- 3 últimos (a veces el último solo): del [[Nervio Safeno Externo]] (rama del CPI).
+- **[[Nervios-Colaterales-Plantares|Colaterales plantares]]** medial y lateral: inervan principalmente la cara plantar y envían un **filete subungueal** a la cara dorsal.
 
-Cada colateral plantar envía a la cara dorsal un filete subungüeal.
+| Colaterales plantares | Nervio de origen | Homólogo en la mano |
+|---|---|---|
+| 7 primeros (dedo gordo → 4.º dedo) | [[Nervio-Plantar-Medial\|Nervio plantar medial]] | Nervio mediano |
+| 3 últimos (4.º → 5.º dedo) | [[Nervio-Plantar-Lateral\|Nervio plantar lateral]] | Nervio cubital |
+
+#### Colaterales dorsales (cara superior)
+
+- **[[Nervios-Colaterales-Dorsales|Colaterales dorsales]]** medial y lateral: destinados a la cara dorsal.
+
+| Colaterales dorsales | Nervio de origen | Rama de |
+|---|---|---|
+| 7 primeros (a veces los 9 primeros) | [[Nervio-Musculocutaneo\|Nervio musculocutáneo]] | [[Nervio-Ciatico-Popliteo-Externo\|Ciático poplíteo externo]] |
+| 3 últimos (a veces solo el último) | [[Nervio-Safeno-Externo\|Nervio safeno externo]] | [[Nervio-Ciatico-Popliteo-Interno\|Ciático poplíteo interno]] |
+
+> Cabe destacar que el modo de distribución de los colaterales de los dedos del pie es prácticamente idéntico al de los dedos de la mano; solo difiere la procedencia de los troncos nerviosos.

@@ -1,235 +1,124 @@
 ---
-subtema: "Articulaciones Metatarsofalángicas e Interfalángicas del Pie"
-seccion: "02_ARTROLOGIA"
-fuente: "Testut & Latarjet — Tratado de Anatomía Humana"
+tags: [anatomia, miembro-inferior, artrologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
 # Articulaciones Metatarsofalángicas e Interfalángicas del Pie
 
-<!-- meta: tipo=texto | seccion=ARTROLOGIA | figura=no -->
+---
 
-## F. Articulaciones metatarsofalángicas
+## Contexto: unión intermetatarsiana distal
 
-Las **[[Articulaciones Metatarsofalángicas]]** unen las cabezas de los metatarsianos con las primeras falanges de los dedos del pie.
+Las extremidades digitales de los metatarsianos carecen de superficies articulares propias, por lo que técnicamente no se articulan entre sí. No obstante, están unidas en su cara plantar por el **[[Ligamento-Transverso-del-Metatarso]]**, una cinta fibrosa de dirección transversal extendida del primer al quinto metatarsiano, que pasa por debajo de las articulaciones metatarsofalángicas y contrae conexiones íntimas con sus elementos fibrosos. Asimismo, cada articulación intermetatarsiana posee una pequeña **sinovial** propia que constituye un simple divertículo de la sinovial tarsometatarsiana y se prolonga hasta el ligamento interóseo correspondiente.
 
-Corresponden al género de las **condilartrosis**.
+![FIG.720](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.720_Corte_transversal_de_las_articulaciones_del_pie_para_poner_de_manifiesto_los_lig.png)
+> *Corte transversal esquemático del pie que pone de manifiesto los ligamentos interóseos y las sinoviales de las articulaciones intermetatarsianas y tarsometatarsianas; permite ver el divertículo sinovial compartido entre articulaciones vecinas.*
 
-Son análogas a las articulaciones metacarpofalángicas de la mano.
+---
 
-## 1. Superficies articulares
+## F. Articulaciones Metatarsofalángicas
 
-Las superficies articulares son:
+Las **[[Articulaciones-Metatarsofalangicas]]** unen las cabezas de los cinco metatarsianos con las bases de las primeras falanges. Pertenecen al género de las **condilartro­sis** y son enteramente análogas a las metacarpofalángicas de la mano.
 
-- por parte del metatarsiano, una cabeza aplanada transversalmente;
-- por parte de la falange, una cavidad glenoidea ampliada por un fibrocartílago.
+### 1. Superficies articulares y fibrocartílago glenoideo
 
-### Cabeza metatarsiana
+- **Metatarsiano** → cabeza aplanada transversalmente; carilla articular lisa y uniforme, más extensa en la región plantar que en la dorsal.
+- **Falange** → cavidad glenoidea ensanchada hacia abajo y atrás por el **[[Fibrocartilago-Glenoideo]]**.
 
-La cabeza del metatarsiano presenta una carilla articular lisa y uniforme.
+### 2. Medios de unión
 
-Esta carilla es más extensa en la región plantar que en la región dorsal.
+#### Cápsula articular
+- **Cara dorsal** → reforzada por el tendón extensor correspondiente; resto de disposición análoga a la mano.
 
-### Cavidad glenoidea falángica
+#### Ligamentos laterales
+- **Inserción posterior** → tubérculos laterales del metatarsiano.
+- **Trayecto** → dirección inferior y anterior con ensanchamiento progresivo.
+- **Terminación** (dos contingentes de fibras):
+    - *Fibras falangianas (superiores)* → tubérculos laterales de la falange.
+    - *Fibras glenoideas (inferiores)* → bordes laterales del fibrocartílago glenoideo.
 
-La primera falange presenta una cavidad glenoidea.
+#### Ligamento transverso del metatarso
+- Larga cinta transversal del 1.º al 5.º metatarsiano, por debajo de las cinco articulaciones metatarsofalángicas.
+- En los intervalos es libre; a nivel de cada articulación se fusiona con el borde posterior del cartílago glenoideo y con ambos ligamentos laterales.
 
-Esta cavidad se ensancha hacia abajo y atrás mediante el **[[Fibrocartílago Glenoideo]]**.
+### 3. Particularidad del primer dedo (dedo gordo)
 
-## 2. Medios de unión
+La articulación metatarsofalángica del dedo gordo difiere de las cuatro restantes en que su fibrocartílago glenoideo alberga dos **[[Huesos-Sesamoideos]]** —uno interno y uno externo—, mucho más desarrollados que los del pulgar. La cabeza del primer metatarsiano está labrada con dos surcos de dirección anteroposterior; cada surco forma una pequeña bóveda en la cual se desliza el sesamoideo correspondiente durante la flexión y la extensión. El canal externo es generalmente algo más ancho que el interno; este último puede ser poco visible o estar ausente por completo.
 
-Cada articulación metatarsofalángica presenta:
+![FIG.721](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.721_Cabeza_del_metatarsiano_del_dedo_gordo_derecho_y_aparato_falangosesamoideo_la_ar.png)
+> *Cabeza del metatarsiano del dedo gordo derecho con el aparato falangosesamoideo expuesto por la cara dorsal (articulación abierta, según Gillete); se distinguen los dos huesos sesamoideos y los surcos anteroposteriors que los guían durante los movimientos de flexoextensión.*
 
-- una cápsula;
-- dos ligamentos laterales;
-- el [[Ligamento Transverso del Metatarso]].
+### 4. Sinovial
 
-### Cápsula
+Cada articulación metatarsofalángica dispone de su propia sinovial, muy laxa —especialmente en su vertiente dorsal (lado de la extensión).
 
-La **cápsula metatarsofalángica** presenta una disposición semejante a la de la mano.
+### 5. Relaciones
 
-En la cara dorsal está reforzada por el tendón extensor correspondiente.
+- **Cara dorsal** → tendones extensores de los dedos.
+- **Cara plantar** → tendones flexores; en las cuatro articulaciones externas, también los fascículos de origen del **[[Musculo-Abductor-Transverso-del-Dedo-Gordo]]**.
+- **Caras laterales** → músculos interóseos y lumbricales; vasos y nervios colaterales de los dedos.
 
-### Ligamentos laterales
+### 6. Vascularización e inervación
 
-Los **ligamentos laterales** se distinguen en interno y externo.
+En cuanto a su vascularización, las **arterias** tienen distinto origen según la articulación:
+- *Primera articulación*: arteria dorsal del dedo gordo, colateral interna del dedo gordo y primera interósea plantar.
+- *Cuatro restantes*: arterias interóseas dorsales y plantares.
 
-Ambos se insertan por detrás en los tubérculos laterales de los metatarsianos.
+Por su parte, los **nervios** proceden:
+- *Primera articulación*: nervio tibial anterior y plantar interno.
+- *Cuatro restantes*: colaterales de los dedos y ramos del nervio plantar externo hacia los músculos interóseos.
 
-Desde allí se dirigen hacia abajo y adelante, se ensanchan y terminan:
+### 7. Movimientos
 
-- por sus fibras superiores o falangianas, en los tubérculos laterales de la falange;
-- por sus fibras inferiores o glenoideas, en los bordes laterales del fibrocartílago glenoideo.
+Las primeras falanges del pie ejecutan los mismos movimientos que las de la mano: **flexión**, **extensión**, **inclinación lateral** (interna y externa), **circunducción** y **rotación**. Cabe destacar que, a diferencia de la mano, en el pie los movimientos de extensión son más amplios que los de flexión; al pasar de la extrema extensión a la máxima flexión los dedos describen un arco de 90°.
 
-### Ligamento transverso del metatarso
+![FIG.722](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/02_ARTROLOGIA/FIG.722_Corte_sagital_del_pie_quc_pasa_por_el_segundo_dedo_lado_derecho_segmento_interno.png)
+> *Corte sagital del pie por el segundo dedo (cadáver congelado, segmento interno): muestra las tres falanges, los tendones flexor y extensor, y la sinovial plantar de la articulación metatarsofalángica, ilustrando la amplitud del receso dorsal en el lado de la extensión.*
 
-El **ligamento transverso del metatarso** forma una cinta larga que se extiende transversalmente del primer al quinto metatarsiano.
+---
 
-Pasa por debajo de las cinco articulaciones metatarsofalángicas.
+## G. Articulaciones Interfalángicas de los Dedos del Pie
 
-En los intervalos queda libre.
+### 1. Disposición general
 
-A nivel de cada articulación se fusiona:
+Las **[[Articulaciones-Interfalangicas-del-Pie]]**, también llamadas *articulaciones falángicas*, pertenecen al género de las **trocleartrosis**. Todas presentan un tipo anatómico y funcional uniforme, con analogía perfecta respecto a las interfalángicas de la mano. En cada dedo la primera falange se articula con la segunda y ésta con la tercera; el **dedo gordo**, que solo posee dos falanges, tiene únicamente una articulación interfalángica.
 
-- con el borde posterior del fibrocartílago glenoideo;
-- con los dos ligamentos laterales.
+### 2. Vasos y nervios
 
-## 3. Articulación metatarsofalángica del dedo gordo
+Las **arterias** y los **nervios** de estas articulaciones proceden, como en la mano, de las **ramas colaterales de los dedos del pie**.
 
-La **[[Articulación Metatarsofalángica del Dedo Gordo]]** difiere de las otras cuatro porque su fibrocartílago glenoideo contiene dos huesos sesamoideos:
+---
 
-- uno interno;
-- uno externo.
+## Músculos motores de las falanges
 
-Estos sesamoideos son más desarrollados que los de la articulación metacarpofalángica del pulgar.
+### A. Primera falange
 
-En la cabeza del primer metatarsiano determinan dos surcos anteroposteriores.
+#### Flexores
+- **[[Musculos-Interoseos]]**, **[[Musculos-Lumbricales]]**, **[[Flexor-Largo-Comun-de-los-Dedos]]**, **[[Flexor-Largo-Propio-del-Dedo-Gordo]]**, **[[Flexor-Corto-Plantar]]**.
+- **[[Aductor-del-Dedo-Gordo]]**, **[[Flexor-Corto-del-Dedo-Gordo]]**, **[[Abductor-del-Dedo-Pequeno]]**, **[[Flexor-Corto-del-Dedo-Pequeno]]**.
 
-Cada surco forma una pequeña bóveda donde se desliza el sesamoideo correspondiente durante la flexión y la extensión del dedo.
+#### Extensores
+- **[[Extensor-Comun-de-los-Dedos]]**, **[[Extensor-Propio-del-Dedo-Gordo]]**, **[[Musculo-Pedio]]**.
 
-El canal externo suele ser más ancho que el interno.
+#### Abductores / Aductores (respecto al eje del pie)
+- *Aductores*: interóseos plantares.
+- *Abductores*: interóseos dorsales; además, el **[[Abductor-del-Dedo-Gordo]]** y el **[[Abductor-del-Dedo-Pequeno]]** separan de la línea media la primera falange de sus respectivos dedos.
 
-El canal interno puede ser poco visible o faltar.
+### B. Segunda falange
 
-## 4. Sinovial
+#### Flexores
+- *Cuatro últimos dedos*: **[[Flexor-Corto-Plantar]]** (flexor perforado).
+- *Dedo gordo*: flexor largo propio del dedo gordo.
 
-Cada articulación metatarsofalángica tiene una sinovial propia.
+#### Extensores
+- Interóseos, lumbricales, extensor largo común de los dedos, extensor propio del dedo gordo, músculo pedio.
 
-La sinovial es laxa, sobre todo en la cara dorsal, es decir, del lado de la extensión.
+### C. Tercera falange
 
-## 5. Relaciones
+#### Flexores
+- **[[Flexor-Largo-Comun-de-los-Dedos-del-Pie]]** (flexor perforante).
 
-Las articulaciones metatarsofalángicas se relacionan:
-
-- por arriba, con los tendones extensores de los dedos;
-- por abajo, con los tendones flexores;
-- en las cuatro articulaciones externas, con fascículos de origen del músculo abductor transverso del dedo gordo;
-- lateralmente, con los músculos interóseos, los lumbricales y los vasos y nervios colaterales de los dedos.
-
-## 6. Arterias
-
-Las arterias proceden:
-
-- para la primera articulación, de la dorsal del dedo gordo, de la colateral interna del dedo gordo y de la primera interósea plantar;
-- para las otras cuatro, de las arterias interóseas dorsales y plantares.
-
-## 7. Nervios
-
-Los nervios proceden:
-
-- para la primera articulación, del [[Nervio Tibial Anterior]] y del [[Nervio Plantar Interno]];
-- para las otras cuatro, de los nervios colaterales de los dedos o de ramos del [[Nervio Plantar Externo]] destinados a los interóseos.
-
-## 8. Movimientos
-
-Las primeras falanges de los dedos del pie ejecutan:
-
-- [[Flexión]];
-- [[Extensión]];
-- [[Inclinación Lateral]];
-- [[Circunducción]];
-- [[Rotación]].
-
-En el pie, la extensión es más amplia que la flexión.
-
-Desde la extensión extrema hasta la flexión máxima, los dedos describen un arco aproximado de 90 grados.
-
-# G. Articulaciones interfalángicas de los dedos del pie
-
-En cada dedo del pie, la primera falange se articula con la segunda, y la segunda con la tercera.
-
-El dedo gordo tiene solo dos falanges, por lo que presenta una sola articulación interfalángica.
-
-## 1. Disposición general
-
-Las **[[Articulaciones Interfalángicas del Pie]]**, llamadas también falángicas, pertenecen al género de las **trocleartrosis**.
-
-Todas presentan el mismo tipo anatómico y funcional.
-
-Son análogas a las articulaciones interfalángicas de los dedos de la mano.
-
-## 2. Vasos y nervios
-
-Las arterias y los nervios de las articulaciones interfalángicas proceden de las ramas colaterales de los dedos del pie.
-
-# Músculos motores de las falanges
-
-Los músculos motores de las falanges de los dedos del pie se ordenan según la falange sobre la que actúan.
-
-## A. Para las primeras falanges
-
-### Flexores
-
-Actúan como flexores de las primeras falanges:
-
-- [[Interóseos Plantares]];
-- [[Interóseos Dorsales]];
-- [[Lumbricales del Pie]];
-- [[Flexor Largo Común de los Dedos]];
-- [[Flexor Largo del Dedo Gordo]];
-- [[Flexor Corto Plantar]];
-- [[Aductor del Dedo Gordo]];
-- [[Flexor Corto del Dedo Gordo]];
-- [[Abductor del Dedo Pequeño]];
-- [[Flexor Corto del Dedo Pequeño]].
-
-### Extensores
-
-Actúan como extensores:
-
-- [[Extensor Común de los Dedos del Pie]];
-- [[Extensor Propio del Dedo Gordo]];
-- [[Músculo Pedio]].
-
-### Aductores respecto al eje del pie
-
-Actúan como aductores:
-
-- [[Interóseos Plantares]].
-
-### Abductores respecto al eje del pie
-
-Actúan como abductores:
-
-- [[Interóseos Dorsales]];
-- [[Abductor del Dedo Gordo]];
-- [[Abductor del Dedo Pequeño]].
-
-Los abductores del dedo gordo y del dedo pequeño separan de la línea media la primera falange de estos dedos.
-
-## B. Para las segundas falanges
-
-### Flexores
-
-Actúan como flexores:
-
-- [[Flexor Corto Plantar]], para los cuatro últimos dedos;
-- [[Flexor Largo del Dedo Gordo]], para el dedo gordo.
-
-### Extensores
-
-Actúan como extensores:
-
-- [[Interóseos Plantares]];
-- [[Interóseos Dorsales]];
-- [[Lumbricales del Pie]];
-- [[Extensor Largo Común de los Dedos]];
-- [[Extensor Propio del Dedo Gordo]];
-- [[Músculo Pedio]].
-
-## C. Para las terceras falanges
-
-### Flexores
-
-Actúa como flexor:
-
-- [[Flexor Largo Común de los Dedos del Pie]] o flexor perforante.
-
-### Extensores
-
-Actúan como extensores:
-
-- [[Interóseos Plantares]];
-- [[Interóseos Dorsales]];
-- [[Lumbricales del Pie]];
-- [[Extensor Largo Común de los Dedos]];
-- [[Músculo Pedio]].
+#### Extensores
+- Interóseos, lumbricales, extensor largo común de los dedos, pedio.

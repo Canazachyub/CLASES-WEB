@@ -1,953 +1,378 @@
 ---
-subtema: "Musculos Plantares - Internos, externos y medios"
-seccion: "03_MIOLOGIA"
-fuente: "Testut & Latarjet - Tratado de Anatomia Humana"
+tags: [anatomia, miembro-inferior, miologia]
+tipo: clase
+fecha_creacion: 2026-06-14
+curso: ANATOMIA
 ---
 
-# Musculos Plantares - Internos, externos y medios
+# Músculos Plantares — Regiones Interna, Externa y Media
 
-<!-- meta: tipo=texto | seccion=MIOLOGIA | figura=no -->
+## 2. Región Plantar Interna
 
-# Regiones plantares del pie
+La [[Region-Plantar-Interna]] es el equivalente plantar de la eminencia tenar de la mano. Consta de tres músculos: el *[[Aductor-Dedo-Gordo|aductor del dedo gordo]]*, el *[[Flexor-Corto-Dedo-Gordo|flexor corto del dedo gordo]]* y el *[[Abductor-Dedo-Gordo|abductor del dedo gordo]]*. Este último, verdadero músculo bíceps, está formado por dos fascículos — el *abductor oblicuo* y el *abductor transverso* — que la mayoría de autores describen como músculos independientes; sin embargo, ambos representan el homólogo del aductor del pulgar y no son sino dos fascículos de origen de un único músculo.
 
-La planta del pie se divide en tres regiones musculares:
+### 1.º Aductor del dedo gordo
 
-- [[Region Plantar Interna]];
-- [[Region Plantar Externa]];
-- [[Region Plantar Media]].
+El más superficial y largo del grupo interno, se extiende del **calcáneo** a la primera falange del dedo gordo.
 
-La region plantar interna corresponde al borde interno del pie y contiene los musculos destinados al dedo gordo.
+#### Inserciones
 
-La region plantar externa corresponde al borde externo del pie y contiene los musculos destinados al dedo pequeno.
+- **Por detrás** (4 orígenes):
+    - Tuberosidad posterior e interna del [[Calcaneo|calcáneo]]
+    - Cara inferior y anterior del [[Ligamento-Anular-Interno-Tarso|ligamento anular interno del tarso]]
+    - Cara profunda de la [[Aponeurosis-Plantar|aponeurosis plantar]]
+    - Tabique fibroso que lo separa del [[Flexor-Corto-Comun-Dedos|flexor corto común de los dedos]]
+- **Por delante:** tendón terminal que rodea el **sesamoideo interno** → parte interna del extremo posterior de la primera falange del dedo gordo + expansión al tendón extensor
 
-La region plantar media ocupa la parte central de la planta.
+#### Relaciones
 
-# 1. Region plantar interna
+- **Cara superficial:** aponeurosis plantar y piel en toda su extensión
+- **Cara profunda:** cubre los tendones y vasos/nervios del canal calcáneo interno; más adelante, cubre el flexor corto del dedo gordo
+- **Borde interno:** aponeurosis y piel
+- **Borde externo:** flexor corto de los dedos y tendón del [[Flexor-Largo-Dedo-Gordo|flexor largo del dedo gordo]]
 
-La **[[Region Plantar Interna]]** representa en el pie la eminencia tenar de la mano.
+#### Inervación y acción
 
-Contiene tres musculos principales:
+Está inervado por un ramo del nervio **[[Plantar-Interno|plantar interno]]** (rama del tibial posterior). Su acción es doblar el dedo gordo sobre el metatarso aproximándolo ligeramente a la línea media (aducción) y alejándolo del segundo dedo.
 
-- [[Aductor del Dedo Gordo]];
-- [[Flexor Corto del Dedo Gordo]];
-- [[Abductor del Dedo Gordo]].
+**Variedades.** Envía a veces una expansión a la primera falange del segundo dedo. SÉBANO describió un fascículo supernumerario de 4 cm que se perdía en la piel del calcáneo.
 
-El abductor del dedo gordo esta formado por dos porciones:
+---
 
-- [[Abductor Oblicuo del Dedo Gordo]];
-- [[Abductor Transverso del Dedo Gordo]].
+### 2.º Flexor corto del dedo gordo
 
-Estas dos porciones deben entenderse como fasciculos de un mismo musculo, no como musculos independientes.
+Situado por debajo del aductor aunque más corto, se extiende de la segunda fila del tarso al dedo gordo.
 
-## 1.1 Aductor del dedo gordo
+#### Inserciones
 
-El **[[Aductor del Dedo Gordo]]** es el mas superficial y el mas largo del grupo plantar interno.
+- **Por detrás** (2 lengüetas tendinosas):
+    - Cara inferior del [[Escafoides|escafoides]] y del tercer [[Cuneiforme|cuneiforme]]
+    - Tendón terminal del [[Tibial-Posterior|tibial posterior]] (tubérculo del escafoides)
+- **Cuerpo carnoso** → se divide en dos fascículos en la parte media del primer metatarsiano:
+    - **Fascículo interno:** se une al aductor → rodea el sesamoideo interno → parte interna de la 1.ª falange del dedo gordo
+    - **Fascículo externo:** se une al abductor → sesamoideo externo → parte externa de la 1.ª falange del dedo gordo
 
-Se extiende desde el calcaneo hasta la primera falange del dedo gordo.
+#### Relaciones
 
-### Inserciones
+- **Cara superficial:** cubierta por el aductor del dedo gordo y el tendón del flexor largo del mismo dedo (que corre entre sus dos porciones como por un canal)
+- **Cara profunda:** primer metatarsiano y tendón del [[Peroneo-Lateral-Largo|peroneo lateral largo]]
+- **Borde interno:** con el aductor; **borde externo:** con la porción oblicua del abductor
 
-Se inserta por atras:
+#### Inervación y acción
 
-- en la tuberosidad posterointerna del calcaneo;
-- en la parte inferior y anterior del ligamento anular interno del tarso;
-- en la cara profunda de la aponeurosis plantar;
-- en el tabique fibroso que lo separa del flexor corto comun de los dedos.
+La inervación recuerda exactamente la del flexor corto del pulgar: el **fascículo interno** es inervado por el *plantar interno*; el **fascículo externo** puede recibirla del *plantar interno* o del **[[Plantar-Externo|plantar externo]]**, según el caso. Su acción es doblar directamente el dedo gordo sobre el primer metatarsiano.
 
-Desde estos origenes, sus fibras se dirigen hacia delante.
+**Variedades.** Con frecuencia se inserta también en el calcáneo. Su tendón externo puede dar una expansión a la primera falange del segundo dedo. En casos raros, fibras profundas insertas en el metatarsiano constituyen un rudimentario *oponente del dedo gordo*.
 
-Terminan alrededor de un tendon resistente que asciende dentro del cuerpo muscular.
+---
 
-Este tendon se libera de las fibras carnosas a nivel de la cabeza del primer metatarsiano.
+### 3.º Abductor del dedo gordo
 
-Luego rodea el sesamoideo interno y se fija en la parte interna de la base de la primera falange del dedo gordo.
+Situado por fuera del flexor corto y directamente aplicado sobre la región interósea, es el homólogo del aductor del pulgar. A diferencia de éste, la **desaparición de sus fascículos medios** lo deja reducido a dos fascículos: uno *posterior* (de trayecto oblicuo) y uno *anterior* (de dirección transversal).
 
-Envia una expansion hacia el tendon extensor del dedo gordo.
+#### Inserciones
 
-### Relaciones
+- **Fascículo oblicuo** (*abductor oblicuo* de algunos autores):
+    - Cara inferior del [[Cuboides|cuboides]]
+    - Extremo posterior de los metatarsianos 3.º y 4.º
+    - Vaina fibrosa del peroneo lateral largo
+    - Terminación: sesamoideo externo → parte externa de la base de la 1.ª falange del dedo gordo
+- **Fascículo transverso** (*abductor transverso* de algunos autores):
+    - 3-4 lengüetas en partes fibrosas de las articulaciones [[Metatarsofalangica|metatarsofalángicas]] de los tres o cuatro últimos dedos
+    - Terminación: unas fibras se unen al tendón del extensor largo del dedo gordo (cara dorsal); otras terminan en la vaina del flexor largo del dedo gordo (plano plantar)
 
-El aductor del dedo gordo presenta dos caras y dos bordes.
+Las homologías entre mano y pie pueden resumirse así:
 
-La cara superficial se relaciona con la aponeurosis plantar y la piel.
+| MANO (aductor del pulgar) | PIE (abductor del dedo gordo) |
+|---|---|
+| Fascículo carpiano (constante) | Fascículo oblicuo (constante) |
+| Fascículo metacarpiano (constante) | Fascículo transverso (constante) |
+| Fascículo aponeurótico (inconstante) | Fascículo transverso (inconstante) |
 
-La cara profunda cubre primero los tendones, vasos y nervios que salen del canal calcaneo interno.
+Según LEBOUCQ, el abductor transverso del pie corresponde únicamente a la parte inferior (aponeurótica) del fascículo metacarpiano del aductor del pulgar; las fibras metacarpianas propiamente dichas han desaparecido en el pie, aunque se desarrollan a veces como pequeño fascículo del 2.º metatarsiano a la articulación metatarsofalángica del dedo gordo (3 veces en 60 sujetos).
 
-Mas adelante cubre el flexor corto del dedo gordo.
+#### Relaciones
 
-El borde interno se relaciona con la aponeurosis y la piel.
+- **Cara superficial:** cubierto por el flexor corto plantar, tendones del flexor largo común y su accesorio
+- **Cara profunda:** segunda fila del tarso, metatarsianos e interóseos
+- Los dos fascículos están separados por un triángulo de base posterior cuyas dimensiones varían inversamente con el desarrollo muscular
 
-El borde externo se relaciona con:
+#### Inervación y acción
 
-- el flexor corto comun de los dedos;
-- el tendon del flexor largo del dedo gordo.
+Ambos fascículos están inervados por la **rama profunda del nervio plantar externo**. La acción es alejar el dedo gordo sobre el metatarso e inclinarlo hacia fuera; este movimiento de abducción lo produce principalmente la porción transversa.
 
-### Inervacion
+**Variedades.** La porción oblicua puede originarse exclusivamente de la vaina del peroneo lateral largo. La porción transversa (*transversus pedis*) puede perder algunas lengüetas o desarrollarse más sobre los metatarsianos. Las investigaciones de RUGE y ROMITI muestran que este músculo está mucho más desarrollado en el embrión y el feto que en el adulto.
 
-Esta inervado por un ramo del **[[Nervio Plantar Interno]]**, rama del tibial posterior.
+---
 
-### Accion
+## 3. Región Plantar Externa
 
-Flexiona el dedo gordo sobre el metatarso.
+La [[Region-Plantar-Externa]] es la homóloga de la eminencia hipotenar de la mano. Tiene tres músculos: el *[[Abductor-Dedo-Pequeno|abductor del dedo pequeño]]*, el *[[Flexor-Corto-Dedo-Pequeno|flexor corto del dedo pequeño]]* y el *[[Oponente-Dedo-Pequeno|oponente del dedo pequeño]]*. No existe homólogo del palmar cutáneo.
 
-Tambien lo aproxima a la linea media del cuerpo, separandolo del segundo dedo.
+### 1.º Abductor del dedo pequeño
 
-### Variedades
+El más superficial y largo del grupo externo; se extiende hasta la parte inferior del calcáneo.
 
-Puede enviar una expansion a la primera falange del segundo dedo.
+#### Inserciones
 
-Su tendon terminal puede recibir fasciculos cutaneos accesorios.
+- **Por detrás** (3 orígenes):
+    - Tuberosidad externa del calcáneo
+    - Cara profunda de la aponeurosis plantar
+    - Tabique fibroso que lo separa del flexor corto plantar
+- **Por delante:** tendón largo → parte externa del extremo posterior de la primera falange del dedo pequeño
+- Durante su trayecto envía generalmente una expansión carnosa o fibrosa al extremo posterior del quinto metatarsiano
 
-Tambien se han descrito fasciculos supernumerarios que parten de la aponeurosis plantar o del propio musculo y terminan en la piel del talon.
+#### Relaciones
 
-## 1.2 Flexor corto del dedo gordo
+- **Cara superficial:** aponeurosis plantar y piel
+- **Cara profunda:** accesorio del flexor largo → ligamento calcáneocubideo → vaina plantar del peroneo lateral largo → flexor corto del dedo pequeño
+- **Borde interno:** flexor corto plantar; **borde externo:** aponeurosis y piel
 
-El **[[Flexor Corto del Dedo Gordo]]** esta situado por debajo del musculo anterior.
+#### Inervación y acción
 
-Es mas corto que el aductor y se extiende desde la segunda fila del tarso hasta el dedo gordo.
+Inervado por el nervio **plantar externo**. Su acción es doblar la primera falange del dedo pequeño inclinándolo ligeramente hacia fuera.
 
-### Inserciones
+**Variedades.** Puede emitir una expansión tendinosa hacia las extremidades anteriores de los metatarsianos 3.º y 4.º.
 
-Se inserta por atras mediante dos lenguetas tendinosas:
+**Abductor del quinto metatarsiano.** Fascículo muscular situado por fuera del abductor, que se extiende de la tuberosidad externa del calcáneo a la apófisis estiloides del quinto metatarsiano. Presente en uno de cada dos sujetos; puede ser independiente o unido al abductor, con inserción variable a lo largo del quinto metatarsiano.
 
-- una en la cara inferior del escafoides y del tercer cuneiforme;
-- otra en el tendon terminal del tibial posterior.
+---
 
-El cuerpo carnoso se dirige hacia delante.
+### 2.º Flexor corto del dedo pequeño
 
-En la parte media del primer metatarsiano se divide en dos fasciculos.
+Situado por debajo del abductor (que lo cubre casi completamente), es más corto y delgado que éste y se extiende de la segunda fila del tarso al dedo pequeño.
 
-### Fasciculo interno
+#### Inserciones
 
-El fasciculo interno se une al tendon del aductor del dedo gordo.
+- **Por detrás:**
+    - Vaina del peroneo lateral largo, por delante del cuboides
+    - Extremo posterior (proximal) del quinto metatarsiano
+- **Por delante:** tendón aplanado → cara inferior del extremo posterior de la primera falange del dedo pequeño
 
-Rodea el sesamoideo interno y se inserta en la parte interna de la primera falange.
+#### Relaciones y acción
 
-### Fasciculo externo
+Por su cara superficial está en relación con el abductor, la aponeurosis y la piel; por su cara profunda descansa sobre el quinto metatarsiano y el cuarto espacio interóseo. Su inervación proviene del **plantar externo**. Dobla el dedo pequeño sobre su metatarsiano.
 
-El fasciculo externo se une al abductor del dedo gordo.
+**Variedades.** Puede estar más o menos unido al abductor y al oponente. Sus fascículos de origen metatarsiano pueden faltar.
 
-Termina en el sesamoideo externo y en la parte externa de la primera falange.
+---
 
-### Relaciones
+### 3.º Oponente del dedo pequeño
 
-La cara superficial se relaciona con:
+Situado por dentro del flexor corto, con el que siempre se confunde en su origen.
 
-- el aductor del dedo gordo;
-- el tendon del flexor largo del dedo gordo, que corre entre sus dos porciones.
+#### Inserciones y acción
 
-La cara profunda cubre:
+Sus inserciones posteriores son comunes con las del flexor corto; luego se separa para fijarse en los **dos tercios anteriores del quinto metatarsiano**. HENLE y KRAUSE lo consideran normal, pero falta a menudo o está fusionado tan íntimamente con el flexor corto que su aislamiento resulta artificial. Cuando está diferenciado, recibe inervación del **plantar externo**. Su acción es la flexión del dedo pequeño, igual que el músculo precedente.
 
-- el primer metatarsiano;
-- el tendon del peroneo lateral largo.
+---
 
-El borde interno se relaciona con el aductor.
+## 4. Región Plantar Media
 
-El borde externo se relaciona con la porcion oblicua del abductor.
+La [[Region-Plantar-Media]] ocupa la parte central de la planta y presenta, de la superficie a la profundidad: 1.º el *[[Flexor-Corto-Plantar|flexor corto plantar]]*; 2.º el *[[Accesorio-Flexor-Largo|accesorio del flexor largo o cuadrado carnoso]]*; 3.º los *[[Lumbricales-Pie|lumbricales]]*; 4.º los *[[Interoseos-Pie|interóseos]]*.
 
-### Inervacion
+![FIG.1066](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1066_Musculos_de_la_planta_del_pie_capa_media.png)
+> *Capa media de la planta del pie: se aprecian el accesorio del flexor largo (cuadrado carnoso), los tendones del flexor largo común, el flexor corto del dedo gordo con sus dos fascículos, el flexor corto del dedo pequeño y los lumbricales.*
 
-Su inervacion recuerda la del flexor corto del pulgar.
+### 1.º Flexor corto plantar
 
-El fasciculo interno recibe un ramo del nervio plantar interno.
+Ocupa el primer plano de la región; es corto, aplanado, cuadrilátero y se extiende del calcáneo a los cuatro últimos dedos. Es el homólogo del flexor común superficial (perforado) del miembro torácico, del que difiere en que no asciende más allá de la parte posterior del pie.
 
-El fasciculo externo puede recibir:
+#### Inserciones
 
-- un ramo del plantar interno;
-- o un ramo del plantar externo.
+- **Por detrás** (3 orígenes):
+    - Tuberosidad interna del calcáneo
+    - Cara profunda de la aponeurosis plantar (3-4 cm de extensión)
+    - Tabiques fibrosos con el aductor del dedo gordo y el abductor del dedo pequeño
+- **Por delante:** se ensancha y se divide en **cuatro fascículos carnosos** → cuatro tendones delgados; estos, convergentes hacia los cuatro dedos externos, son **perforados** por los tendones del flexor largo y terminan en el extremo posterior de la **segunda falange**
 
-### Accion
+#### Relaciones
 
-Flexiona directamente el dedo gordo sobre el primer metatarsiano.
+- **Cara superficial:** aponeurosis plantar y piel en toda su extensión
+- **Cara profunda:** tendones del flexor largo, accesorio, lumbricales, nervio y vasos plantares externos
+- **Borde interno:** aductor del dedo gordo; **borde externo:** abductor del dedo pequeño
+- A nivel de los dedos, cada tendón se aloja con el del flexor perforante en una **corredera osteofibrosa** idéntica a la de los dedos de la mano
 
-### Variedades
+#### Inervación y acción
 
-Puede insertarse tambien en el calcaneo.
+Inervado por el **plantar interno** (ramo que penetra por cara profunda, parte media, cerca del borde interno). Dobla la segunda falange de los cuatro últimos dedos sobre la primera, y ésta sobre los metatarsianos.
 
-La lengueta cuboidea puede faltar.
+**Variedades.** TESTUT observó el tendón del quinto dedo no perforado y casos de inserción común de los tendones perforante y perforado. El fascículo del quinto dedo puede faltar o estar reemplazado por un quinto fascículo fusiforme inconstante.
 
-El tendon externo puede enviar una expansion a la primera falange del segundo dedo.
+---
 
-En ocasiones aparecen fibras profundas metatarsianas que representan un **[[Oponente del Dedo Gordo]]** rudimentario.
+### 2.º Accesorio del flexor largo o cuadrado carnoso de SYLVIUS
 
-## 1.3 Abductor del dedo gordo
+Este músculo (*cara quadrata Sylvii*) es aplanado, cuadrilátero y está situado profundamente en la parte posterior de la región media.
 
-El **[[Abductor del Dedo Gordo]]** se situa por fuera del flexor corto y se aplica sobre la region interosea.
+#### Inserciones
 
-Es homologo del aductor del pulgar.
+Se compone de **dos fascículos**:
+- **Fascículo interno:** cara interna del calcáneo, cerca de la tuberosidad interna
+- **Fascículo externo:** cara inferior del calcáneo cerca de la tuberosidad externa; a veces también del ligamento calcáneocubideo
 
-En el pie aparece dividido en dos fasciculos:
+Ambos fascículos convergen hacia delante, se fusionan y terminan en el **tendón del flexor largo común** o en sus ramas de bifurcación (preferentemente los destinados a los dedos 3.º y 4.º). Entre los dos fascículos de origen queda un espacio triangular de base posterior con la cara inferior del calcáneo desprovista de fibras musculares.
 
-- un fasciculo posterior u oblicuo;
-- un fasciculo anterior o transverso.
+![FIG.1068](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1068_Musculos_de_la_planta_del_pie_capa_media.png)
+> *Capa media de la planta del pie en perspectiva alternativa: destaca el cuadrado carnoso de Sylvius, el espacio calcáneo sin fibras musculares entre sus dos fascículos de origen, y las relaciones con el peroneo lateral largo y los lumbricales.*
 
-### Fasciculo oblicuo
+#### Relaciones
 
-El **[[Abductor Oblicuo del Dedo Gordo]]** se inserta:
+- **Cara superficial:** cubierta por el flexor corto plantar, separada de él por el nervio y vasos plantares externos
+- **Cara profunda:** calcáneo y ligamento calcáneocubideo inferior
 
-- en la cara inferior del cuboides;
-- en el extremo posterior de los metatarsianos tercero y cuarto;
-- en la vaina fibrosa del peroneo lateral largo.
+#### Inervación y acción
 
-Se dirige hacia la base del dedo gordo.
+Recibe ordinariamente **dos filetes**: del *plantar externo* (fascículo externo) y del *plantar interno* (fascículo interno; puede faltar). Auxiliar del flexor largo, concurre a la flexión de los cuatro últimos dedos y, por su oblicuidad, corrige la oblicuidad del flexor largo para que los movimientos se efectúen según el plano anteroposterior (función análoga al pedio en el dorso del pie).
 
-Termina en el sesamoideo externo y en la parte externa de la base de la primera falange.
+**Variedades.** El fascículo externo puede faltar; el interno puede reducirse a un cordón fibroso; el músculo puede estar ausente por completo. La variedad más importante es un **fascículo supernumerario largo** (*accesorio del accesorio* de TURSAN, *segundo accesorio* de HUMPHRY) que desciende desde la pierna (peroné, tibia, aponeurosis tibial, sóleo, flexores largos o peroneo lateral corto): presente en 1 de cada 100 sujetos (WOOD). En monos, el cuadrado carnoso está representado por un músculo largo que sube hasta la pantorrilla.
 
-### Fasciculo transverso
+![FIG.1067](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1067_Musculos_de_la_planta_del_pie_capa_profunda.png)
+> *Capa profunda de la planta del pie: muestra los fascículos del abductor del dedo gordo (oblicuo y transverso), el flexor corto del dedo gordo, los interóseos, y las relaciones tendinosas en el plano más profundo.*
 
-El **[[Abductor Transverso del Dedo Gordo]]** se situa en la parte anterior de la planta.
+---
 
-Nace por pequenas lenguetas en las partes fibrosas de las articulaciones metatarsofalangicas de los ultimos dedos.
+### 3.º Lumbricales del pie
 
-Al llegar al dedo gordo, sus fibras se dividen:
+Los **lumbricales del pie** guardan completa analogía con los de la mano; son también **cuatro**, numerados del primero al cuarto de dentro a fuera (del dedo gordo al pequeño), y están situados entre los tendones del flexor largo en el mismo plano que éstos.
 
-- unas pasan hacia la cara dorsal de la articulacion metatarsofalangica y se unen al tendon extensor largo del dedo gordo;
-- otras permanecen en el plano plantar y terminan en la vaina del flexor largo del dedo gordo.
+#### Inserciones
 
-### Relaciones
+- **Por arriba:** en el ángulo de bifurcación del tendón flexor, tomando de los dos tendones vecinos — excepto el **primer lumbrical**, que se inserta exclusivamente en el tendón destinado al segundo dedo
+- **Por delante:** cada músculo alcanza la parte interna de la articulación metatarsofalángica del dedo correspondiente e inserta por tendón membraniforme en:
+    - Parte interna del extremo posterior de la primera falange
+    - Tendón del extensor correspondiente
 
-La cara superficial esta cubierta por:
+Distribución terminal:
+- **1.er lumbrical** → parte interna del 2.º dedo
+- **2.º lumbrical** → parte interna del 3.er dedo
+- **3.er lumbrical** → parte interna del 4.º dedo
+- **4.º lumbrical** → parte interna del 5.º dedo
 
-- el flexor corto plantar;
-- los tendones del flexor largo comun;
-- el accesorio del flexor largo.
+#### Relaciones
 
-La cara profunda descansa sobre:
+- **Cara superficial:** cubiertos por el flexor corto plantar (perforado)
+- **Cara profunda:** cubren el abductor del dedo gordo y los interóseos
 
-- la segunda fila del tarso;
-- los metatarsianos;
-- los musculos interoseos.
+#### Inervación y acción
 
-Los dos fasciculos dejan entre si un triangulo de base posterior y externa.
+- **Lumbricales internos** (1.º y 2.º): nervios del **plantar interno** (homólogo del mediano) — penetran por cara superficial, tercio medio, cerca del borde interno
+- **Lumbricales externos** (3.º y 4.º): rama profunda del **plantar externo** (homólogo del cubital) — penetran por cara profunda, parte media, cerca del borde externo
 
-### Inervacion
+Como en la mano, doblan la primera falange y extienden las otras dos.
 
-El abductor del dedo gordo esta inervado por la rama profunda del **[[Nervio Plantar Externo]]**.
+**Variedades.** Análogas a las de la mano. Como particularidad del pie, pueden presentar conexiones con el flexor largo (músculo ausente en la región palmar).
 
-### Accion
+---
 
-Separa el dedo gordo sobre el metatarso y lo inclina hacia fuera.
+### 4.º Interóseos del pie
 
-La porcion transversa participa de modo especial en esta inclinacion externa.
+Como en la mano, existen dos órdenes: *[[Interoseos-Dorsales-Pie|interóseos dorsales]]* e *[[Interoseos-Plantares-Pie|interóseos plantares]]*; cada espacio intermetatarsiano tiene un interóseo de cada tipo, excepto el **primer espacio**, que carece de interóseo plantar.
 
-### Variedades
+En total: **siete interóseos** — **tres plantares** y **cuatro dorsales**.
 
-La porcion oblicua puede nacer solamente de la vaina del peroneo lateral largo.
+Diferencia clave con la mano: **el eje del pie pasa por el segundo dedo** (no por el tercero como en la mano).
 
-La porcion transversa puede perder alguna de sus lenguetas, faltar por completo o desarrollarse sobre los metatarsianos.
+#### A. Interóseos plantares
 
-En algunos casos, las dos porciones se aproximan hasta formar una sola masa.
+Son tres, situados en los espacios 2.º, 3.º y 4.º:
 
-# 2. Region plantar externa
+![FIG.1069](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1069_.png)
+> *Interóseos plantares vistos por abajo: los tres plantares y cuatro dorsales en sus espacios intermetatarsianos, con flecha indicando el eje del pie a través del segundo dedo.*
 
-La **[[Region Plantar Externa]]** es homologa de la eminencia hipotenar de la mano.
+- **1.er interóseo plantar:** cara interna del 3.er metatarsiano → parte interna de la 1.ª falange del 3.er dedo
+- **2.º interóseo plantar:** cara interna del 4.º metatarsiano → parte interna de la 1.ª falange del 4.º dedo
+- **3.er interóseo plantar:** cara interna del 5.º metatarsiano → parte interna de la 1.ª falange del 5.º dedo
 
-Contiene tres musculos:
+El segundo dedo y el dedo gordo carecen de interóseo plantar.
 
-- [[Abductor del Dedo Pequeno]];
-- [[Flexor Corto del Dedo Pequeno]];
-- [[Oponente del Dedo Pequeno]].
+#### B. Interóseos dorsales
 
-No existe en el pie un fasciculo equivalente al palmar cutaneo.
+Son cuatro, situados en los espacios 1.º, 2.º, 3.º y 4.º:
 
-## 2.1 Abductor del dedo pequeno
+- **1.er interóseo dorsal:** cara externa (parcial) del 1.er metatarsiano + cara interna (total) del 2.º metatarsiano → parte interna de la 1.ª falange del 2.º dedo
+- **2.º interóseo dorsal:** cara interna (parcial) del 3.er metatarsiano + cara externa (total) del 2.º metatarsiano → lado externo de la 1.ª falange del 2.º dedo
+- **3.er interóseo dorsal:** cara interna (parcial) del 4.º metatarsiano + cara externa (total) del 3.er metatarsiano → parte externa de la 1.ª falange del 3.er dedo
+- **4.º interóseo dorsal:** cara interna (parcial) del 5.º metatarsiano + cara externa (total) del 4.º metatarsiano → parte externa de la 1.ª falange del 4.º dedo
 
-El **[[Abductor del Dedo Pequeno]]** es el mas superficial y largo del grupo externo.
+Cabe destacar que el dedo gordo y el pequeño dan origen cada uno a un interóseo dorsal pero no reciben inserciones terminales de ninguno. El segundo dedo, como el dedo medio de la mano, recibe los tendones de dos interóseos dorsales (1.º y 2.º).
 
-Se extiende desde la parte inferior del calcaneo hasta el quinto dedo.
+![FIG.1071](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1071_Corte_transversal_de_los_metatarsianos_y_de_los_musculos_interoseos.png)
+> *Corte transversal de los metatarsianos: distribución espacial de los cuatro interóseos dorsales (Di–Div) y tres plantares (Pi–Piii) en los espacios intermetatarsianos; eje del pie (1z) a través del segundo metatarsiano.*
 
-### Inserciones
+#### Relaciones
 
-Se inserta por atras:
+- **Cara dorsal:** tendones de extensores y pedio, separados por las arterias interóseas dorsales
+- **Cara plantar:** tendones de flexores largos, abductor del dedo gordo, parte anterior del arco plantar, rama profunda del plantar externo
 
-- en la tuberosidad externa del calcaneo;
-- en la cara profunda de la aponeurosis plantar;
-- en el tabique que lo separa del flexor corto plantar.
+#### Inervación y acción
 
-Sus fibras avanzan por el borde externo del pie.
+Todos los interóseos (plantares y dorsales) reciben inervación de la **rama profunda del plantar externo**. Su acción es idéntica a la de la mano: flexión de la primera falange y extensión de las otras dos. Además, referidos al eje del pie (segundo dedo):
+- **Interóseos plantares:** **aductores** (aproximan los tres últimos dedos al segundo)
+- **Interóseos dorsales:** **abductores** (separan los dedos 3.º y 4.º del segundo)
 
-Terminan en un tendon largo que se fija en la parte externa de la base de la primera falange del dedo pequeno.
+**Variedades.** Desaparición de fascículos normales o aparición de fascículos supernumerarios. La porción externa del flexor corto del dedo gordo puede diferenciarse en un *primer interóseo plantar*.
 
-Durante su trayecto puede enviar una expansion carnosa o fibrosa al extremo posterior del quinto metatarsiano.
+---
 
-### Relaciones
+## 5. Aponeurosis del Pie
 
-La cara superficial se relaciona con la aponeurosis y la piel.
+Las aponeurosis del pie se dividen en dos grupos: **aponeurosis de la región plantar** y **aponeurosis de la región dorsal**.
 
-La cara profunda se relaciona sucesivamente con:
+### 1.º Aponeurosis de la región plantar
 
-- el accesorio del flexor largo;
-- el ligamento calcaneocuboideo;
-- la vaina plantar del peroneo lateral largo;
-- el flexor corto del dedo pequeno.
+La planta del pie, como la palma de la mano, presenta una **aponeurosis superficial** y una **aponeurosis profunda**.
 
-El borde interno se relaciona con el flexor corto plantar.
+#### Aponeurosis plantar superficial
 
-El borde externo se relaciona con la aponeurosis y la piel.
+Se distinguen tres porciones separadas por tabiques fibrosos cargados de grasa: *porción media*, *porción interna* y *porción externa*.
 
-### Inervacion
+**A. Aponeurosis plantar media**
 
-Esta inervado por un ramo del nervio plantar externo.
+Es la más importante. Adopta forma de largo triángulo con el vértice (15-20 mm de ancho) insertado en las tuberosidades interna y externa del calcáneo y la base abierta hacia los dedos. Asimismo, no es más que la **expansión plantar del músculo plantar delgado** — interpretación confirmada por la anatomía comparada (los fascículos más externos se continúan a veces con el tendón del pie del juanete).
 
-### Accion
+![FIG.1072](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1072_section_Aponeurosis_plantar_superficial_vista_por_su_cara_inferior.png)
+> *Aponeurosis plantar superficial vista por su cara inferior: porción media triangular con cintas pretendinosas, expansiones cutáneas, tabiques intermusculares internos y externos, y aponeurosis plantar interna y externa.*
 
-Flexiona la primera falange del dedo pequeno.
+- **Base:** por detrás de la cabeza de los metatarsianos se divide en **cinco cintas pretendinosas** (una por dedo, incluido el primero). Cada cinta se bifurca en dos lengüetas que flanquean la articulación metatarsofalángica y terminan en la cara lateral de la primera falange, formando:
+    - *Arcos digitales*: dan paso a los tendones flexores
+    - *Arcos interdigitales*: dan paso a lumbricales, vasos y nervios digitales
+- **Cara inferior:** separada de la piel por capa de tejido celuloadiposo
+- **Cara superior (profunda):** en relación con el flexor corto plantar
+- **Constitución:** fibras longitudinales (principales) + fibras transversales (máximo desarrollo anterior). Existe también una **cinta subcutánea de los dedos** análoga a la palmar
 
-Tambien inclina el dedo ligeramente hacia fuera.
+**B. Aponeurosis plantar interna**
 
-### Variedades
+Representa la aponeurosis tenar plantar. Se inserta en la tuberosidad interna del calcáneo y termina en la primera articulación metatarsofalángica. Es muy delgada en sus dos quintos posteriores (deja ver los fascículos musculares subyacentes) y se engruesa en su parte anterior gracias a fascículos de refuerzo provenientes de la aponeurosis plantar media. Por su cara profunda cubre al aductor y al flexor corto del dedo gordo.
 
-Puede enviar expansiones tendinosas hacia los metatarsianos tercero y cuarto.
+**C. Aponeurosis plantar externa**
 
-Tambien puede asociarse al **[[Abductor del Quinto Metatarsiano]]**.
+Relacionada con la aponeurosis hipotenar; se inserta en la tuberosidad del calcáneo y se extiende hasta la raíz del dedo pequeño. En su mitad posterior es muy gruesa y nacarada; hacia la cabeza del 5.º metatarsiano forma dos cintas: una externa (resistente, hasta la 1.ª falange del dedo pequeño) y una interna (más delgada, se fusiona con la aponeurosis plantar media). Según LECH, la cinta externa es un órgano rudimentario presente en el 92% de la raza blanca.
 
-### Abductor del quinto metatarsiano
+**D. Compartimentos aponeuróticos de la planta**
 
-El **[[Abductor del Quinto Metatarsiano]]** es un fasciculo situado por fuera del abductor del dedo pequeno.
+De los puntos de unión entre la aponeurosis media y las laterales parten **dos tabiques fibrosos** hacia el plano esquelético:
+- **Tabique interno:** escafoides, primera cuña y cara inferior del primer metatarsiano
+- **Tabique externo:** vaina del peroneo lateral largo y quinto metatarsiano
 
-Se extiende desde la tuberosidad externa del calcaneo hasta la apofisis estiloides del quinto metatarsiano.
+Estos tabiques dividen la región plantar en **tres compartimentos**:
 
-Puede ser independiente o estar unido al abductor del dedo pequeno.
+- **Compartimento interno:** aductor del dedo gordo, fascículo interno del flexor corto del dedo gordo, tendón del flexor largo propio, vasos y nervios plantares internos
+- **Compartimento externo:** abductor, flexor corto y oponente del dedo pequeño + último interóseo plantar
+- **Compartimento medio** (el más vasto): flexor corto plantar, cuadrado carnoso, tendones del flexor largo común, lumbricales, fascículo externo del flexor corto del dedo gordo, porciones oblicua y transversal del abductor del dedo gordo, vasos y nervios plantares externos
 
-## 2.2 Flexor corto del dedo pequeno
+No obstante, estos tabiques son muy incompletos en su parte posterior, dejando amplias comunicaciones entre compartimentos.
 
-El **[[Flexor Corto del Dedo Pequeno]]** esta situado por debajo del abductor del dedo pequeno.
+#### Aponeurosis plantar profunda
 
-Es mas corto y mas delgado que el abductor.
+Extendida entre los espacios intermetatarsianos (*aponeurosis interósea plantar*), está en relación con los interóseos y los metatarsianos. Se pierde por arriba en los elementos fibrosos del tarso y se fija por abajo en el borde posterior del ligamento transversal del metatarso (simple engrosamiento de esta lámina). Lateralmente alcanza el borde externo del primer metatarsiano y el borde interno del quinto.
 
-Se extiende desde la segunda fila del tarso hasta el dedo pequeno.
+---
 
-### Inserciones
+### 2.º Aponeurosis de la región dorsal
 
-Se inserta por atras:
+Son tres, de arriba a abajo:
 
-- en la vaina del peroneo lateral largo, por delante del cuboides;
-- en el extremo posterior del quinto metatarsiano.
-
-Desde alli se dirige hacia delante.
-
-Termina mediante un tendon aplanado en la parte inferior de la base de la primera falange del dedo pequeno.
-
-### Relaciones
-
-La cara superficial se relaciona con:
-
-- el abductor del dedo pequeno;
-- la aponeurosis;
-- la piel.
-
-La cara profunda descansa sobre:
-
-- el quinto metatarsiano;
-- el cuarto espacio interoseo.
-
-### Inervacion
-
-Esta inervado por un ramo del nervio plantar externo.
-
-### Accion
-
-Flexiona el dedo pequeno sobre su metatarsiano.
-
-### Variedades
-
-Puede unirse al abductor o al oponente.
-
-Sus fasciculos de origen metatarsiano pueden faltar.
-
-## 2.3 Oponente del dedo pequeno
-
-El **[[Oponente del Dedo Pequeno]]** se situa por dentro del flexor corto.
-
-Su origen se confunde habitualmente con el del flexor corto del dedo pequeno.
-
-### Inserciones
-
-Tras un trayecto variable, se separa del flexor corto y se fija en los dos tercios anteriores del quinto metatarsiano.
-
-Puede faltar o estar tan fusionado con el flexor corto que su aislamiento resulte artificial.
-
-### Relaciones
-
-Sus relaciones son las del flexor corto, bajo el cual se encuentra.
-
-### Inervacion
-
-Cuando esta diferenciado, recibe un ramo del nervio plantar externo.
-
-### Accion
-
-Actua como flexor del dedo pequeno.
-
-# 3. Region plantar media
-
-La **[[Region Plantar Media]]** ocupa la parte central de la planta.
-
-De superficial a profundo contiene:
-
-- [[Flexor Corto Plantar]];
-- [[Accesorio del Flexor Largo]];
-- [[Lumbricales del Pie]];
-- [[Interoseos del Pie]].
-
-## 3.1 Flexor corto plantar
-
-El **[[Flexor Corto Plantar]]** ocupa el primer plano de la region plantar media.
-
-Es corto, aplanado y cuadrilatero.
-
-Se extiende desde el calcaneo hasta los cuatro ultimos dedos.
-
-Es homologo del flexor comun superficial de los dedos de la mano.
-
-### Inserciones
-
-Se inserta por atras:
-
-- en la tuberosidad interna del calcaneo;
-- en la cara profunda de la aponeurosis plantar;
-- en los tabiques que lo separan del aductor del dedo gordo y del abductor del dedo pequeno.
-
-Desde alli se dirige hacia delante.
-
-En la parte media del pie se divide en cuatro fasciculos carnosos.
-
-Cada fasciculo continua en un tendon delgado.
-
-Los cuatro tendones van a los cuatro ultimos dedos.
-
-Son perforados por los tendones correspondientes del flexor largo y terminan en la segunda falange.
-
-### Relaciones
-
-La cara superficial se relaciona con la aponeurosis plantar y la piel.
-
-La cara profunda cubre:
-
-- los tendones del flexor largo;
-- el accesorio del flexor largo;
-- los lumbricales;
-- el nervio plantar externo;
-- los vasos plantares externos.
-
-El borde interno se relaciona con el aductor del dedo gordo.
-
-El borde externo se relaciona con el abductor del dedo pequeno.
-
-En los dedos, cada tendon comparte una corredera osteofibrosa con el tendon perforante correspondiente.
-
-### Inervacion
-
-Esta inervado por un ramo del nervio plantar interno.
-
-Este ramo entra por la cara profunda, cerca del borde interno.
-
-### Accion
-
-Flexiona la segunda falange de los cuatro ultimos dedos sobre la primera.
-
-Luego flexiona la primera falange sobre los metatarsianos.
-
-### Variedades
-
-Los tendones perforante y perforado de un mismo dedo pueden unirse.
-
-El tendon del quinto dedo puede no estar perforado o faltar como fasciculo aislable.
-
-Puede existir un quinto fasciculo inconstante relacionado con los tendones flexores largos o con el accesorio.
-
-## 3.2 Accesorio del flexor largo
-
-El **[[Accesorio del Flexor Largo]]**, tambien llamado **[[Cuadrado Carnoso de Silvio]]**, es un musculo aplanado y cuadrilatero.
-
-Esta situado profundamente en la parte posterior de la region plantar media.
-
-### Inserciones
-
-Se compone de dos fasciculos:
-
-- fasciculo interno;
-- fasciculo externo.
-
-El fasciculo interno nace de la cara interna del calcaneo, cerca de la tuberosidad interna.
-
-El fasciculo externo nace de la cara inferior del calcaneo, cerca de la tuberosidad externa, y a veces del ligamento calcaneocuboideo.
-
-Ambos fasciculos se dirigen hacia delante, convergen, se fusionan y terminan:
-
-- en el tendon del flexor largo comun;
-- o en sus ramas de bifurcacion.
-
-La mayor parte de sus fibras se fijan en los tendones destinados a los dedos tercero y cuarto.
-
-### Relaciones
-
-La cara superficial se relaciona con el flexor corto plantar.
-
-Entre ambos se interponen los vasos y nervios plantares externos.
-
-La cara profunda descansa sobre:
-
-- el calcaneo;
-- el ligamento calcaneocuboideo inferior.
-
-Los dos fasciculos de origen dejan entre si un espacio triangular de base posterior.
-
-### Inervacion
-
-Recibe ordinariamente:
-
-- un ramo del plantar externo para el fasciculo externo;
-- un ramo del plantar interno para el fasciculo interno.
-
-El ramo interno puede faltar.
-
-### Accion
-
-Auxilia al flexor largo en la flexion de los cuatro ultimos dedos.
-
-Por su oblicuidad corrige la direccion del flexor largo.
-
-Asi hace que la flexion de los dedos se produzca en el plano anteroposterior.
-
-### Variedades
-
-El fasciculo externo puede faltar.
-
-El fasciculo interno puede reducirse o transformarse en cordon fibroso.
-
-El musculo completo puede faltar.
-
-Puede recibir un fasciculo supernumerario descendente desde la pierna, llamado **[[Accesorio Largo del Flexor Largo]]**.
-
-Ese fasciculo puede nacer de:
-
-- perone;
-- tibia;
-- aponeurosis tibial;
-- soleo;
-- flexores largos;
-- peroneo lateral corto.
-
-## 3.3 Lumbricales del pie
-
-Los **[[Lumbricales del Pie]]** son cuatro.
-
-Se situan entre los tendones del flexor largo o flexor perforante.
-
-Se nombran de dentro afuera:
-
-- primer lumbrical;
-- segundo lumbrical;
-- tercer lumbrical;
-- cuarto lumbrical.
-
-### Inserciones
-
-Nacen en los angulos de bifurcacion de los tendones flexores.
-
-El primer lumbrical nace solo del tendon destinado al segundo dedo.
-
-Los otros nacen de dos tendones vecinos.
-
-Desde su origen se dirigen hacia delante y ligeramente divergentes.
-
-Terminan en el lado interno de las articulaciones metatarsofalangicas de los cuatro ultimos dedos.
-
-Cada uno se inserta:
-
-- en la parte interna de la base de la primera falange;
-- en el tendon extensor correspondiente.
-
-### Terminacion por dedo
-
-El primer lumbrical termina en el lado interno del segundo dedo.
-
-El segundo lumbrical termina en el lado interno del tercer dedo.
-
-El tercer lumbrical termina en el lado interno del cuarto dedo.
-
-El cuarto lumbrical termina en el lado interno del quinto dedo.
-
-### Relaciones
-
-Se relacionan intimamente con los tendones del flexor largo, de los cuales nacen.
-
-Por su cara superficial estan cubiertos por el flexor corto plantar.
-
-Por su cara profunda cubren:
-
-- el abductor del dedo gordo;
-- los interoseos.
-
-### Inervacion
-
-Los dos lumbricales internos reciben ramos del nervio plantar interno.
-
-Los dos lumbricales externos reciben ramos de la rama profunda del nervio plantar externo.
-
-### Accion
-
-Flexionan la primera falange.
-
-Extienden las otras dos falanges.
-
-### Variedades
-
-Sus variedades recuerdan las de los lumbricales de la mano.
-
-Pueden presentar conexiones mas o menos intimas con el flexor largo de los dedos.
-
-## 3.4 Interoseos del pie
-
-Los **[[Interoseos del Pie]]** son homologos de los interoseos de la mano.
-
-Se dividen en:
-
-- [[Interoseos Plantares del Pie]];
-- [[Interoseos Dorsales del Pie]].
-
-Cada espacio intermetatarsiano contiene un interoseo dorsal.
-
-Los espacios segundo, tercero y cuarto contienen tambien un interoseo plantar.
-
-En total hay siete interoseos:
-
-- tres plantares;
-- cuatro dorsales.
-
-El eje funcional del pie pasa por el segundo dedo.
-
-Esta diferencia es esencial: en la mano el eje pasa por el tercer dedo.
-
-### Interoseos plantares
-
-Los interoseos plantares son tres.
-
-Se situan en los espacios segundo, tercero y cuarto.
-
-El **[[Primer Interoseo Plantar]]** va desde la cara interna del tercer metatarsiano hasta la parte interna de la primera falange del tercer dedo.
-
-El **[[Segundo Interoseo Plantar]]** va desde la cara interna del cuarto metatarsiano hasta la parte interna de la primera falange del cuarto dedo.
-
-El **[[Tercer Interoseo Plantar]]** va desde la cara interna del quinto metatarsiano hasta la parte interna de la primera falange del quinto dedo.
-
-El dedo gordo y el segundo dedo no reciben interoseo plantar.
-
-### Interoseos dorsales
-
-Los interoseos dorsales son cuatro.
-
-Se situan en los cuatro espacios intermetatarsianos.
-
-El **[[Primer Interoseo Dorsal]]** nace del primer y segundo metatarsianos y termina en el lado interno de la primera falange del segundo dedo.
-
-El **[[Segundo Interoseo Dorsal]]** nace del segundo y tercer metatarsianos y termina en el lado externo de la primera falange del segundo dedo.
-
-El **[[Tercer Interoseo Dorsal]]** nace del tercer y cuarto metatarsianos y termina en el lado externo de la primera falange del tercer dedo.
-
-El **[[Cuarto Interoseo Dorsal]]** nace del cuarto y quinto metatarsianos y termina en el lado externo de la primera falange del cuarto dedo.
-
-El segundo dedo recibe dos interoseos dorsales.
-
-El dedo gordo y el dedo pequeno no reciben terminaciones de interoseos dorsales.
-
-### Relaciones
-
-Los interoseos llenan los espacios entre los metatarsianos.
-
-Por su cara dorsal se relacionan con:
-
-- los tendones extensores;
-- el pedio;
-- las arterias interoseas dorsales.
-
-Por su cara plantar se relacionan con:
-
-- los tendones flexores largos;
-- el abductor del dedo gordo;
-- la parte anterior del arco plantar;
-- la rama profunda del nervio plantar externo.
-
-### Inervacion
-
-Todos los interoseos del pie reciben ramos de la rama profunda del nervio plantar externo.
-
-### Accion
-
-Todos los interoseos flexionan la primera falange y extienden las otras dos.
-
-Tambien producen movimientos laterales tomando como eje el segundo dedo.
-
-Los interoseos plantares son aductores.
-
-Aproximan los tres ultimos dedos al segundo.
-
-Los interoseos dorsales son abductores.
-
-Separan los dedos respecto del segundo dedo.
-
-### Variedades
-
-Sus variedades recuerdan las de la mano.
-
-Pueden faltar fasciculos normales o aparecer fasciculos supernumerarios.
-
-La porcion externa del flexor corto del dedo gordo puede diferenciarse como un fasciculo distinto comparable al primer interoseo palmar.
-
-# 4. Aponeurosis del pie
-
-Las **[[Aponeurosis del Pie]]** se dividen en dos grupos:
-
-- [[Aponeurosis de la Region Plantar]];
-- [[Aponeurosis de la Region Dorsal]].
-
-# 4.1 Aponeurosis de la region plantar
-
-La planta del pie presenta:
-
-- [[Aponeurosis Plantar Superficial]];
-- [[Aponeurosis Plantar Profunda]].
-
-## Aponeurosis plantar superficial
-
-La **[[Aponeurosis Plantar Superficial]]** se divide en tres porciones:
-
-- [[Aponeurosis Plantar Media]];
-- [[Aponeurosis Plantar Interna]];
-- [[Aponeurosis Plantar Externa]].
-
-Dos tabiques fibrosos separan la porcion media de las porciones laterales.
-
-### Aponeurosis plantar media
-
-La **[[Aponeurosis Plantar Media]]** es la porcion mas importante.
-
-Tiene forma triangular.
-
-Su vertice posterior se inserta en la tuberosidad calcanea.
-
-Su base anterior se abre hacia los dedos.
-
-Es homologa de la aponeurosis palmar media.
-
-Forma una lamina gruesa, resistente y nacarada.
-
-Mantiene la curvatura de la boveda plantar y protege vasos y nervios contra la compresion durante la estacion vertical.
-
-#### Vertice
-
-El vertice es truncado y se fija en las tuberosidades interna y externa del calcaneo.
-
-Sus fasciculos pueden continuarse con restos tendinosos relacionados con el plantar delgado.
-
-Esto expresa la significacion morfologica de la aponeurosis plantar media como expansion distal del plantar delgado.
-
-#### Base
-
-La base se divide en cinco cintas divergentes, una para cada dedo.
-
-Estas son las **[[Cintas Pretendinosas Plantares]]**.
-
-Cada cinta, al llegar a la cabeza metatarsiana, se divide en dos lenguetas.
-
-Las lenguetas pasan a los lados de la articulacion metatarsofalangica y terminan en la primera falange y en la vaina fibrosa de los flexores.
-
-Esta disposicion forma:
-
-- arcos digitales, para los tendones flexores;
-- arcos interdigitales, para lumbricales, vasos y nervios digitales.
-
-Algunas cintas pretendinosas emiten expansiones superficiales hacia la piel.
-
-#### Bordes y caras
-
-El borde externo se continua con la aponeurosis plantar externa.
-
-El borde interno se continua con la aponeurosis plantar interna y le envia fasciculos de refuerzo.
-
-La cara inferior se relaciona con la piel mediante tejido celuloadiposo espeso.
-
-La cara superior se relaciona con el flexor corto plantar.
-
-#### Constitucion
-
-La aponeurosis plantar media esta formada sobre todo por fibras longitudinales.
-
-Estas fibras van del calcaneo hacia las primeras falanges y forman las cintas pretendinosas.
-
-Tambien contiene fibras transversales, mas desarrolladas en la parte anterior.
-
-Delante de los arcos digitales e interdigitales existe una cinta transversal subcutanea comparable a la de la mano.
-
-### Aponeurosis plantar interna
-
-La **[[Aponeurosis Plantar Interna]]** representa la aponeurosis tenar de la mano.
-
-Nace por detras en la tuberosidad interna del calcaneo.
-
-Por delante termina en la primera articulacion metatarsofalangica.
-
-Por fuera se continua con la aponeurosis plantar media.
-
-Por dentro se continua con la aponeurosis dorsal superficial en el borde interno del pie.
-
-Sus dos quintos posteriores son muy delgados.
-
-Su parte anterior se engruesa por los fasciculos de refuerzo enviados por la aponeurosis plantar media.
-
-La cara inferior se relaciona con la piel y una almohadilla adiposa espesa.
-
-La cara superior cubre:
-
-- el aductor del dedo gordo;
-- el flexor corto del dedo gordo.
-
-El aductor del dedo gordo toma algunas inserciones en esta aponeurosis.
-
-### Aponeurosis plantar externa
-
-La **[[Aponeurosis Plantar Externa]]** corresponde a la aponeurosis hipotenar.
-
-Se inserta por detras en la tuberosidad del calcaneo y avanza hacia la raiz del dedo pequeno.
-
-Por dentro se continua con la aponeurosis plantar media.
-
-Por fuera se continua con la aponeurosis dorsal superficial.
-
-Su mitad posterior es gruesa, resistente y nacarada.
-
-Al llegar a la cabeza del quinto metatarsiano se adelgaza y se divide en dos cintas:
-
-- una externa, que termina en la base de la primera falange del dedo pequeno;
-- una interna, que se fusiona con la aponeurosis plantar media.
-
-Superficialmente se une con fuerza a la piel mediante tractos fibrosos.
-
-Por su cara profunda cubre:
-
-- el abductor del dedo pequeno;
-- el flexor corto del dedo pequeno.
-
-### Compartimientos aponeuroticos plantares
-
-Desde los puntos de union entre la aponeurosis media y las laterales nacen dos tabiques fibrosos profundos.
-
-El tabique interno se inserta en:
-
-- escafoides;
-- primer cuneiforme;
-- cara inferior del primer metatarsiano.
-
-El tabique externo se inserta en:
-
-- vaina del peroneo lateral largo;
-- quinto metatarsiano.
-
-Estos tabiques dividen la planta en tres compartimientos:
-
-- compartimiento interno;
-- compartimiento externo;
-- compartimiento medio.
-
-#### Compartimiento interno
-
-El **[[Compartimiento Plantar Interno]]** contiene:
-
-- aductor del dedo gordo;
-- fasciculo interno del flexor corto del dedo gordo;
-- tendon del flexor largo del dedo gordo;
-- vasos y nervios plantares internos.
-
-#### Compartimiento externo
-
-El **[[Compartimiento Plantar Externo]]** contiene:
-
-- abductor del dedo pequeno;
-- flexor corto del dedo pequeno;
-- oponente del dedo pequeno;
-- ultimo interoseo plantar.
-
-#### Compartimiento medio
-
-El **[[Compartimiento Plantar Medio]]** contiene:
-
-- flexor corto plantar;
-- accesorio del flexor largo;
-- tendones del flexor largo comun;
-- lumbricales;
-- fasciculo externo del flexor corto del dedo gordo;
-- porciones oblicua y transversa del abductor del dedo gordo;
-- vasos y nervios plantares externos.
-
-Estos tabiques son incompletos, sobre todo por detras.
-
-Por ello existen comunicaciones amplias entre los compartimientos plantares.
-
-## Aponeurosis plantar profunda
-
-La **[[Aponeurosis Plantar Profunda]]** se extiende entre los espacios intermetatarsianos.
-
-Tambien se denomina **[[Aponeurosis Interosea Plantar]]**.
-
-Se relaciona con:
-
-- los musculos interoseos;
-- los metatarsianos.
-
-Por arriba se pierde en los elementos fibrosos del tarso.
-
-Por abajo se fija en el borde posterior del ligamento transverso del metatarso.
-
-Lateralmente alcanza:
-
-- el borde externo del primer metatarsiano;
-- el borde interno del quinto metatarsiano.
-
-Puede hacerlo directamente o por fusion con los tabiques intermusculares.
-
-# 4.2 Aponeurosis de la region dorsal
-
-La region dorsal del pie presenta tres aponeurosis:
-
-- [[Aponeurosis Dorsal Superficial]];
-- [[Aponeurosis del Pedio]];
-- [[Aponeurosis Dorsal Profunda]].
-
-## Aponeurosis dorsal superficial
-
-La **[[Aponeurosis Dorsal Superficial]]** esta situada debajo de la piel.
-
-Cubre toda la region dorsal del pie.
-
-Entre ella y la piel se interponen venas y nervios superficiales.
-
-Por arriba se continua con la aponeurosis tibial y con el ligamento anular anterior del tarso.
-
-Por abajo se pierde en metatarsianos y falanges.
-
-Por fuera y por dentro se fija en los bordes correspondientes del pie.
-
-En esos bordes se confunde con las aponeurosis plantares.
-
-## Aponeurosis del pedio
-
-La **[[Aponeurosis del Pedio]]** es una lamina delgada situada sobre el pedio y la arteria pedia.
-
-Separa estos elementos de los tendones extensores largos, colocados mas superficialmente.
-
-Por fuera se fija en el borde externo del pie.
-
-Por dentro se confunde con la aponeurosis dorsal superficial cerca del tendon extensor propio del dedo gordo.
-
-## Aponeurosis dorsal profunda
-
-La **[[Aponeurosis Dorsal Profunda]]** se situa debajo del pedio, sobre el esqueleto dorsal del pie.
-
-Cubre especialmente los espacios intermetatarsianos.
-
-Tambien se denomina **[[Aponeurosis Interosea Dorsal]]**.
-
-Se relaciona con:
-
-- los interoseos dorsales;
-- la cara dorsal de los metatarsianos.
+- **Aponeurosis dorsal superficial:** directamente bajo la piel (separada de ella por venas y nervios superficiales); cubre toda la región dorsal. Continuación superior de la aponeurosis tibial y ligamento anular anterior del tarso; se pierde inferiormente en metatarsianos y falanges; lateralmente se une a la aponeurosis plantar.
+- **Aponeurosis del pedio:** lámina muy delgada tendida sobre el pedio y la arteria pedia, separándolos de los tendones extensores largos (más superficiales). Se fija por fuera en el borde externo del pie y se confunde por dentro con la aponeurosis dorsal superficial a nivel del tendón del extensor propio del dedo gordo.
+- **Aponeurosis dorsal profunda** (*aponeurosis interósea dorsal*): se extiende por debajo del pedio sobre el esqueleto de la cara dorsal del pie y sobre los espacios intermetatarsianos, en relación con los interóseos dorsales y la cara dorsal de los metatarsianos.
