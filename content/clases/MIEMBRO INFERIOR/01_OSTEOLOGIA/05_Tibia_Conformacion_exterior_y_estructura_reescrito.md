@@ -259,3 +259,9 @@ El **índice de platicnemia** = (diámetro transverso × 100) / diámetro antero
 - Esqueletos neolíticos (caverna del Hombre Muerto, grutas del Marne): **64**.
 - Cro-Magnon: **63**.
 - Mounds de EE.UU.: **48** (índice mínimo documentado por Kuhff).
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=VrzafZbupKE)
+> *Anatomy - Tibia Bone (Faces, Borders, Ends, Insertions)*

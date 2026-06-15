@@ -578,3 +578,11 @@ El perineo anterior presenta, de la superficie a la profundidad, los siguientes 
 
 > *Músculo de Guthrie y músculo de Wilson vistos por cara anterior (semiesquemática); la hoja inferior de la aponeurosis media ha sido extirpada en la mitad derecha; identifica el transverso profundo (6), las glándulas de Cowper (9) y el músculo de Wilson (10).*
 
+
+## Videos
+
+![](https://www.youtube.com/watch?v=XKYjEbB1k04)
+> *Anatomía - Músculos del Periné (Diafragma Pélvico, Origen, Inserción)*
+
+![](https://www.youtube.com/watch?v=oGabLAW1ZiA)
+> *Anatomy - Perineum Pt. I (Generalities, Fascia, Layers)*

@@ -229,3 +229,12 @@ El cuádriceps tiene como **misión principal** la extensión de la pierna sobre
 - **Vasto interno**: puede desdoblarse igualmente
 - **Ausencia congénita** del cuádriceps completo: observada por [[Hyrtl]] (1871) y [[Von-Vordal]] (1872)
 - **Subcrural**: variaciones notables en volumen, número de fascículos, relaciones con vastos o crural y modo de unión a la sinovial
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=kq-pr2eKaQc)
+> *3D Anatomy - Muscles of the Anterior Region of the Thigh in 3D (Insertions, Action, Vessels & Ner...*
+
+![](https://www.youtube.com/watch?v=BknXvU5AarE)
+> *Anatomy - Muscles of the Anterior Thigh Region (Origin, Insertion, Action, Vessels and Nerves)*

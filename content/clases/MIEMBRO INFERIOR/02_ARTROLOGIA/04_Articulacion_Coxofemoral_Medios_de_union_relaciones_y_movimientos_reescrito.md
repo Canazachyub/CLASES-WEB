@@ -226,3 +226,8 @@ Cabe destacar que el **ligamento de Bertin** es el principal freno de la extensi
 
 Desde el punto de vista biomecánico, los hermanos Weber demostraron experimentalmente que la **presión atmosférica** es un factor decisivo de coaptación: al seccionar todos los tejidos blandos incluyendo la cápsula, el miembro queda suspendido; basta perforar la pared acetabular para que la cabeza salga y el miembro caiga por su propio peso. Si se ocluye el orificio, el miembro vuelve a sostenerse. Si bien este experimento fue recibido con aceptación universal, HENKE demostró posteriormente que el efecto es más reducido de lo estimado; la separación de superficies en el vivo requiere tracciones de 60–70 kg, y la tonicidad muscular desempeña un papel de primera magnitud.
 
+
+## Videos
+
+![](https://www.youtube.com/watch?v=fJjhb2dWz70)
+> *Anatomía - Articulación Coxofemoral (Superficies Articulares, Cápsula y Ligamentos, Movimientos)*

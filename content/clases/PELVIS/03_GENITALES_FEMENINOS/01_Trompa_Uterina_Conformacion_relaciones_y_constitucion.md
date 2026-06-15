@@ -229,3 +229,9 @@ Asimismo, ni Jacques, ni Gawronsky, ni Kostlin hallaron jamás fibras nerviosas 
 ![FIG.1261](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/PELVIS/03_GENITALES_FEMENINOS/FIG.1261_Plexo_intramuscular_visto_en_un_corte_tangencial_paralelo_al_eje_de_la_trompa_se.png)
 
 > *Plexo intramuscular en corte tangencial paralelo al eje de la trompa (Jacques): fibrillas de la red peritoneal alargadas según el eje (a) y fibrillas intramusculares perpendiculares (b).*
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=dpVPvexvlGc)
+> *ANATOMY - UTERUS, VIGINAL AND UTERINE TUBES EVERYTHING YOU NEED TO KNOW!*

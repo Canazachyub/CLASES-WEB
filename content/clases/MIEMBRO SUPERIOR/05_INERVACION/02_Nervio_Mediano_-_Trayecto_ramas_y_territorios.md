@@ -183,3 +183,12 @@ Cada colateral palmar suministra el dorsal correspondiente.
 | 4.ª | Colateral ext./dorsal ext. del índice + 1.er lumbrical |
 | 5.ª | Colateral int. del índice, colateral ext. del medio + 2.° lumbrical |
 | 6.ª | Colateral int. del medio, colateral ext. del anular |
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=d1QaCheSMSg)
+> *ANATOMY - MEDIAN NERVE (Origin, Course, Branches, Relations and Communications)*
+
+![](https://www.youtube.com/watch?v=YURbYzK4nXo)
+> *BRACHIAL PEXUS 2 - MEDIAN N.avi*

@@ -369,3 +369,9 @@ Las anomalías se relacionan con detenciones o trastornos del desarrollo. Las **
 ### C. Conductos eyaculadores
 
 Se han observado: ausencia unilateral o bilateral (con otras malformaciones); obliteración; fusión de ambos conductos; desembocadura anormal en la uretra prostática; y formación de un **conducto único** que, recorriendo todo el pene, se abre aisladamente en el glande (con dos conductos superpuestos: el superior para la esperma, el inferior para la orina; Vesalio, Cruveilhier, Testa).
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=agTQx7hE9uE)
+> *ANATOMY - PROSTATE (Prostatic Urethra, Ejaculatory Ducts, Faces, Borders, Relationships)*

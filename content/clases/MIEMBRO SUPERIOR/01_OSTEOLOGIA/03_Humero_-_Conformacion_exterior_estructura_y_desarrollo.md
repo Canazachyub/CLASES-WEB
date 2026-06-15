@@ -210,3 +210,15 @@ La **[[Apofisis-Supraepitroclear|apófisis supraepitroclear]]** (processus supra
 > *Apófisis supraepitroclear del húmero derecho: pirámide triangular ósea cuyo vértice, unido a la epitróclea por la tirilla supraepitroclear fibrosa, forma el anillo supraepitroclear por donde pasan el nervio mediano y (en 92% de casos) la arteria humeral o cubital.*
 
 Tiene forma de pirámide triangular aplanada de delante atrás (6-18 mm de longitud) con el vértice dirigido hacia abajo, adelante y adentro. Del vértice parte la **tirilla supraepitroclear** (cinta fibrosa) que se fija en el borde superior de la epitróclea, formando el **[[Anillo-Supraepitroclear|anillo supraepitroclear]]** (mitad óseo, mitad fibroso). Este anillo es el homólogo rudimentario del conducto humeral presente en marsupiales, roedores y carnívoros (especialmente felinos). Desde el punto de vista clínico, da paso al **[[Nervio-Mediano|nervio mediano]]** y en el 92% de los casos también a una arteria (humeral o cubital), pudiendo ser fuente de compresión nerviosa.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=FkAKWRQQXwA)
+> *3D ANATOMY - HUMERUS BONE (FACES, BORDERS, MUSCLE INSERTIONS, ANATOMIC VARIANTS)*
+
+![](https://www.youtube.com/watch?v=7zGgGuYYiZQ)
+> *Anatomy - Humerus Practice (Faces, Borders, Ends, Muscle Insertions)*
+
+![](https://www.youtube.com/watch?v=uX_CxMdoDAM)
+> *Anatomy - Humerus Bone (Faces, Borders, Condyle, Trochleas, Epicondyles, Insertions)*

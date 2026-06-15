@@ -298,3 +298,12 @@ Descrita por Charpy y Soulié; tiene forma de cuadrilátero o trapecio. Su borde
 > *Corte sagital del hueco axilar: integra todas las relaciones en profundidad — subclavio (3), aponeurosis clavicopectoral (4), pectoral mayor y menor (5, 6), ligamento suspensorio (7), vasos axilares (8, 9), raíces del plexo (10–12), nervio circunflejo (14) y todos los músculos del hombro en su posición relativa (15–21).*
 
 No es raro que el arco axilar se presente como un **fascículo muscular aplanado y triangular** (arco muscular de Langer) tendido entre el dorsal ancho y el tendón del pectoral mayor o el coracobraquial.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=OAIGJnem2Ag)
+> *Anatomy - ROTATOR CUFF and SHOULDER MUSCLES in 3D (Origin, Insertion, Action, Innervation)*
+
+![](https://www.youtube.com/watch?v=C8yUpfR8UDQ)
+> *Anatomy - Shoulder Muscles (Origin, Insertion, Action, Innervation, Blood Supply)*

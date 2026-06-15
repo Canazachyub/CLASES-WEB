@@ -331,3 +331,12 @@ Descrita por **HOUZÉ**: cavidad oval en la parte superior, posterior y externa 
 ### Platimería
 
 Descrita por **MANOUVRIER**: aplastamiento anteroposterior de la porción diafisaria entre los trocánteres y la bifurcación de la línea áspera, con solo dos caras (anterior y posterior) y dos bordes casi cortantes en los casos extremos. Se distingue del aplastamiento femoral de los antropoides y se relaciona con postura o hábitos locomotores particulares.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=7VaPFDnpm2A)
+> *Anatomy - Femur (Linea Aspera, Trochanters, Muscle Insertions)*
+
+![](https://www.youtube.com/watch?v=1q-_tFs6sCw)
+> *Fémur 2*

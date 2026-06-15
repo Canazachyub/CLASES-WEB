@@ -181,3 +181,9 @@ El **[[Ligamento-Anular-Anterior-del-Tarso]]** es la estructura de paso común a
 
 ![FIG.1057](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/03_MIOLOGIA/FIG.1057_La_misma_resecados_los_musculos_extensores_para_poner_de_manifiesto_las_dos_porc.png)
 > *Ligamento anular anterior del tarso con los músculos extensores resecados, poniendo de manifiesto las dos porciones del ligamento y sus correderas tendinosas individuales para cada tendón extensor.*
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=G_H71Gn1750)
+> *Anatomía - Músculos de la Región Anterior de la Pierna (Origen, Inserción, Relaciones, Acción)*

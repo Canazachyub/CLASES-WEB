@@ -141,3 +141,12 @@ En cuanto a su vascularización, la cara anterior está irrigada por la **arteri
 ### Variaciones
 
 El supinador corto puede estar reforzado por fascículos accesorios de inserción variable, generando duplicidad funcional. Se ha descrito su fusión con el [[Abductor-Largo-del-Pulgar|abductor largo del pulgar]]. Macalister encontró un hueso sesamoideo en el tendón de origen, con una bolsa serosa subyacente. Gruber describió un pequeño *fascículo tensor del ligamento anular* asociado al músculo, presente en 15 de cada 100 sujetos; también un *fascículo tensor posterior*, hallado en 162 de 220 músculos, que constituye prácticamente un estado normal más que una anomalía.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=DEqWwZxbVUQ)
+> *Anatomy - Muscles of the Lateral Region of the Forearm (Origin, Insertion, Action)*
+
+![](https://www.youtube.com/watch?v=466C_tjx9TM)
+> *Antebrazo- Primer y segundo radial (extensores radiales del carpo)*

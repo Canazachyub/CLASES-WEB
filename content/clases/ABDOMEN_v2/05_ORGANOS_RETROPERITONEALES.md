@@ -1334,3 +1334,15 @@ La [[Pelvis]] es un segmento corporal de gran importancia para la cirugía clín
 [^148]: ort, una arterfa de la cápsula. V, V', dos venas satélites, unidas entre si por anastomosis transversales. — ub, rama arterial que so une con una vena, d, la cual comunica en e con la vena v y en f con una vena colateral. - c, otra rama arterial, diriglępdose a la red caphar.
 [^149]: 1, ripón, con sus vasos resecados en su parte media. - 2, aorta. - 3, vena cava interlor, resecada algo por debajo del origen de las venas renales, para poner de maniflesto los ganglios colocados debajo de ella. - 4, ganglos yuxtaadrticos izquierdos. - 5, ganglios yuxtaaórticos derechos o prevenosos. - 6, ganglios retrovenosos. 7, 7, 7, linfaticos de la capsula adiposa.
     Las flechas indican el trayecto de los linfátfos del rinón, ya sean superficiales, ya sean profundos.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=vZWB8oRO-mM)
+> *Anatomy - Adrenal Gland (External and Internal Configuration, Fixation Means, Vessels & Nerves)*
+
+![](https://www.youtube.com/watch?v=9dwklPFRkTM)
+> *Anatomy - Kidney Pt. II (Cortex, Medulla, Renal Sinus, Vessels and Nerves)*
+
+![](https://www.youtube.com/watch?v=2qb-E4cNE4Y)
+> *Anatomy - Kidney Pt. I (Faces, Borders, Relations, Renal Fascia)*

@@ -65,3 +65,8 @@ El suelo del hueco poplíteo se divide en tres zonas:
 ![FIG.282](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/04_ANGIOLOGIA/FIG.282_Arteria_poplitea_vista_en_una_seccion_transversal_que_pasa_por_la_parte_inferior.png)
 > *Sección transversal a nivel de la parte inferior de la rodilla (lado derecho, segmento superior del corte). Muestra la posición de la arteria poplítea y su relación en profundidad con la vena poplítea y los nervios ciáticos poplíteos, rodeados de tejido adiposo; referencia esencial para abordajes vasculares y cirugía de la rodilla.*
 
+
+## Videos
+
+![](https://www.youtube.com/watch?v=zDdZYSXX2NM)
+> *ANATOMY - POPLITEAL ARTERY (Origin, Course and Relations, Collateral Branches, Peripatellar Network)*

@@ -182,3 +182,9 @@ Estos tendones delimitan **tres canales peligrosas** que el cirujano debe evitar
 - **Canal externa**: arteria radial.
 - **Canal media**: nervio mediano.
 - **Canal interna**: arteria y nervio cubitales.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=W0jGwgxGQwA)
+> *tunel carpiano*

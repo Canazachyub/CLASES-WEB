@@ -4266,3 +4266,21 @@ en el adulto. Algunos anatomistas describen esta prolongación como alcanzando l
 e) Vias de acceso de la trascavidad. - Se puede llegar a la trascavidad por varias vías: 1.°, atravesando el epiplón menor; 2.°, levantando el colon transverso y atravesando el mesocolon; 3.°, atravesando el ligamento gastrocólico entre la curvatura mayor y el colon transverso; 4°, finalmente, desprendiendo el epiplón mayor de la cara anterior del colon transverso (maniobra llamada del desprendimiento intercoloepiploico).
 
 Esta última maniobra proporciona, sin lesionar ningún vaso, un amplio acceso a la cara posterior del estómago, al que permite explorar en casi toda su extensión. Gracias a la existencia de la trascavidad, la cara posterior del estómago es eminentemente accesible y casi siempre en ella se practican las anastomosis gastroduodenales: la anatomía explica esta paradoja que hace de la cara poserior del estómago su verdadera "cara quirúrgica".
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=-cKGSWY_iUA)
+> *Anatomy - Peritoneum (Mesos Ligaments Omentum)*
+
+![](https://www.youtube.com/watch?v=INJV4PdsVlk)
+> *PERITONEUM 4*
+
+![](https://www.youtube.com/watch?v=roIDgUB8NXk)
+> *PERITONEUM 3*
+
+![](https://www.youtube.com/watch?v=xYFaof6u5WE)
+> *PERITONEO 2*
+
+![](https://www.youtube.com/watch?v=NWG9J8BTCVo)
+> *PERITONEUM 1*

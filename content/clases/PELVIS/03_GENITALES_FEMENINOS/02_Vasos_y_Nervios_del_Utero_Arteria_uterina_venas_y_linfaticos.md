@@ -211,3 +211,12 @@ Ramas voluminosas del cuerno anterosuperior y borde anterior del ganglio hipogá
 ### Aplicaciones Clínicas
 
 Desde el punto de vista clínico, el conocimiento de la inervación uterina permite: la **resección del nervio presacro** y la **anestesia de los ganglios hipogástricos** (aplicaciones quirúrgicas establecidas en las últimas décadas). Asimismo, explica los **trastornos vesicales postoperatorios** cuando el ganglio hipogástrico no es respetado en el curso de una histerectomía.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=_Nmv4PdJ3QQ)
+> *From the follicle to the corpus luteum: What happens inside the ovary? The science behind the men...*
+
+![](https://www.youtube.com/watch?v=jvKrFgRsLpI)
+> *ANATOMY - OVARIES (FUNCTION, LOCATION, RELATIONSHIPS, VESSELS AND NERVES)*

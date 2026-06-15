@@ -129,3 +129,9 @@ Rama de bifurcación interna de la humeral, la **[[Arteria-Cubital]]** es habitu
 
 ![FIG.256_Tomo_2_Descriptivo](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_SUPERIOR/04_ANGIOLOGIA/FIG.256_Tomo_2_Descriptivo.png)
 > *Lámina descriptiva del Tomo 2 de Testut-Latarjet: panorama de la angiología del miembro superior con los ejes arteriales, arcos palmares y ramas terminales en su conjunto.*
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=QCalxnp5P7E)
+> *Anatomy - Radial Artery (Origin, Course and Relations, Branches)*

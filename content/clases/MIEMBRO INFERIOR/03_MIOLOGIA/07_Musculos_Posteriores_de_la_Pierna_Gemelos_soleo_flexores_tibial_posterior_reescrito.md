@@ -323,3 +323,9 @@ Los tabiques dividen el espacio interno en tres compartimientos:
 > *Corte en el tercio medio inferior: permite comparar los cambios de sección de cada músculo y la posición de las arterias tibial anterior, tibial posterior y peronea en relación a los compartimientos.*
 
 La aponeurosis tibial es más gruesa por delante que por detrás; está constituida por fibras transversales y verticales (oblicuas) entrelazadas. Cabe destacar que algunos músculos del muslo (semitendínoso, bíceps, sartorio, recto interno) refuerzan su porción superior enviándole expansiones aponeuróticas.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=mp2VhDlaP6Q)
+> *ANATOMY - MUSCLES of the POSTERIOR region of the LEG (Origin, Insertion, Action, Innervation)*

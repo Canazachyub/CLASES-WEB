@@ -135,3 +135,9 @@ Entre las variaciones anatómicas descritas:
 - **Articulación coracoclavicular:** carilla articular en la cara inferior frente a la base de la [[Apofisis-Coracoides|apófisis coracoides]], formando una articulación verdadera (observada en microcéfalo, individuo de raza negra y mujer de ~40 años).
 - **Carilla costal:** en cara inferior junto al ligamento costoclavicular; para articulación con la primera costilla.
 - **Índice clavicular (Pasteau):** longitud clavícula/húmero × 100 = 44,32 (hombre) y 45,04 (mujer) en razas blancas; valores más elevados en razas negras (44,67 y 64,38 respectivamente).
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=MlcEwNhTBHk)
+> *Anatomy - Clavicle (Faces Edges Ends Insertions)*

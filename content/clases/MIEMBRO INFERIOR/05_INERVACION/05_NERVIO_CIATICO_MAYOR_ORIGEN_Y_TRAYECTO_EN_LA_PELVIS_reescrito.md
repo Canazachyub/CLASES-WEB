@@ -119,3 +119,9 @@ En el vértice del hueco poplíteo el ciático mayor se bifurca en:
 #### Rama Terminal
 
 - **[[Nervio-Ciatico-Mayor]]** → bifurcación en [[Nervio-Ciatico-Popliteo-Interno]] y [[Nervio-Ciatico-Popliteo-Externo]]
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=YVA34bCNkTM)
+> *Anatomy - Sciatic Nerve (Origin, Course, Collateral Branches and Terminals)*

@@ -423,3 +423,9 @@ Asimismo, el aspecto varía según el estado del sujeto: en demacrados se percib
 
 - **Piel** — delgada, desprovista de pelo, muy movible sobre planos subyacentes; lugar de elección para la **vacunación antitífica subcutánea**
 - **Tejido celular subcutáneo** — fascia superficialis con capa adiposa frecuentemente gruesa entre sus dos láminas
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=nNnWIJAsLec)
+> *Anatomy - Axillary Fossa (Walls, Contents, Axillary Lymphatics)*

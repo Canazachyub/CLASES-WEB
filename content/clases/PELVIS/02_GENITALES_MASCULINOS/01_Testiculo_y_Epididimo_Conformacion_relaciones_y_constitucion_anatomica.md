@@ -387,3 +387,9 @@ Asimismo, los nervios testiculares se subdividen en:
 En cuanto a los nervios del epidídimo, presentan pequeños ganglios de tipo simpático en su trayecto; alrededor de esas células ganglionares se distribuye un plexo nervioso pericelular.
 
 La **sensibilidad testicular** es extrema y puede desaparecer en estados patológicos.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=YSlZ9UCtX-E)
+> *Anatomía - Testículos, Escroto, Epidídimo y Vías Espermáticas ¡TODO LO QUE NECESITAS SABER!*

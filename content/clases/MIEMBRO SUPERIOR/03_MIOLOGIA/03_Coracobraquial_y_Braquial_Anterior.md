@@ -93,3 +93,9 @@ Como el bíceps, flexiona el antebrazo sobre el brazo. Cuando el antebrazo es pu
 ### Variaciones
 
 El braquial anterior puede fusionarse con músculos vecinos: [[Deltoides|deltoides]], [[Coracobraquial|coracobraquial]], [[Biceps-Braquial|bíceps]], [[Pronador-Redondo|pronador redondo]] y [[Supinador-Largo|supinador largo]]. Si bien puede dividirse en dos porciones distintas, también presenta fascículos supernumerarios que se insertan en el cúbito, radio, tendón del bíceps, aponeurosis antebraquial (*brachio-fascialis* de Wood) o cápsula articular del codo. Este último fascículo actúa como tensor anterior de la sinovial del codo y en la mayor parte de los casos es inseparable del músculo principal.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=aVfx0HrtRM0)
+> *PEXO BRAQUIAL 3 NERVIO MÚSCULO CUTÁNEO*

@@ -82,3 +82,9 @@ El pedio actúa como auxiliar del [[Extensor-Largo-Comun-de-los-Dedos|extensor l
 - **Inserciones atípicas distales** — terminación en falanges, [[Sesamoideos|sesamoideos]] o espacios interóseos
 - **Fascículos cortos** — inserción en el [[Cuboides|cuboides]], [[Cuneiformes|cuneiformes]] o extremo posterior de los metatarsianos
 - **Fascículos "lumbricoides"** (denominación del autor original) — de la segunda fila del tarso a los metatarsianos o a los espacios interóseos
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=W-kNytlglrI)
+> *ANATOMY - Muscles of the Foot Pt. 1 (Dorsal and Plantar Region, ORIGIN, INSERTION, ACTION)*

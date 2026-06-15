@@ -179,3 +179,9 @@ Principalmente anastomosis por **inosculación**:
 - **Circunfleja posterior**: puede dar la humeral profunda o ramas de la subescapular; puede ser doble
 - **Mamaria externa**: puede ir acompañada de una arteria accesoria; en un caso (Henle) daba origen a la cubital
 - **Escapular inferior**: frecuentemente doble; puede emitir la mamaria externa, la circunfleja posterior y la humeral profunda
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=hSaLJ2KBbIk)
+> *Anatomy - Axillary Artery (Origin, Course and Relations, Collaterals)*

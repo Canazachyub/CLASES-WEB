@@ -170,3 +170,9 @@ Tres territorios:
 - **[[Nervio-Cubital]]** → mitad interna del dorso de la mano, todo el meñique, primera falange del anular (mitad interna de las restantes) y mitad interna de la primera falange del medio.
 - **[[Nervio-Radial]]** → mitad externa del dorso de la mano, pulgar, primera falange del índice y mitad externa de la primera falange del medio. No obstante, en el dorso de la mano los territorios del radial y del cubital se **compenetran** en la línea media, formando una zona mixta de amplitud variable entre individuos (Zander describió casos de inervación simultánea de ambos nervios a lo ancho de todo el dorso).
 - **[[Nervio-Mediano]]** → muy reducido; limitado a los tres dedos medios en las regiones no cubiertas por el cubital ni el radial.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=dCS-Z3W8z9M)
+> *ANATOMY - Nerves of the Hand (Motor, Sensory and Sympathetic Innervation)*

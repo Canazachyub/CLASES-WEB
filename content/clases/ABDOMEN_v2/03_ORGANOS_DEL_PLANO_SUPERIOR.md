@@ -328,3 +328,35 @@ B) Exploración quirúrgica. - Se distingue la exploración de la superficie ext
 ![FIG.82_Vias_de_acceso_al_estomago_y_al_bazo_vis](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/ABDOMEN/03_ORGANOS_DEL_PLANO_SUPERIOR/FIG.82_Vias_de_acceso_al_estomago_y_al_bazo_vistas_en_un_corte_esquematico_sagital_late.png)
 > *Corte sagital lateral izquierdo del tronco mostrando diferentes vías de acceso quirúrgico al estómago y al bazo.*
 
+
+## Videos
+
+![](https://www.youtube.com/watch?v=IS2ukmmiiVA)
+> *Anatomía - Hígado (Configuración Externa, Relaciones, Peritoneo y Ligamentos)*
+
+![](https://www.youtube.com/watch?v=EU0eGNKJHKM)
+> *Anatomy - Liver Segmentation (Cantlié's Line and Physiological Division of the Liver)*
+
+![](https://www.youtube.com/watch?v=8YzGlnH5BhY)
+> *Liver segmentation*
+
+![](https://www.youtube.com/watch?v=YfUN5UL0460)
+> *Anatomy - Spleen (Sides, Borders, Irrigation and Drainage)*
+
+![](https://www.youtube.com/watch?v=0jl1WOZXt8Q)
+> *Anatomy - Pancreas (Portions, Relations, Excretory Ducts)*
+
+![](https://www.youtube.com/watch?v=B_woetCXBa0)
+> *Anatomía - Duodeno (Relaciones, Porciones, Vasos y Nervios)*
+
+![](https://www.youtube.com/watch?v=Uren3Ms3p90)
+> *Anatomy - Stomach Part. I (Location, Relations, Portions, Gastric Peritoneum)*
+
+![](https://www.youtube.com/watch?v=0oA6KK9Hq3U)
+> *Anatomy - Stomach Part. II (Irrigation, Venous and Lymphatic Drainage, Innervation)*
+
+![](https://www.youtube.com/watch?v=cvW507j-v20)
+> *Pancreatitis*
+
+![](https://www.youtube.com/watch?v=gIQ1HkC6CtA)
+> *Latido epigástrico pptx*

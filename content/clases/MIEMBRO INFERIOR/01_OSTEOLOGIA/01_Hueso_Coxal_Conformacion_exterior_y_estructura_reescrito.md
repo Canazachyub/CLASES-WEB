@@ -313,3 +313,9 @@ Variaciones principales descritas:
 
 ![FIG.484](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.484_Hueso_vesaliano_segun_Mouchet_y_Moutier.png)
 > *Hueso vesaliano (Mouchet y Moutier): sesamoideo supernumerario en la base del 5.º metatarsiano, a distinguir de fractura por avulsión en urgencias.*
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=EfXIfDTah_k)
+> *Anatomy - Hip Bone (Ilium, Ischium and Pubis, Muscle Insertions)*

@@ -109,3 +109,18 @@ Los fascículos accesorios pueden provenir de:
 Es un fascículo aplanado —a veces voluminoso, otras muy delgado— situado por debajo de las dos porciones normales. Toma origen en el húmero entre el coracobraquial y el braquial anterior, o en la cara anterior de este último, y termina en el bíceps a nivel del tendón (más frecuente) o del cuerpo carnoso. Hyrtl señaló que el nervio musculocutáneo puede pasar por debajo de esta cabeza (entre ésta y el braquial anterior), postulando que sería una porción del braquial anterior separada por el nervio; sin embargo, observaciones posteriores demuestran que el nervio musculocutáneo puede pasar igualmente por delante, invalidando esa hipótesis.
 
 Desde el punto de vista clínico, la **prevalencia de la tercera cabeza** varía según el grupo étnico: chinos 8%, europeos 10%, negros 12%, japoneses 18%. En prosimios y monos el bíceps posee habitualmente dos fascículos; la tercera cabeza es frecuente en el gibón (~100%) y en el orangután (25%), pero está ausente en el chimpancé.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=z1WgiIYqYS0)
+> *Anatomy - Arm Muscles UPDATED! (Origin, Insertion, Action, Vessels & Nerves, Relationships)*
+
+![](https://www.youtube.com/watch?v=VqMMdLkgIHM)
+> *Anatomy - 3D Arm Muscles (Origin, Insertion, Action, Vessels & Nerves, Relationships)*
+
+![](https://www.youtube.com/watch?v=DRWJ5JkYbLg)
+> *Anatomy - ARM Muscles in 3D (Origin, Insertion, Action, Innervation and Relationships)*
+
+![](https://www.youtube.com/watch?v=GAHARDeYfcw)
+> *Anatomy - Arm Muscles (Origin, Insertion, Innervation, Action, Relationships)*

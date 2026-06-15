@@ -254,3 +254,15 @@ Nace en la axila, por detrás del pectoral menor, situado encima y fuera del med
 ![FIG.323_Fig._255](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_SUPERIOR/05_INERVACION/FIG.323_Fig._255.png)
 
 > *Nervios superficiales del miembro superior en plano posterior, mostrando la distribución de la rama posterior del musculocutáneo y sus anastomosis con el radial, complementaria de la vista anterior.*
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=CS26YMvA4bQ)
+> *Anatomy - Brachial Plexus (Collateral Branches, Terminals, Path)*
+
+![](https://www.youtube.com/watch?v=McIjAZsSk1s)
+> *PLEXO BRAQUIAL 5 NERVIO BRAQUIAL CUTÁNEO INTERNO*
+
+![](https://www.youtube.com/watch?v=JDfNFvADy8Q)
+> *PEXO BRAQUIAL 1 CONSTITUCION*

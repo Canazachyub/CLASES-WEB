@@ -139,3 +139,9 @@ El plano esquelético está formado por:
 ### 3. Vasos y nervios
 
 Véase región palmar de la mano.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=ViuhYjJIXbU)
+> *ANATOMY - OSTEOFIBROUS SLIDES OF THE HAND (Flexor and Extensor muscles)*

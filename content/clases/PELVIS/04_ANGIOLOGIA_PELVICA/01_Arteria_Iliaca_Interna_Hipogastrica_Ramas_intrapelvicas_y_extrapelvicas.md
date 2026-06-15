@@ -298,3 +298,15 @@ Conserva el mismo tipo general con adaptaciones genitales: la perineal superfici
 #### Variedades
 
 La pudenda interna puede nacer de tronco común con la obturatriz o la umbilical. Suministra accidentalmente la hemorroidal media, vesical inferior, uterina, prostática e incluso la isquiática. Puede ser de pequeño calibre, terminando en el perineo, siendo sus ramas terminales de otro origen (**pudenda accesoria de Quain**). La arteria bulbar puede nacer de la obturatriz o ser doble. La dorsal del pene puede faltar unilateralmente (suplida por la contralateral) o nacer de la obturatriz, epigástrica o femoral profunda.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=2hu0FP97TlI)
+> *Anatomía de la PELVIS - Venas ILIACAS INTERNA y EXTERNA (Origen, Trayecto, Relaciones, Afluentes)*
+
+![](https://www.youtube.com/watch?v=fZEVUbQWmOo)
+> *Pelvic irrigation 2*
+
+![](https://www.youtube.com/watch?v=W8DJuiS0Fd4)
+> *Pelvic irrigation 1*

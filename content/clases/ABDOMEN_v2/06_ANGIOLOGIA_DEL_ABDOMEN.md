@@ -907,3 +907,20 @@ Constituido por los **ganglios peritraqueobronquiales** (fig. 426), los más imp
 ##### 2. Eferentes.
 Los linfáticos eferentes de los ganglios viscerales, mamarios internos e intercostales superiores, se dirigen al orificio superior del tórax. Se anastomosan y forman los [[Troncos broncomediastínicos]]. Los del lado izquierdo se abren en el [[Conducto torácico]]; los del lado derecho, en la [[Gran vena linfática]] o directamente en la confluencia yugulosubclavia.
 
+
+## Videos
+
+![](https://www.youtube.com/watch?v=X61iojk7oeA)
+> *Anatomía - Vena Porta Hepática y Anastomosis Porto - Sistémica*
+
+![](https://www.youtube.com/watch?v=f5lWhqKAgvE)
+> *Anatomy - Aorta (Ascending, Arch, Thoracic and Abdominal Artery; Branches)*
+
+![](https://www.youtube.com/watch?v=skflRXfyGaQ)
+> *Anatomy - Superior Mesenteric Artery (Origin, Course, Colic Arteries, Drummond's Arch)*
+
+![](https://www.youtube.com/watch?v=yRX97FZt0RU)
+> *Anatomy - Inferior Mesenteric Artery (Origin, Course, Relations, Sudeck's Point)*
+
+![](https://www.youtube.com/watch?v=ww-Zut-hZD0)
+> *IRRIGACIÓ DE COLON*

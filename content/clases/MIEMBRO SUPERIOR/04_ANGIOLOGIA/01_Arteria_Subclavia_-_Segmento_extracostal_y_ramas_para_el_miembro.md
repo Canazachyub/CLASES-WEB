@@ -261,3 +261,12 @@ Cabe destacar que entre las variedades de origen más interesantes figura la sub
 ![FIG.220_Fig._197](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_SUPERIOR/04_ANGIOLOGIA/FIG.220_Fig._197.png)
 
 > *Arteria subclavia derecha y sus ramas (Farabeuf): panorama anatómico completo con nervio frénico, neumogástrico, plexo braquial, tronco tirobicervicoescapular, intercostal superior y escalenos anterior y posterior.*
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=TMrsUh2wMCY)
+> *Anatomía - Arteria Subclavia Origen, Trayecto, Relaciones, Ramos Colaterales*
+
+![](https://www.youtube.com/watch?v=vV3yoY5AKDs)
+> *Relaciones de la arteria subclavia*

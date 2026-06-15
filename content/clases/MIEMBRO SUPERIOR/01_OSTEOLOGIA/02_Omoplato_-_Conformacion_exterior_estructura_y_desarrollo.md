@@ -169,3 +169,15 @@ Aparece entre los días 45 y 60 de la vida embrionaria (fin del 2.° mes). Surge
 
 ![FIG.11_Fig._321](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_SUPERIOR/01_OSTEOLOGIA/FIG.11_Fig._321.png)
 > *Esquema de la osificación del omóplato: el acromion y la parte más externa de la espina se muestran desplazados a la derecha (B) para visualizar los puntos de osificación independientes; ilustra la complejidad del desarrollo multifocal de este hueso.*
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=Fy54mvJfR4U)
+> *Anatomy - SCAPULA PRACTICE (Faces, Borders, Muscles)*
+
+![](https://www.youtube.com/watch?v=mxLmFC06j5w)
+> *Anatomy - Scapula in 3D (Faces, Borders, Insertions)*
+
+![](https://www.youtube.com/watch?v=cJ29txc1c-Q)
+> *Escápula - Para aprender a aprender anatomía*

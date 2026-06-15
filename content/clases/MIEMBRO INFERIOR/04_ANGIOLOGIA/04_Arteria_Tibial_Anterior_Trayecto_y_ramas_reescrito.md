@@ -135,3 +135,9 @@ La **[[Maleolar-Externa|maleolar externa]]** nace del lado externo de la tibial 
 
 ![FIG.291](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/04_ANGIOLOGIA/FIG.291_Region_dorsal_del_pie_plano_profundo_T._J._._Las_linea_punteads_x_x_indica_el_li.png)
 > *Plano profundo del dorso del pie: la arteria pedia (10) continúa la arteria tibial anterior, con la primera interósea dorsal (11), las maleolares (13, 14) y la rama de la peronea anterior (15), ilustrando la continuidad con la distribución de la tibial anterior.*
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=uNTXyqUZ6o8)
+> *ANATOMY - ANTERIOR TIBIAL ARTERY (Origin, Course and Relations, Collateral and Terminal Branches)*

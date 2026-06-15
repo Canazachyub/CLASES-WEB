@@ -497,3 +497,44 @@ La aponeurosis lumboilíaca está formada esencialmente por fascículos aponeur�
 *   Una capa de [[Tejido celular]] (delgada superiormente, grasa inferiormente) la separa del [[Peritoneo]] (fig. 907, 6).
 *   Una segunda capa celulosa (más gruesa, con islotes grasos) se extiende por debajo.
 
+
+## Videos
+
+![](https://www.youtube.com/watch?v=o7C3H8Mx0o0)
+> *ANATOMY - UPDATED INGUINAL CANAL (Fascial Dependencies, Eponyms, Boundaries & Rings)*
+
+![](https://www.youtube.com/watch?v=VGMH1J5SQJY)
+> *Anatomy - Abdominal Muscles (Obliques and Transversus, Origin, Insertion, Aponeurosis, Action)*
+
+![](https://www.youtube.com/watch?v=wmOsjjN9xTE)
+> *Anatomy - Abdominal Muscles and Rectus Sheath (Origin, Insertion, Action, Vessels and Nerves)*
+
+![](https://www.youtube.com/watch?v=QqmEcBP6Y7A)
+> *Anatomy - Inguinal Canal and Dependencies (Iliopectineal, Lacunar, Interfoveolar Ligaments)*
+
+![](https://www.youtube.com/watch?v=otaEAMsKRpk)
+> *Anatomy - Muscles of the Anterolateral Abdominal Wall (Origin, Insertion, Triangles, Action)*
+
+![](https://www.youtube.com/watch?v=GZuTTZjka9E)
+> *Defensa y contractura abdominal*
+
+![](https://www.youtube.com/watch?v=Djoy5MIBmew)
+> *ABDOMEN WALLS 1*
+
+![](https://www.youtube.com/watch?v=_5RIan_YJC8)
+> *ABDOMEN WALLS 2*
+
+![](https://www.youtube.com/watch?v=Gxqlj34idLs)
+> *ABDOMEN WALLS 3*
+
+![](https://www.youtube.com/watch?v=-xL7ld9ghiY)
+> *PAREDES DE ABDOMEN 4*
+
+![](https://www.youtube.com/watch?v=6aazpCIooEU)
+> *ABDOMEN WALLS 5*
+
+![](https://www.youtube.com/watch?v=9WYRbUdtooM)
+> *ABDOMEN WALLS 6*
+
+![](https://www.youtube.com/watch?v=_CgIJJSvlU0)
+> *PAREDES DE ABDOMEN 7*

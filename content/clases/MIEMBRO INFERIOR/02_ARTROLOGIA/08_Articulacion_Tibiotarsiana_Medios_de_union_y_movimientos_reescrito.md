@@ -168,3 +168,12 @@ Resulta de la ejecución sucesiva de flexión → aducción → extensión → a
 - Eje: **anteroposterior**.
 
 > Observación: la descripción precedente supone la pierna fija y el pie móvil. Estos movimientos pueden invertirse: la mortaja tibioperonea se mueve sobre el astrágalo fijo, con el mismo mecanismo pero con papeles invertidos.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=G6pfZIUL1gA)
+> *Anatomy - Talocrural or Ankle Joint (Ligaments, Movements, Surfaces)*
+
+![](https://www.youtube.com/watch?v=b7aticuZc5k)
+> *Ankle joint*

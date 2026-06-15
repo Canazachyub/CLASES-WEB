@@ -153,3 +153,9 @@ El peroné se desarrolla a partir de **tres puntos de osificación** (fig. 453):
 ## Variedades
 
 Si bien el peroné suele ser constante, en casos de desarrollo incompleto del miembro inferior puede faltar total o parcialmente aun existiendo la tibia. Asimismo, en las caras del peroné pueden presentarse excavaciones longitudinales en forma de canales (**[[Perones-Acanalados|peronés acanalados]]**), que amplían la superficie de inserción muscular; esta variedad fue frecuente en la raza de Cro-Magnon y suele coexistir con **[[Tibias-Platicnemicas|tibias platicnémicas]]**. En razas actuales los casos son raros y los canales menos profundos que en restos prehistóricos.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=6_GA85rMtQQ)
+> *Anatomy - Fibula (Faces, Edges, Ends, Insertions)*

@@ -189,3 +189,9 @@ El tendón puede enviar una expansión al 4.° metacarpiano, al 5.° (frecuentem
 > *Segundo plano de la región anterior del antebrazo (lado derecho): con los músculos superficiales seccionados cerca de su origen superior, se identifica el flexor común superficial (13) en toda su extensión, junto a los tendones del pronador redondo (6'), palmar mayor (6'') y palmar menor (7'), y los paquetes neurovasculares mediano (16), cubital (17, 18).*
 
 El **[[Flexor-Comun-Superficial]]** (fig. 941, 13) constituye por sí solo el segundo plano. Es aplanado y muy ancho, y termina mediante cuatro tendones en los cuatro últimos dedos. Su inserción superior tiene tres raíces: epitróclea, borde interno de la apófisis coronoides y parte media del borde anterior del radio. Estas inserciones trazan un **arco bajo el cual penetran la arteria cubital y el nervio mediano** (similar al arco del sóleo). Sus cuatro tendones terminales —con los del medio y anular superficiales a los del índice y meñique— recorren el canal del carpo bajo el ligamento anular para insertarse en la segunda falange de cada dedo por dos tirillas laterales.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=0jUq21h9ylc)
+> *Anatomy - Muscles of the Anterior Region of the Forearm (Origin, Insertion, Innervation, Action)*

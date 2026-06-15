@@ -474,3 +474,12 @@ Desde el punto de vista clínico, el espacio de Retzius es la vía de acceso ret
 
 ![FIG.996](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/PELVIS/01_ORGANOS_URINARIOS_EN_LA_PELVIS/FIG.996_sin_titulo.png)
 > *Recto pelviano en corte mediosagital de pelvis femenina (cadáver congelado, 40 años, T.-J.). Contextualiza la posición de la vejiga, la uretra y el útero en relación con el recto y el sacro.*
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=pyrndqYnovY)
+> *Neurophysiology of Micturition - From the Urothelium to the Suprapontine Control Centers*
+
+![](https://www.youtube.com/watch?v=nfwFDNjWO84)
+> *Anatomía - VEJIGA (Relaciones, Arterias Vesicales, Trígono Vesical, Inervación, DIFERENCIAS H Y M)*

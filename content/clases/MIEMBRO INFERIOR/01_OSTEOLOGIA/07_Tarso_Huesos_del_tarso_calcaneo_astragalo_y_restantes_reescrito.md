@@ -403,3 +403,9 @@ Si bien cada uno de los huesos del tarso (salvo el calcáneo) se desarrolla por 
 
 ![FIG.454](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_INFERIOR/01_OSTEOLOGIA/FIG.454_Huesos_de_la_segunda_fila_del_tarso_y_metatarsianos_vistos_por_su_cara_dorsal_co.png)
 > *Vista dorsal de los huesos de la segunda fila del tarso y metatarsianos (I–V) con inserciones musculares: escafoides (1) con tres carillas anteriores, cuneiformes (2–4), cuboides (5); inserciones de los cuatro interóseos dorsales (a–d) y del peroneo anterior (e, e') y peroneo lateral corto (f).*
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=V3v3nhlz1Pw)
+> *Bones of the foot - Educational anatomy*

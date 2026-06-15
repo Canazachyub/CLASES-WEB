@@ -376,3 +376,9 @@ Son tres, de arriba a abajo:
 - **Aponeurosis dorsal superficial:** directamente bajo la piel (separada de ella por venas y nervios superficiales); cubre toda la región dorsal. Continuación superior de la aponeurosis tibial y ligamento anular anterior del tarso; se pierde inferiormente en metatarsianos y falanges; lateralmente se une a la aponeurosis plantar.
 - **Aponeurosis del pedio:** lámina muy delgada tendida sobre el pedio y la arteria pedia, separándolos de los tendones extensores largos (más superficiales). Se fija por fuera en el borde externo del pie y se confunde por dentro con la aponeurosis dorsal superficial a nivel del tendón del extensor propio del dedo gordo.
 - **Aponeurosis dorsal profunda** (*aponeurosis interósea dorsal*): se extiende por debajo del pedio sobre el esqueleto de la cara dorsal del pie y sobre los espacios intermetatarsianos, en relación con los interóseos dorsales y la cara dorsal de los metatarsianos.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=oC1vTTrKVow)
+> *ANATOMY - MUSCLES OF THE FOOT PT. 2 (LATERAL AND MEDIAL PLANTAR REGION, ORIGIN, INSERTION, ACTION)*

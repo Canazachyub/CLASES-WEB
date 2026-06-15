@@ -337,3 +337,18 @@ Vaina casi celulosa de configuración triangular: pared anterior = hoja aponeur�
 #### Conducto de Hunter (Porción Inferior)
 
 La pared anterior se refuerza con fibras arciformes que van del tabique intermuscular interno a la cara interna del vasto mayor, constituyendo el **[[Conducto-de-Hunter]]** (conducto de los aductores de TILLAUX), de 5-10 cm de altura. Presenta hacia abajo uno o dos pequeños orificios para la rama superficial de la arteria anastomótica mayor y el **[[Nervio-Safeno-Interno]]**, antes de terminar en el anillo del tercer aductor.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=jOb12LhO62M)
+> *Anatomía en 3D - Músculos de la Región Medial del Muslo (Inserción, Acción, Vasos & Nervios)*
+
+![](https://www.youtube.com/watch?v=jTWxHCa5wZM)
+> *3D Anatomy - Muscles of the Posterior Region of the Thigh in 3D (Insertions, Action, Vessels & Ne...*
+
+![](https://www.youtube.com/watch?v=SFK06n5fT5E)
+> *Anatomy - Muscles of the Posterior Thigh Region (Popliteal Fossa, Insertions, Action)*
+
+![](https://www.youtube.com/watch?v=MRNq_2HzWEU)
+> *Anatomy - Muscles of the Medial Thigh Region (Origin, Insertion, Action, Innervation)*

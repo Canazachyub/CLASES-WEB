@@ -230,3 +230,9 @@ Los huesos del antebrazo giran en sentido inverso alrededor del mismo eje, coloc
 #### c) Inclinación lateral
 
 Los movimientos de lateralidad son muy limitados (oscilaciones de la extremidad inferior del antebrazo de **8–12 mm**). Se producen principalmente en semiflexión o flexión completa; en extensión completa son nulos o casi nulos por tensión de los ligamentos laterales. Según Wilmart, la pronación previa aumenta sensiblemente el movimiento lateral hacia ambos lados.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=RWtfVBDK4lw)
+> *3  Articulaciòn de codo, muñeca y mano*

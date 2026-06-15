@@ -140,3 +140,9 @@ Las ramas terminales del plexo lumbar son exclusivamente:
 |---|---|
 | **N. crural** | Por fuera del anillo crural |
 | **N. obturador** | Por el agujero obturado |
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=WHq4Jvsiu-U)
+> *Anatomy - Lumbar Plexus Pt. II (Obturator and Femoral Nerves)*

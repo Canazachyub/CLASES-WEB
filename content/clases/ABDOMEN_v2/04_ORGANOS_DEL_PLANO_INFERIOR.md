@@ -1236,3 +1236,57 @@ El [[epiplón mayor]] se compone de dos láminas: una anterior descendente y otr
 
 **3.º Forma y relaciones.**
 El [[delantal epiploico]] tiene la forma de una ancha lámina cuadrilátera (fig. 154) que cubre la masa intestinal y se expone al incidir la pared abdominal anterior.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=Ca1vSRJCjKo)
+> *Anatomy - Colon (Ascending, Transverse, Descending, Sigmoid)*
+
+![](https://www.youtube.com/watch?v=R58_YUbeXUo)
+> *Anatomy - Large Intestine Pt. I (Generalities, Cecum, Appendix, Peritoneum)*
+
+![](https://www.youtube.com/watch?v=rJFbW_llzEQ)
+> *Anatomy - Jejunoileon (Mesentery, Internal and External Configuration, Vessels and Nerves)*
+
+![](https://www.youtube.com/watch?v=2Pigv3s3LWk)
+> *TP 19 B yeyuno ileon y bazo pptx*
+
+![](https://www.youtube.com/watch?v=FKq-v67u1hw)
+> *Surgical anatomy of the intestine pptx*
+
+![](https://www.youtube.com/watch?v=pCgoUm_HzF0)
+> *APENDICITIS 5.avi*
+
+![](https://www.youtube.com/watch?v=YidJJpmMrKw)
+> *APENDICITIS 4.avi*
+
+![](https://www.youtube.com/watch?v=uhnLsRU3X7c)
+> *APENDICITIS 3.avi*
+
+![](https://www.youtube.com/watch?v=kyIJeruckDs)
+> *APENDICITIS 1.avi*
+
+![](https://www.youtube.com/watch?v=B96OQzYAVUE)
+> *ACUTE ABDOMEN GENERALITIES (Part 2)*
+
+![](https://www.youtube.com/watch?v=mKQl__pDF0c)
+> *ABDOMEN AGUDO GENERALIDADES (Parte 1)*
+
+![](https://www.youtube.com/watch?v=THLDXUh1tkI)
+> *ABDOMEN AGUDO PERFORATIVO 3*
+
+![](https://www.youtube.com/watch?v=DYNwfy4N5No)
+> *ACUTE PERFORATIVE ABDOMEN 2*
+
+![](https://www.youtube.com/watch?v=cgupas8Nsyk)
+> *ABDOMEN AGUDO PERFORATIVO 1*
+
+![](https://www.youtube.com/watch?v=neM59hy4MeM)
+> *ABDOMEN AGUDO OBSTRUCTIVO 6*
+
+![](https://www.youtube.com/watch?v=-NeebHATlTc)
+> *ABDOMEN AGUDO OBSTRUCTIVO 5*
+
+![](https://www.youtube.com/watch?v=6zj919AAUMg)
+> *ACUTE OBSTRUCTIVE ABDOMEN 4*

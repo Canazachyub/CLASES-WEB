@@ -59,3 +59,9 @@ El **[[Arco-Plantar-Profundo]]** se desarrolla sobre la extremidad posterior de 
     - Cada una desciende por su espacio interóseo, cede ramúsculos a los músculos interóseos y termina a nivel de las articulaciones **metatarsofalángicas** dividiéndose en la **colateral interna** y la **colateral externa** de los dedos adyacentes.
     - La interósea del **primer espacio** suministra frecuentemente una tercera rama: la **[[Arteria-Colateral-Interna-Del-Dedo-Gordo]]**.
     - Poco antes de la bifurcación, cada interósea plantar comunica con la interósea dorsal correspondiente mediante una o dos arterias cortas: las **[[Arterias-Perforantes-Anteriores]]**.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=7XJC3KNCDRM)
+> *ANATOMY - ARTERIES OF THE FOOT (Dorsal Artery of the Foot, Medial and Lateral Plantar Artery, Ori...*

@@ -170,3 +170,9 @@ La acción sinérgica de los cuatro músculos posibilita los movimientos complej
 - **Aducción** (aproximación al eje de la mano): aductor del pulgar
 
 No obstante, la inervación es un dato clave: el [[Nervio-Mediano]] controla abductor corto, fascículo superficial del flexor corto y oponente (músculos de oposición); la rama profunda del [[Nervio-Cubital]] controla el aductor y el fascículo profundo del flexor corto. La parálisis del mediano elimina la oposición; la parálisis del cubital debilita la pinza de fuerza.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=gX0DEvPhyRU)
+> *Anatomy - Muscles of the Hand Pt. I (Thenar and Hypothenar Regions)*

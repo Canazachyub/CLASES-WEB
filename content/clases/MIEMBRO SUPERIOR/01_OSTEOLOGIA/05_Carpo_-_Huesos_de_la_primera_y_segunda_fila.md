@@ -281,3 +281,9 @@ El **[[Hueso-Central-del-Carpo]]** es el más relevante de los huesos supernumer
 
 ![FIG.53_Fig._361](https://raw.githubusercontent.com/Canazachyub/GIT-IMAGNES/main/MIEMBRO_SUPERIOR/01_OSTEOLOGIA/FIG.53_Fig._361.png)
 > *Esqueleto del carpo y metacarpo de la mano izquierda (cara dorsal) mostrando la posición del hueso central supernumerario (c) en el espacio triangular entre escafoides, trapezoide y hueso grande.*
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=SOB5MXWL5v0)
+> *ANATOMY - CARPAL BONES (Scaphoid, Lunate, Triquetrum, Pisiform, Trapezium, Trapezoid, etc.)*

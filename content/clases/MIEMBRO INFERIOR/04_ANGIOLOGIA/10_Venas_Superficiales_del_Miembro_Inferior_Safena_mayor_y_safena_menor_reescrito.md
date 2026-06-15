@@ -124,3 +124,9 @@ No obstante el patrón típico descrito, se han observado variaciones de relevan
 - La poplítea puede resolver su trayecto por la región posterior del muslo, perforar aisladamente el aductor mayor y reunirse con la femoral en la ingle.
 - Raramente la poplítea asciende hasta la pelvis siguiendo la arteria isquiática; en esos casos la vena femoral existe pero es reducida y tiene su origen en la safena.
 - Se han descrito comunicaciones atípicas entre la safena interna y la ilíaca externa a través de venas subcutáneas suprapúbicas (caso HUTCHINSON): una vena subcutánea del volumen del pulgar subía a lo ancho del pubis y terminaba en el triángulo de Scarpa contralateral.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=ATCUgRDM0MA)
+> *Anatomía - VENAS del MIEMBRO INFERIOR (Safenas Mayor y Menor, Femoral, Poplítea, Pierna y Pie)*

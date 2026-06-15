@@ -377,3 +377,12 @@ Si bien la extirpación quirúrgica de los meniscos no impide el juego articular
 - Los extensores (cuádriceps, tensor de la fascia lata) contribuyen a arrastrar los meniscos hacia adelante mediante las **aletas meniscorrotulianas de PAUZAT**
 
 Desde el punto de vista clínico, esta "huida incesante ante la presión femoral" explica que los meniscos puedan ser pellizcados o arrancados por el cóndilo: rechazados hacia adelante en la extensión y hacia atrás en la flexión, pueden quedar atrapados en movimientos bruscos combinados de flexión y rotación.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=ichCvSzQ65k)
+> *Anatomy - Knee Joint (Media of Attachment, Ligaments, Vessels and Nerves)*
+
+![](https://www.youtube.com/watch?v=jTKaBdpgjpc)
+> *ARTICULACION DE LA RODILLA*

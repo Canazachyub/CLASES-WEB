@@ -196,3 +196,9 @@ Si bien la disposición descrita es la típica, se han documentado variaciones d
 - La circunfleja externa puede faltar (1 en 100 sujetos en serie de disección)
 - La ilíaca externa puede terminar en tres ramas de igual calibre (*trifurcación*): la interna = femoral ordinaria, la externa = arteria del cuádriceps (casos de Dorléans y Marcadier Duval)
 - Pueden existir una femoral profunda accesoria o una o más perforantes accesorias
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=ZkmEjgC4Jqo)
+> *Anatomy - Femoral Artery (Path, Relations, Branches)*

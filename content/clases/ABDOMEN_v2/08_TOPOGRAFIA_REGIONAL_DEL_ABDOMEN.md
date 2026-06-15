@@ -1184,3 +1184,8 @@ Se estudia la situación, los medios de fijación y las relaciones del ciego.
 
 El ciego, como porción inicial del intestino grueso, presenta la misma constitución anatómica general que el colon. Está constituido por cuatro túnicas concéntricas (de fuera a dentro): **[[Túnica serosa]]** (peritoneo), **[[Túnica muscular]]**, **[[Túnica celular]]** y **[[Túnica mucosa]]**. De estas, el **[[Peritoneo]]** es la única que afecta una disposición especial sobre el ciego.
 
+
+## Videos
+
+![](https://www.youtube.com/watch?v=4FEsXlmN4NI)
+> *DIVISIÓN TOPOGRÁFICA DE ABDOMEN.avi*

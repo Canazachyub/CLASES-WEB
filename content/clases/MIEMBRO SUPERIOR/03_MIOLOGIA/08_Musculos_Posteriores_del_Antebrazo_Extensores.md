@@ -289,3 +289,9 @@ Los cortes transversales permiten comprender las relaciones entre todos los comp
 ## Aponeurosis del Antebrazo
 
 La **[[Aponeurosis-Antebraquial|aponeurosis antebraquial]]** rodea el antebrazo en forma de manguito cilíndrico. Su extremo superior continúa la aponeurosis braquial y se inserta sólidamente en la epitróclea, el epicóndilo y el olécranon. Su extremo inferior forma los ligamentos anulares anterior y posterior. Su superficie exterior se separa de la piel por tejido celular subcutáneo y elementos superficiales. Su superficie interior se adhiere al borde posterior del cúbito y emite prolongaciones que forman una cubierta delgada a cada músculo; el [[Pronador-Cuadrado|pronador cuadrado]] recibe una lámina fibrosa relativamente gruesa e independiente. Por encima del flexor superficial de los dedos se halla una lámina celulosa más gruesa (aponeurosis profunda o aponeurosis del flexor superficial), que pasa por detrás de la arteria radial y por delante de la cubital. Estructuralmente la aponeurosis antebraquial consta de fibras circulares cruzadas en ángulos variables, reforzadas por fibras longitudinales del tendón del bíceps.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=UjxrtJVDf1M)
+> *Anatomy - Muscles of the Posterior Region of the Forearm (Anatomical Snuffbox, Origin, Insertion)*

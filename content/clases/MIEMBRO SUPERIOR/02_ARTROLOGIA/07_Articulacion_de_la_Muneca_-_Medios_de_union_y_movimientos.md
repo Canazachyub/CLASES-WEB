@@ -195,3 +195,9 @@ La articulación de la muñeca —género condíleo— posee los cinco movimient
 - **[[Circunduccion-de-Muneca]]** — combinación cíclica de los anteriores
 
 Cabe destacar que estos movimientos, aunque amplios, son completados en condiciones fisiológicas ordinarias por movimientos del mismo orden en la **[[Articulacion-Mediocarpiana]]**, cuyo estudio detallado se remite a esa articulación.
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=PPXYswi0c-0)
+> *Anatomy - Radiocarpal Joint (Articular Surfaces, Ligaments)*

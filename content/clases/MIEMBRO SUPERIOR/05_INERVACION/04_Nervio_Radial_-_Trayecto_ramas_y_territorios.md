@@ -121,3 +121,12 @@ Cabe destacar que, según O. Jacob, las relaciones de la rama motora con la inte
 ##### 2. Rama anterior (sensitiva)
 
 La **rama terminal anterior o superficial** es considerablemente más pequeña que la motora. Discurre en el canal bicipital externo entre el bíceps (por dentro) y el supinador largo y el primer radial (por fuera), acompañando a la [[Arteria-Recurrente-Radial-Anterior]]. *(El texto fuente se interrumpe aquí por truncación del OCR original.)*
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=fxWN6MzfFXU)
+> *Anatomy - Radial Nerve (Path, Branches and Injury)*
+
+![](https://www.youtube.com/watch?v=DAjUtfAubpo)
+> *PLEXO BRAQUIAL 3 NERVIO RADIAL*

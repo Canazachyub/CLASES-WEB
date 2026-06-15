@@ -152,3 +152,9 @@ En el canal calcáneo interno la arteria tibial posterior se bifurca en las **[[
   - *Arteria más larga* — cuando falta el tronco tibioperóneo y la tibial posterior nace directamente de la poplítea; o cuando el tronco tibioperóneo da origen a la tibial anterior y la peronea (tronco tibioperóneo anterior de Dubreuil-Chambardel).
   - *Arteria más corta* — cuando el tronco tibioperóneo es anormalmente largo y su bifurcación se produce en un punto más bajo de la pierna.
 - **De volumen** — disminución de calibre con suplencia por la arteria peronea (variación no rara).
+
+
+## Videos
+
+![](https://www.youtube.com/watch?v=faCXvkuJk0o)
+> *ANATOMY - POSTERIOR TIBIAL ARTERY (ORIGIN, COURSE, RELATIONS, COLLATERAL AND TERMINAL BRANCHES)*
